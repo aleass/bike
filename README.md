@@ -2,20 +2,13 @@
 
 - 身体信息：男 31岁 中国人 体重56kg
 - 目标：提高ftp
-- ftp：162w
-- 心率：最高205左右，阈值170
+- ftp：175w（周30 07-25 20min ftp测试  功率175W(184.4*95%)
+- 心率：阈值心率169(周30 07-25 20min ftp测试) 最大205
 - 设备：骑行台 + 通勤共享单车
-- 当前非骑行台训练日：下班后通勤约60min，平均心率约125；按低强度有氧负荷计入，不视为完全休息
-
-# 数据记录使用约定
-
-- 常规训练分析优先读取 [TRAINING_RECORD.md](TRAINING_RECORD.md) 和 `training_data/*.csv`
-- 已归档FIT不重复解析；仅在出现新增/变更文件、记录缺少所需细节、数据冲突或需要秒级复核时读取对应FIT
-- 新增FIT时只解析新增或发生变化的文件，并更新活动、区间和周汇总记录
 
 # 训练计划和方式（3+1减量周）：
 
-### 计划
+## 27 - 30周 计划
 
 - 周三： 10min热身 + (25min 90%ftp + 5min 恢复骑)*2 + 10min冷却
 - 周六： 10min热身 + (20min 100%ftp + 5min 恢复骑)*2 + 10min冷却
@@ -24,6 +17,7 @@
 ### 执行
 
 周27
+
 - 2026-06-29：RHR60 HRV56 Sleep4H22M
 - 2026-06-30：RHR54 HRV65 Sleep5H44M
 - 2026-07-01：**骑行台** 2x25min 91% FTP RHR54 HRV76 Sleep5H4M [fit](bike_inside/27周_07_01_90%.fit)
@@ -33,6 +27,7 @@
 - 2026-07-05：**骑行台** 180min Zone 2 LSD RHR55 HRV74 Sleep6H8M [fit](bike_inside/27周_07_05_65%.fit)
 
 周28
+
 - 2026-07-06：RHR49 HRV95 Sleep5H12M
 - 2026-07-07：RHR50 HRV104 Sleep5H13M
 - 2026-07-08：**骑行台** 2x25min 94% FTP RHR50 HRV77 Sleep5H34M [fit](bike_inside/28周_07_08_94%.fit)
@@ -42,6 +37,7 @@
 - 2026-07-12：RHR54 HRV71 Sleep4H30M
 
 周29
+
 - 2026-07-13：**通勤** 65min 19公里 125平均心率 RHR53  HRV92 Sleep5H42M
 - 2026-07-14：**骑行台** 2x25min 94% FTP RHR52 HRV65 Sleep6H17M [fit](bike_inside/29周_07_14_94%.fit)
 - 2026-07-15：**骑行台** 240min Zone 2 LSD RHR57 HRV63 Sleep6H56M [fit](bike_inside/29周_07_15_65%.fit)
@@ -51,16 +47,16 @@
 - 2026-07-19：**骑行台** 2x20min 99% FTP RHR50 HRV93 Sleep8H30M [fit](bike_inside/29周_07_20_100%.fit)
 
 周30
+
 - 2026-07-20：**通勤** 66min 19公里 124平均心率 RHR55 HRV93 Sleep4H32M
 - 2026-07-21：**通勤** 66min 19公里 119平均心率 RHR62 HRV81 Sleep5H53M
 - 2026-07-22：**通勤** 65min 19公里 122平均心率 RHR55 HRV86 Sleep6H55M
 - 2026-07-23：**通勤** 68min 19公里 122平均心率 RHR55 HRV114 Sleep5H36M
 - 2026-07-24：**通勤** 64min 19公里 122平均心率 RHR54 HRV96 Sleep7H4M
-- 2026-07-25：**ftp测试** 20min 功率184  RHR52 HRV101 Sleep8H44M 
+- 2026-07-25：**ftp测试** 20min 功率175W(184.4*95%)  RHR52 HRV101 Sleep8H44M [fit](bike_inside/30周_07-25_ftp测试.fit)
 
+## 31 - 34周 执行
 
-### 计划
-
-- 周三： 10min热身 + (8min 105%ftp + 3min 恢复骑)*3 + 10min冷却
-- 周六： 10min热身 + (30min 90%ftp + 5min 恢复骑)*2 + 10min冷却
+- 周三(暂定)： 10min热身 + (8min 105%ftp + 3min 恢复骑)*3 + 10min冷却
+- 周六(暂定)： 10min热身 + (30min 90%ftp + 5min 恢复骑)*2 + 10min冷却
 - 周日： 240min zone2 lsd
