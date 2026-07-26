@@ -54,7 +54,7 @@
 - 2026-07-23：通勤 68min 19公里 122平均心率 RHR55 HRV114 Sleep5H36M
 - 2026-07-24：通勤 64min 19公里 122平均心率 RHR54 HRV96 Sleep7H4M
 - 2026-07-25：**ftp测试** 20min 175W(184.4*95%)  RHR52 HRV78 Sleep8H44M [fit](bike_inside/30周_07-25_ftp测试.fit)
-- 2026-07-26：**骑行台** 4H 105W(64%FTP)  RHR48 HRV94 Sleep8H53M [fit](bike_inside/30周_07-26_60%.fit)
+- 2026-07-26：**骑行台** 4H 105W(60%FTP)  RHR48 HRV94 Sleep8H53M [fit](bike_inside/30周_07-26_60%.fit)
 
 ## 31 - 34周 计划(FTP175W)
 
@@ -100,5 +100,13 @@
 - 平均心率尽量不超过约140。
 - 最后一小时尽量不持续超过145。
 - 每小时补充约40–60克碳水，室内注意风扇和补水。
+
+## 数据归档与后续分析约定
+
+- [27–30周周期总结](TRAINING_RECORD.md)：本轮3+1的详细结论、LSD心率异常处理和后续训练衔接。
+- [训练归档工作簿](training_data/training_archive.xlsx)：活动、区间、每日恢复、周汇总和计算方法。
+- `training_data/*.csv`：便于后续直接追加和重新汇总。
+- `training_data/fit_analysis.json`：FIT解析后的机器可读数据。
+- 后续分析先读取README和周期总结；只有复核具体区间或加入新训练时才重新查看FIT。
 
 
