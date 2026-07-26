@@ -8,7 +8,7 @@
 
 # 训练计划和方式（3+1减量周）：
 
-## 27 - 30周 计划
+## 27 - 30周 计划(FTP162W)
 
 - 周三： 10min热身 + (25min 90%ftp + 5min 恢复骑)*2 + 10min冷却
 - 周六： 10min热身 + (20min 100%ftp + 5min 恢复骑)*2 + 10min冷却
@@ -20,43 +20,85 @@
 
 - 2026-06-29：RHR60 HRV56 Sleep4H22M
 - 2026-06-30：RHR54 HRV65 Sleep5H44M
-- 2026-07-01：**骑行台** 2x25min 91% FTP RHR54 HRV76 Sleep5H4M [fit](bike_inside/27周_07_01_90%.fit)
+- 2026-07-01：**骑行台** 2x25min 147W(91%FTP) RHR54 HRV76 Sleep5H4M [fit](bike_inside/27周_07_01_90%.fit)
 - 2026-07-02：RHR55 HRV66 Sleep5H49M
 - 2026-07-03：RHR53 HRV63 Sleep5H25M
-- 2026-07-04：**骑行台** 2x20min 99% FTP RHR?? HRV39 Sleep?? [fit](bike_inside/27周_07_04_100%.fit)
-- 2026-07-05：**骑行台** 180min Zone 2 LSD RHR55 HRV74 Sleep6H8M [fit](bike_inside/27周_07_05_65%.fit)
+- 2026-07-04：**骑行台** 2x20min 160W(99%FTP) HRV39 Sleep?? [fit](bike_inside/27周_07_04_100%.fit)
+- 2026-07-05：**骑行台** 180min 104W(64%FTP) RHR55 HRV74 Sleep6H8M [fit](bike_inside/27周_07_05_65%.fit)
 
 周28
 
 - 2026-07-06：RHR49 HRV95 Sleep5H12M
 - 2026-07-07：RHR50 HRV104 Sleep5H13M
-- 2026-07-08：**骑行台** 2x25min 94% FTP RHR50 HRV77 Sleep5H34M [fit](bike_inside/28周_07_08_94%.fit)
+- 2026-07-08：**骑行台** 2x25min 153W(94%FTP) RHR50 HRV77 Sleep5H34M [fit](bike_inside/28周_07_08_94%.fit)
 - 2026-07-09：RHR50 HRV87 Sleep5H45M
-- 2026-07-10：**通勤** 66min 16.5公里 107平均心率 RHR52 HRV76 Sleep4H21M
-- 2026-07-11：**通勤** 56min 13.6公里 122平均心率 **骑行台** 2x20min，99% FTP RHR51 HRV83 Sleep4H51M [fit](bike_inside/28周_07_11_100%.fit)
+- 2026-07-10：通勤 66min 16.5公里 107平均心率 RHR52 HRV76 Sleep4H21M
+- 2026-07-11：**骑行台** 2x20min，161W(99%FTP) 通勤 56min 13.6公里 122平均心率 RHR51 HRV83 Sleep4H51M [fit](bike_inside/28周_07_11_100%.fit)
 - 2026-07-12：RHR54 HRV71 Sleep4H30M
 
 周29
 
-- 2026-07-13：**通勤** 65min 19公里 125平均心率 RHR53  HRV92 Sleep5H42M
-- 2026-07-14：**骑行台** 2x25min 94% FTP RHR52 HRV65 Sleep6H17M [fit](bike_inside/29周_07_14_94%.fit)
-- 2026-07-15：**骑行台** 240min Zone 2 LSD RHR57 HRV63 Sleep6H56M [fit](bike_inside/29周_07_15_65%.fit)
-- 2026-07-16：**通勤** 79min 21公里 130平均心率 RHR56 HRV49 Sleep6H5M
-- 2026-07-17：**通勤** 73min 21公里 130平均心率 RHR52 HRV88 Sleep5H51M
-- 2026-07-18：**户外骑** 100min 22.5公里 98平均心率 RHR48 HRV90 Sleep5H49M
-- 2026-07-19：**骑行台** 2x20min 99% FTP RHR50 HRV93 Sleep8H30M [fit](bike_inside/29周_07_20_100%.fit)
+- 2026-07-13：通勤 65min 19公里 125平均心率 RHR53  HRV92 Sleep5H42M
+- 2026-07-14：**骑行台** 2x25min 153W(94%FTP) RHR52 HRV65 Sleep6H17M [fit](bike_inside/29周_07_14_94%.fit)
+- 2026-07-15：**骑行台** 240min 104W(64%FTP) RHR57 HRV63 Sleep6H56M [fit](bike_inside/29周_07_15_65%.fit)
+- 2026-07-16：通勤 79min 21公里 130平均心率 RHR56 HRV49 Sleep6H5M
+- 2026-07-17：通勤 73min 21公里 130平均心率 RHR52 HRV88 Sleep5H51M
+- 2026-07-18：户外骑 100min 22.5公里 98平均心率 RHR48 HRV90 Sleep5H49M
+- 2026-07-19：**骑行台** 2x20min 161W(99%FTP) RHR50 HRV93 Sleep8H30M [fit](bike_inside/29周_07_20_100%.fit)
 
 周30
 
-- 2026-07-20：**通勤** 66min 19公里 124平均心率 RHR55 HRV93 Sleep4H32M
-- 2026-07-21：**通勤** 66min 19公里 119平均心率 RHR62 HRV81 Sleep5H53M
-- 2026-07-22：**通勤** 65min 19公里 122平均心率 RHR55 HRV86 Sleep6H55M
-- 2026-07-23：**通勤** 68min 19公里 122平均心率 RHR55 HRV114 Sleep5H36M
-- 2026-07-24：**通勤** 64min 19公里 122平均心率 RHR54 HRV96 Sleep7H4M
-- 2026-07-25：**ftp测试** 20min 功率175W(184.4*95%)  RHR52 HRV101 Sleep8H44M [fit](bike_inside/30周_07-25_ftp测试.fit)
+- 2026-07-20：通勤 66min 19公里 124平均心率 RHR55 HRV93 Sleep4H32M
+- 2026-07-21：通勤 66min 19公里 119平均心率 RHR62 HRV81 Sleep5H53M
+- 2026-07-22：通勤 65min 19公里 122平均心率 RHR55 HRV86 Sleep6H55M
+- 2026-07-23：通勤 68min 19公里 122平均心率 RHR55 HRV114 Sleep5H36M
+- 2026-07-24：通勤 64min 19公里 122平均心率 RHR54 HRV96 Sleep7H4M
+- 2026-07-25：**ftp测试** 20min 175W(184.4*95%)  RHR52 HRV78 Sleep8H44M [fit](bike_inside/30周_07-25_ftp测试.fit)
+- 2026-07-26：**骑行台** 4H 105W(64%FTP)  RHR48 HRV94 Sleep8H53M [fit](bike_inside/30周_07-26_60%.fit)
 
-## 31 - 34周 执行
+## 31 - 34周 计划(FTP175W)
 
-- 周三(暂定)： 10min热身 + (8min 105%ftp + 3min 恢复骑)*3 + 10min冷却
-- 周六(暂定)： 10min热身 + (30min 90%ftp + 5min 恢复骑)*2 + 10min冷却
-- 周日： 240min zone2 lsd
+###  周一 周四
+10–15分钟即可：
+- Dead bug：2×8次/侧。
+- Bird dog：2×8次/侧。
+- 侧桥：2×20–30秒/侧。
+
+###  周三
+- 热身15分钟：85→120 W逐渐提升。
+- 3×30秒高踏频激活，功率约150–165 W，每次之间60秒轻松。
+- 第一组：8分钟180 W，约103%。
+- 恢复：3分钟75–90 W。
+- 第二组：8分钟182 W，约104%。
+- 恢复：3分钟75–90 W。
+- 第三组：8分钟182–184 W，约104%–105%。
+- 冷却10分钟，低于90 W。
+
+#### 腿部力量：
+必须先完成骑行，力量放在后面。第一周以动作适应为主：
+- 高脚杯深蹲：2×6–8次。
+- 哑铃罗马尼亚硬拉：2×6–8次。
+
+###  周六
+- 热身15分钟。
+- 第一组30分钟154 W，约88% FTP。
+- 恢复5分钟75–90 W。
+- 第二组30分钟157–158 W，约90% FTP。
+- 冷却10分钟。
+
+要求：
+踏频80–90 rpm。
+
+
+###  周日
+- 前60分钟：100–105 W。
+- 中间60分钟：105–108 W。
+- 最后60分钟：根据心率保持105–109 W。
+- 暂时不要按新FTP的65%即114 W骑完整3小时。
+
+控制标准：
+- 平均心率尽量不超过约140。
+- 最后一小时尽量不持续超过145。
+- 每小时补充约40–60克碳水，室内注意风扇和补水。
+
+
