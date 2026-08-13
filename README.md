@@ -110,7 +110,7 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 - 2026-07-28：通勤 30min 8公里 117平均心率 RHR51 HRV105 Sleep5H34M
 - 2026-07-29：**骑行台-5区** 3x8min 184W(105%FTP) RHR53 HRV94 Sleep6H44M [fit](bike_inside/31周_07_29_105%.fit)
 - 2026-07-30：**骑行台-3区** 90min 137W(78%FTP) RHR53 HRV68 Sleep5H54M [fit](bike_inside/31周_07_30_78%.fit)
-- 2026-07-31：通勤 36min 9公里 117平均心率 RHR55 HRV105 Sleep5H34M
+- 2026-07-31：117平均心率 RHR55 HRV105 Sleep5H34M
 - 2026-08-01：**骑行台-sts区** 45min 168W(96%FTP) RHR47 HRV115 Sleep4H57M [fit](bike_inside/31周_08_01_96%.fit)
 - 2026-08-02：**骑行台-LSD** 4hour 113W(64%FTP) RHR52 HRV88 Sleep8H [fit](bike_inside/31周_08_02_64%.fit)
 
@@ -120,7 +120,10 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 - 2026-08-03：通勤 61min 18.5公里 120平均心率 RHR52 HRV47 Sleep4H44M
 - 2026-08-04：通勤 70min 19公里 109平均心率 RHR51 HRV119 Sleep6H6M
 - 2026-08-05：**骑行台-5区** 4x6min 183W(104%FTP) RHR55 HRV91 Sleep6H32M [fit](bike_inside/32周_08_05_104%.fit)
-- 2026-08-05：**骑行台-3区** 80min 141W(80%FTP) RHR54 HRV72 Sleep5H21M [fit](bike_inside/32周_08_06_80%.fit)
+- 2026-08-06：**骑行台-3区** 80min 141W(80%FTP) RHR54 HRV72 Sleep5H21M [fit](bike_inside/32周_08_06_80%.fit)
+- 2026-08-07：通勤 65min 19公里 115平均心率 RHR55 HRV67 Sleep5H36M
+- 2026-08-08：RHR56 HRV77 Sleep4H47M
+- 2026-08-09：RHR60 HRV57 Sleep8H12M
 
 周33：峰值负荷（2026-08-10至2026-08-16）
 
@@ -129,6 +132,9 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 - 2026-08-12：RHR48 HRV78 Sleep5H36M
 - 2026-08-13：**骑行台-5区** 4x6min 187W(106%FTP) RHR51 HRV66 Sleep6H58M [fit](bike_inside/33周_08_13_106%.fit)
 - 2026-08-14：RHR HRV SleepHM
+- 2026-08-15：RHR HRV SleepHM
+- 2026-08-16：RHR HRV SleepHM
+
 
 
 ### 周34：减量周（2026-08-17至2026-08-23）
