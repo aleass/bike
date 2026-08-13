@@ -138,4 +138,11 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 
 
 ### 周34：减量周（2026-08-17至2026-08-23）
+- 2026-08-17：RHR HRV SleepHM
+- 2026-08-18：RHR HRV SleepHM
+- 2026-08-19：RHR HRV SleepHM
+- 2026-08-20：RHR HRV SleepHM
+- 2026-08-21：RHR HRV SleepHM
+- 2026-08-22：RHR HRV SleepHM
+- 2026-08-23：RHR HRV SleepHM
 
