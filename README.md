@@ -131,8 +131,8 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 - 2026-08-11：通勤 68min 19公里 112平均心率 RHR49 HRV65 Sleep5H52M
 - 2026-08-12：RHR48 HRV78 Sleep5H36M
 - 2026-08-13：**骑行台-5区** 4x6min 187W(106%FTP) RHR51 HRV66 Sleep6H58M [fit](bike_inside/33周_08_13_106%.fit)
-- 2026-08-14：RHR HRV SleepHM
-- 2026-08-15：RHR HRV SleepHM
+- 2026-08-14：RHR53 HRV75 Sleep5H16M
+- 2026-08-15：**骑行台-sts区** 30min 172W(98%FTP) RHR52 HRV91 Sleep4H45M [fit](bike_inside/33周_08_16_98%.fit)
 - 2026-08-16：RHR HRV SleepHM
 
 
