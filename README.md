@@ -94,7 +94,7 @@
 - 2026-07-08: **骑行台** 2x25min 153W(94%FTP) RHR50 HRV77 Sleep5H34M [fit](bike_inside/28周_07_08_94%.fit)
 - 2026-07-09: RHR50 HRV87 Sleep5H45M
 - 2026-07-10: 通勤 66min KM16.5 AHR107 RHR52 HRV76 Sleep4H21M
-- 2026-07-11: **骑行台** 2x20min，161W(99%FTP) 通勤 56min KM13.6 AHR122 RHR51 HRV83 Sleep4H51M [fit](bike_inside/28周_07_11_100%.fit)
+- 2026-07-11: **骑行台** 2x20min，161W(99%FTP) ｜ 通勤 56min KM13.6 AHR122 RHR51 HRV83 Sleep4H51M [fit](bike_inside/28周_07_11_100%.fit)
 - 2026-07-12: RHR54 HRV71 Sleep4H30M
 
 #### 周29
@@ -128,10 +128,10 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 
 - 2026-07-27: 通勤 68min KM19 AHR120 RHR52 HRV73 Sleep5H34M
 - 2026-07-28: 通勤 32min KM9 AHR117 RHR51 HRV105 Sleep5H34M
-- 2026-07-29: **骑行台-5区** 3x8min 184W(105%FTP)  通勤 32min KM9.4 AHR116 RHR53 HRV94 Sleep6H44M [fit](bike_inside/31周_07_29_105%.fit)
-- 2026-07-30: **骑行台-3区** 90min 137W(78%FTP)  通勤 30min KM9.4 AHR121 RHR53 HRV68 Sleep5H54M [fit](bike_inside/31周_07_30_78%.fit)
+- 2026-07-29: **骑行台-5区** 3x8min 184W(105%FTP) ｜ 通勤 32min KM9.4 AHR116 RHR53 HRV94 Sleep6H44M [fit](bike_inside/31周_07_29_105%.fit)
+- 2026-07-30: **骑行台-3区** 90min 137W(78%FTP) ｜ 通勤 30min KM9.4 AHR121 RHR53 HRV68 Sleep5H54M [fit](bike_inside/31周_07_30_78%.fit)
 - 2026-07-AHR31: 117 RHR55 HRV105 Sleep5H34M
-- 2026-08-01: **骑行台-sts区** 45min 168W(96%FTP) 通勤 32min KM9.4 AHR122 RHR47 HRV115 Sleep4H57M [fit](bike_inside/31周_08_01_96%.fit)
+- 2026-08-01: **骑行台-sts区** 45min 168W(96%FTP) ｜ 通勤 32min KM9.4 AHR122 RHR47 HRV115 Sleep4H57M [fit](bike_inside/31周_08_01_96%.fit)
 - 2026-08-02: **骑行台-LSD** 4hour 112W(64%FTP) RHR52 HRV88 Sleep8H [fit](bike_inside/31周_08_02_64%.fit)
 
 
@@ -139,20 +139,20 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 
 - 2026-08-03: 通勤 61min KM18.5 AHR120 RHR52 HRV47 Sleep4H44M
 - 2026-08-04: 通勤 70min KM19 AHR109 RHR51 HRV119 Sleep6H6M
-- 2026-08-05: **骑行台-5区** 4x6min 183W(104%FTP)  通勤 32min KM9.4 AHR124 RHR55 HRV91 Sleep6H32M [fit](bike_inside/32周_08_05_104%.fit)
-- 2026-08-06: **骑行台-3区** 80min 141W(80%FTP)  通勤 33min KM9.4 AHR117 RHR54 HRV72 Sleep5H21M [fit](bike_inside/32周_08_06_80%.fit)
+- 2026-08-05: **骑行台-5区** 4x6min 183W(104%FTP) ｜ 通勤 32min KM9.4 AHR124 RHR55 HRV91 Sleep6H32M [fit](bike_inside/32周_08_05_104%.fit)
+- 2026-08-06: **骑行台-3区** 80min 141W(80%FTP) ｜ 通勤 33min KM9.4 AHR117 RHR54 HRV72 Sleep5H21M [fit](bike_inside/32周_08_06_80%.fit)
 - 2026-08-07: 通勤 65min KM19 AHR115 RHR55 HRV67 Sleep5H36M
 - 2026-08-08: 通勤 33min KM9.4 AHR113 RHR56 HRV77 Sleep4H47M
 - 2026-08-09: RHR60 HRV57 Sleep8H12M
 
 #### 周33: 峰值负荷(2026-08-10至2026-08-16)
 
-- 2026-08-10: **骑行台-sts区** 2x20min 168W(96%FTP) 通勤 65min KM19.2 AHR122 RHR51 HRV79 Sleep4H44M [fit](bike_inside/33周_08_10_96%.fit)
+- 2026-08-10: **骑行台-sts区** 2x20min 168W(96%FTP) ｜ 通勤 65min KM19.2 AHR122 RHR51 HRV79 Sleep4H44M [fit](bike_inside/33周_08_10_96%.fit)
 - 2026-08-11: 通勤 68min KM19 AHR112 RHR49 HRV65 Sleep5H52M
 - 2026-08-12: 通勤 37min KM11 AHR118 RHR48 HRV78 Sleep5H36M
-- 2026-08-13: **骑行台-5区** 4x6min 187W(106%FTP) 通勤 44min KM11.5 AHR114 RHR51 HRV66 Sleep6H58M [fit](bike_inside/33周_08_13_106%.fit)
+- 2026-08-13: **骑行台-5区** 4x6min 187W(106%FTP) ｜ 通勤 44min KM11.5 AHR114 RHR51 HRV66 Sleep6H58M [fit](bike_inside/33周_08_13_106%.fit)
 - 2026-08-14: RHR53 HRV75 Sleep5H16M
-- 2026-08-15: **骑行台-sts区** 30min 172W(98%FTP) 通勤 32min KM9.4 AHR121 RHR52 HRV91 Sleep4H45M [fit](bike_inside/33周_08_15_98%.fit)
+- 2026-08-15: **骑行台-sts区** 30min 172W(98%FTP) ｜ 通勤 32min KM9.4 AHR121 RHR52 HRV91 Sleep4H45M [fit](bike_inside/33周_08_15_98%.fit)
 - 2026-08-16: **骑行台-LSD** 4hour 113W(64%FTP) RHR54 HRV92 Sleep5H30M [fit](bike_inside/33周_08_16_64%.fit)
 
 #### 周34: 减量周(2026-08-17至2026-08-23)
@@ -169,13 +169,13 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 
 ### 周35: 重新加载(2026-08-24至2026-08-30)
 
-- 周一: 
-- 周二: 
-- 周三: **骑行台-5区** 4x6min 188W，组间恢复4min。
-- 周四: **骑行台-3区** 60min 147W；可做10–15min核心训练。
-- 周五: 休息。
-- 周六: **骑行台-STS区** 2x20min 168–170W，组间恢复5min；完成良好再做腿部力量。
-- 周日: **骑行台-LSD** 180min 108–110W；前20min后心率大部分控制在140以内，不持续超过145。
+- 周一: RHR48 HRV75 Sleep4H31M
+- 周二: 通勤 70min KM19 AHR110 RHR48 HRV88 Sleep5H4M
+- 周三: **骑行台-5区** 4x6min 190W(108%FTP) ｜ 通勤 30min 9KM AHR122 RHR47 HRV82 Sleep5H21M  [fit](bike_inside/35周_08_27_108%.fit)
+- 周四: **骑行台-3区** 通勤 min KM AHR RHR HRV SleepHM
+- 周五: 通勤 min KM AHR RHR HRV SleepHM
+- 周六: **骑行台-STS区** 通勤 min KM AHR RHR HRV SleepHM
+- 周日: **骑行台-LSD** 通勤 min KM AHR RHR HRV SleepHM
 
 ### 周36: 负荷递增(2026-08-31至2026-09-06)
 
@@ -207,5 +207,4 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 - 周六: **骑行台-CP20测试** 20min最大可持续平均功率；使用与2026-07-25相同设备和测试流程，避免前段冲得过高。
 - 周日: 休息或90–120min 100–109W恢复骑；根据CP20测试后的腿部状态决定，不安排4h LSD。
 
-若某周5区最后一组功率无法维持、踏频持续下降，或STS后半段出现明显掉功率，则下一周不递增，重复上一周已完成的结构。新的FTP、训练功率和后续周期在CP20测试后更新。
 
