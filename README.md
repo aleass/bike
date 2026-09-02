@@ -181,7 +181,7 @@ LSD每小时补充约40–60克碳水，室内注意风扇、补水和电解质�
 
 - 周一: 51RHR 87HRV Sleep4H39M
 - 周二: **骑行台-5区**  4x6min 191W(109%FTP) ｜ 通勤 77min 19.3KM 94AHR 48RHR 88HRV Sleep6H6M  [fit](bike_inside/36周_09_01_109%.fit)
-- 周三: **骑行台-3区**  通勤 min KM AHR RHR HRV SleepHM
+- 周三: **骑行台-3区**  90min 143W(81%FTP) ｜ 通勤 65min 19.1KM 98AHR 52RHR 75HRV Sleep5H4M  [fit](bike_inside/36周_09_02_81%.fit)
 - 周四: 通勤 min KM AHR RHR HRV SleepHM
 - 周五: 通勤 min KM AHR RHR HRV SleepHM
 - 周六: **骑行台-STS区** 通勤 min KM AHR RHR HRV SleepHM
