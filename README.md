@@ -186,7 +186,7 @@
 - 周四: 通勤 70min 19KM 107AHR 54RHR 66HRV Sleep6H0M
 - 周五: 通勤 70min 19KM 107AHR 54RHR 81HRV Sleep6H56M
 - 周六: **4区** 20*2 175W(100%FTP) | 140min 33KM 103AHR 53RHR 71HRV Sleep7H0M [fit](bike_inside/36周_09_05_100%.fit)
-- 周日: **2区** 通勤 min KM AHR RHR HRV SleepHM
+- 周日: **2区** 49RHR 90HRV Sleep9H22M [fit](bike_inside/36周_09_06_66%.fit)
 
 ### 周37: 峰值负荷(2026-09-07至2026-09-13)
 
