@@ -52,7 +52,7 @@
 
 推荐：
 - 103%～106% FTP    4×(6-8+3)分钟        FTP专项性最好，适合长间歇
-- 106%～110% FTP    4x(4-6+3)  分钟	     同时提高FTP与VO₂max
+- 106%～110% FTP    4x(4-6+3)分钟	     同时提高FTP与VO₂max
 
 
 
@@ -66,13 +66,8 @@
 - 周六: 甜区/4区训练，骑行后进行腿部力量。
 - 周日: 2区2区。
 
-数据归档与后续分析约定
-
-- [27–30周周期总结](TRAINING_RECORD.md): 本轮3+1的详细结论、2区心率异常处理和后续训练衔接。
-- [训练归档工作簿](training_data/training_archive.xlsx): 活动、区间、每日恢复、周汇总和计算方法。
-- `training_data/*.csv`: 便于后续直接追加和重新汇总。
-- `training_data/fit_analysis.json`: FIT解析后的机器可读数据。
-- 后续分析先读取README和周期总结；只有复核具体区间或加入新训练时才重新查看FIT。
+# 数据归档与后续分析约定
+每次首次读取文件后，把文件里面的有效信息提取出来，使用最方便的格式记录，下次有需要直接读取该文件。
 
 
 # 训练计划和方式(3+1减量周): 
@@ -170,42 +165,42 @@
 
 ### 周35: 重新加载(2026-08-24至2026-08-30)
 
-- 周一: 48RHR 75HRV Sleep4H31M
-- 周二: 通勤 70min KM19 110AHR 48RHR 88HRV Sleep5H4M
-- 周三: **5区** 4x6min 190W(108%FTP) ｜ 通勤 30min 9KM 122AHR 47RHR 82HRV Sleep5H21M  [fit](bike_inside/35周_08_27_108%.fit)
-- 周四: **3区** 通勤 31min 8.6KM 116AHR 49RHR 64HRV Sleep5H25M
-- 周五: 通勤 69min 19KM 107AHR 51RHR 91HRV Sleep5H40M
-- 周六: **4区** 20min + 10min 175W(100%FTP) ｜ 通勤 30min 9KM 121AHR 49RHR 86HRV Sleep4H39M  [fit](bike_inside/35周_08_29_100%.fit)
-- 周日: 51RHR 74HRV Sleep7H31M
+- 2026-08-24: 48RHR 75HRV Sleep4H31M
+- 2026-08-25: 通勤 70min KM19 110AHR 48RHR 88HRV Sleep5H4M
+- 2026-08-26: **5区** 4x6min 190W(108%FTP) ｜ 通勤 30min 9KM 122AHR 47RHR 82HRV Sleep5H21M  [fit](bike_inside/35周_08_27_108%.fit)
+- 2026-08-27: **3区** 通勤 31min 8.6KM 116AHR 49RHR 64HRV Sleep5H25M
+- 2026-08-28: 通勤 69min 19KM 107AHR 51RHR 91HRV Sleep5H40M
+- 2026-08-29: **4区** 20min + 10min 175W(100%FTP) ｜ 通勤 30min 9KM 121AHR 49RHR 86HRV Sleep4H39M  [fit](bike_inside/35周_08_29_100%.fit)
+- 2026-08-30: 51RHR 74HRV Sleep7H31M
 
 ### 周36: 负荷递增(2026-08-31至2026-09-06)
 
-- 周一: 51RHR 87HRV Sleep4H39M
-- 周二: **5区**  4x6min 191W(109%FTP) ｜ 通勤 77min 19.3KM 94AHR 48RHR 88HRV Sleep6H6M  [fit](bike_inside/36周_09_01_109%.fit)
-- 周三: **3区**  90min 143W(81%FTP) ｜ 通勤 65min 19.1KM 98AHR 52RHR 75HRV Sleep5H4M  [fit](bike_inside/36周_09_02_81%.fit)
-- 周四: 通勤 70min 19KM 107AHR 54RHR 66HRV Sleep6H0M
-- 周五: 通勤 70min 19KM 107AHR 54RHR 81HRV Sleep6H56M
-- 周六: **4区** 20*2 175W(100%FTP) | 140min 33KM 103AHR 53RHR 71HRV Sleep7H0M [fit](bike_inside/36周_09_05_100%.fit)
-- 周日: **2区** 49RHR 90HRV Sleep9H22M [fit](bike_inside/36周_09_06_66%.fit)
+- 2026-08-31: 51RHR 87HRV Sleep4H39M
+- 2026-09-01: **5区**  4x6min 191W(109%FTP) ｜ 通勤 77min 19.3KM 94AHR 48RHR 88HRV Sleep6H6M  [fit](bike_inside/36周_09_01_109%.fit)
+- 2026-09-02: **3区**  90min 143W(81%FTP) ｜ 通勤 65min 19.1KM 98AHR 52RHR 75HRV Sleep5H4M  [fit](bike_inside/36周_09_02_81%.fit)
+- 2026-09-03: 通勤 70min 19KM 107AHR 54RHR 66HRV Sleep6H0M
+- 2026-09-04: 通勤 70min 19KM 107AHR 54RHR 81HRV Sleep6H56M
+- 2026-09-05: **4区** 20*2 175W(100%FTP) | 140min 33KM 103AHR 53RHR 71HRV Sleep7H0M [fit](bike_inside/36周_09_05_100%.fit)
+- 2026-09-06: **2区** 240min 116W 50RHR 90HRV Sleep9H22M [fit](bike_inside/36周_09_06_66%.fit)
 
 ### 周37: 峰值负荷(2026-09-07至2026-09-13)
 
-- 周一: 通勤 min KM AHR RHR HRV SleepHM
-- 周二: 通勤 min KM AHR RHR HRV SleepHM
-- 周三: 通勤 min KM AHR RHR HRV SleepHM
-- 周四: 通勤 min KM AHR RHR HRV SleepHM
-- 周五: 通勤 min KM AHR RHR HRV SleepHM
-- 周六: 通勤 min KM AHR RHR HRV SleepHM
-- 周日: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-07: 通勤 80min 19KM 97AHR 49RHR 74HRV Sleep5H33M
+- 2026-09-08: 通勤 80min 23KM 114AHR 48RHR 92HRV Sleep5H56M
+- 2026-09-09: 4x6min 194W(110%FTP) ｜ 通勤 32min 9.53KM 119AHR 49RHR 80HRV Sleep6H10M [fit](bike_inside/37周_09_09_110%.fit)
+- 2026-09-10: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-11: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-12: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-13: 通勤 min KM AHR RHR HRV SleepHM
 
 ### 周38: 减量与CP20测试(2026-09-14至2026-09-20)
 
-- 周一: 休息；通勤优先选择短路线。
-- 周二: 休息或仅轻松通勤。
-- 周三: **CP20激活** 25–35min，含3x30s 210–220W、组间3min轻松骑。
-- 周四: 仅轻松通勤，不做3区训练。
-- 周五: 休息；通勤优先选择短路线，保证碳水和睡眠。
-- 周六: **CP20测试** 20min最大可持续平均功率；使用与2026-07-25相同设备和测试流程，避免前段冲得过高。
-- 周日: 休息或90–120min 100–109W恢复骑；根据CP20测试后的腿部状态决定，不安排4h 2区。
+- 2026-09-14: 休息；通勤优先选择短路线。
+- 2026-09-15: 休息或仅轻松通勤。
+- 2026-09-16: **CP20激活** 25–35min，含3x30s 210–220W、组间3min轻松骑。
+- 2026-09-17: 仅轻松通勤，不做3区训练。
+- 2026-09-18: 休息；通勤优先选择短路线，保证碳水和睡眠。
+- 2026-09-19: **CP20测试** 20min最大可持续平均功率；使用与2026-07-25相同设备和测试流程，避免前段冲得过高。
+- 2026-09-20: 休息或90–120min 100–109W恢复骑；根据CP20测试后的腿部状态决定，不安排4h 2区。
 
 
