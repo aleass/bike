@@ -1,0 +1,3189 @@
+{
+  "schema_version": "1.0.0",
+  "activity_id": "09周_02_24_1633_igps44928320",
+  "source": {
+    "fit_path": "bike_inside/09周_02_24_1633_igps44928320.fit",
+    "sha256": "e2fedf3843b2a8eb2eacdc021553a727c65f283c3b321ab3002668957b923f09",
+    "size_bytes": 165904,
+    "mtime_ns": 1788981970411699500,
+    "extractor_sha256": "64686176b0634260a7a16acd04bfeaefff7591d82b590a2b3d7da755f75ccf7c",
+    "context_sha256": "43734555191595aabbeca12b43446c588eac5cfe46008c24c4f187062e7605b2"
+  },
+  "context": {
+    "date_local": "2026-02-24",
+    "page_start_local": "2026-02-24 16:33",
+    "mode": "indoor",
+    "mode_source": "iGPSPORT activity label; not inferred from GPS or power",
+    "kind": "interval",
+    "zone": null,
+    "ftp_reference_w": null,
+    "ftp_source": "unconfirmed; do not substitute device reference or later FTP",
+    "declared_target_w": null,
+    "declared_work_durations_s": [],
+    "readme_line": null,
+    "readiness": {},
+    "readiness_flags": [],
+    "declaration_semantics": "No original prescription supplied. All segmentation and class labels are retrospective FIT observations.",
+    "classification_basis": "Steady if P25 >= 0.82*P75 and VI <1.08; otherwise interval-like. Inspect segments/quality before interpreting.",
+    "observed_detection_reference_w": 98.0,
+    "detection_reference_method": "75th percentile of recorded power including zeros; boundary aid, not FTP or prescribed target"
+  },
+  "user_annotations": {
+    "detection_reference_w": 98.0
+  },
+  "recording": {
+    "first_record_utc": "2026-02-24T08:33:17",
+    "last_record_utc": "2026-02-24T09:54:41",
+    "first_record_utc_plus_8": "2026-02-24T16:33:17",
+    "date_authority": "iGPSPORT displayed local date; prior README dates remain unchanged"
+  },
+  "session": {
+    "span_s": 4885,
+    "recorded_s": 4698,
+    "missing_record_s": 187,
+    "valid_power_s": 4691,
+    "valid_hr_s": 4617,
+    "valid_cadence_s": 4691,
+    "timer_paused_s": 192,
+    "avg_power_w": 84.023,
+    "np_w": 100.449,
+    "np_valid_30s_windows": 4401,
+    "vi": 1.195,
+    "power_p05_w": 0.0,
+    "power_p95_w": 136.0,
+    "max_power_w": 159.0,
+    "avg_hr_bpm": 135.641,
+    "max_hr_bpm": 170.0,
+    "raw_avg_hr_bpm": 135.641,
+    "raw_max_hr_bpm": 170.0,
+    "avg_cadence_rpm": 88.45,
+    "cadence_p05_rpm": 0.0,
+    "avg_nonzero_cadence_rpm": 94.948,
+    "zero_power_s": 318,
+    "zero_cadence_s": 321,
+    "observed_work_kj": 394.153,
+    "avg_device_temperature_c": 25.657,
+    "avg_power_pct_ftp": null,
+    "device_timer_s": 4693.0,
+    "record_timestamp_elapsed_s": 4884,
+    "estimated_tss": null
+  },
+  "device_session": {
+    "avg_altitude": 38.2,
+    "avg_cadence": 94,
+    "avg_grade": 0.0,
+    "avg_heart_rate": 135,
+    "avg_left_pedal_smoothness": null,
+    "avg_left_torque_effectiveness": null,
+    "avg_neg_grade": 0.0,
+    "avg_neg_vertical_speed": 0.0,
+    "avg_pos_grade": 0.0,
+    "avg_pos_vertical_speed": 0.0,
+    "avg_power": 84,
+    "avg_right_pedal_smoothness": null,
+    "avg_right_torque_effectiveness": null,
+    "avg_speed": 4.607,
+    "avg_temperature": 25,
+    "enhanced_avg_altitude": 38.2,
+    "enhanced_avg_speed": 4.607,
+    "enhanced_max_altitude": 40.4,
+    "enhanced_max_speed": 5.636,
+    "enhanced_min_altitude": 36.4,
+    "event": "session",
+    "event_type": "stop",
+    "first_lap_index": 0,
+    "intensity_factor": 0.666,
+    "left_right_balance": null,
+    "max_altitude": 40.4,
+    "max_cadence": 119,
+    "max_heart_rate": 170,
+    "max_neg_grade": 0.0,
+    "max_neg_vertical_speed": 0.0,
+    "max_pos_grade": 0.0,
+    "max_pos_vertical_speed": 0.0,
+    "max_power": 159,
+    "max_speed": 5.636,
+    "max_temperature": 27,
+    "message_index": 1,
+    "min_altitude": 36.4,
+    "min_heart_rate": 91,
+    "nec_lat": 0,
+    "nec_long": 0,
+    "normalized_power": 98,
+    "num_laps": 1,
+    "sport": "cycling",
+    "start_position_lat": null,
+    "start_position_long": null,
+    "start_time": "2026-02-24T08:33:17",
+    "sub_sport": "indoor_cycling",
+    "swc_lat": 0,
+    "swc_long": 0,
+    "time_in_cadence_zone": [335.0, 43.0, 3347.0, 964.0, 0.0, 0.0],
+    "time_in_hr_zone": [1052.168, 5.0, 0.0, 0.0, 0.0],
+    "time_in_power_zone": [1455.0, 2312.0, 377.0, 542.0, 3.0, 0.0, 0.0],
+    "timestamp": "2026-02-24T09:54:41",
+    "total_ascent": 0,
+    "total_calories": 505,
+    "total_descent": 0,
+    "total_distance": 21624.9,
+    "total_elapsed_time": 4884.0,
+    "total_moving_time": 4693.0,
+    "total_timer_time": 4693.0,
+    "training_stress_score": 57.9,
+    "unknown_106": 0
+  },
+  "device_laps": [
+    {
+      "avg_altitude": 38.2,
+      "avg_cadence": 94,
+      "avg_grade": 0.0,
+      "avg_heart_rate": 135,
+      "avg_left_pedal_smoothness": null,
+      "avg_left_torque_effectiveness": null,
+      "avg_neg_grade": 0.0,
+      "avg_neg_vertical_speed": 0.0,
+      "avg_pos_grade": 0.0,
+      "avg_pos_vertical_speed": 0.0,
+      "avg_power": 84,
+      "avg_right_pedal_smoothness": null,
+      "avg_right_torque_effectiveness": null,
+      "avg_speed": 4.607,
+      "avg_temperature": 25,
+      "end_position_lat": null,
+      "end_position_long": null,
+      "enhanced_avg_altitude": 38.2,
+      "enhanced_avg_speed": 4.607,
+      "enhanced_max_altitude": 40.4,
+      "enhanced_max_speed": 5.636,
+      "enhanced_min_altitude": 36.4,
+      "event": "lap",
+      "event_type": "stop",
+      "lap_trigger": "position_lap",
+      "left_right_balance": null,
+      "max_altitude": 40.4,
+      "max_cadence": 119,
+      "max_heart_rate": 170,
+      "max_neg_grade": 0.0,
+      "max_neg_vertical_speed": 0.0,
+      "max_pos_grade": 0.0,
+      "max_pos_vertical_speed": 0.0,
+      "max_power": 159,
+      "max_speed": 5.636,
+      "max_temperature": 27,
+      "message_index": 1,
+      "min_altitude": 36.4,
+      "min_heart_rate": 91,
+      "normalized_power": 98,
+      "sport": "cycling",
+      "start_position_lat": null,
+      "start_position_long": null,
+      "start_time": "2026-02-24T08:33:17",
+      "sub_sport": "indoor_cycling",
+      "timestamp": "2026-02-24T09:54:41",
+      "total_ascent": 0,
+      "total_calories": 505,
+      "total_descent": 0,
+      "total_distance": 21624.9,
+      "total_elapsed_time": 4884.0,
+      "total_moving_time": 4693.0,
+      "total_timer_time": 4693.0
+    }
+  ],
+  "quality": {
+    "flags": ["missing_record_seconds_not_interpolated", "fragmented_work_sets_require_context", "retrospective_classification_not_original_plan", "historical_ftp_unconfirmed_no_zone_or_recomputed_tss"],
+    "raw_record_count": 4698,
+    "duplicate_timestamp_count": 0,
+    "records_without_timestamp": 0,
+    "missing_records": [
+      {
+        "start_s": 24,
+        "end_s_exclusive": 44,
+        "duration_s": 20,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 432,
+        "end_s_exclusive": 495,
+        "duration_s": 63,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 778,
+        "end_s_exclusive": 785,
+        "duration_s": 7,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 1617,
+        "end_s_exclusive": 1645,
+        "duration_s": 28,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3215,
+        "end_s_exclusive": 3229,
+        "duration_s": 14,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3532,
+        "end_s_exclusive": 3533,
+        "duration_s": 1,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3638,
+        "end_s_exclusive": 3679,
+        "duration_s": 41,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 4359,
+        "end_s_exclusive": 4366,
+        "duration_s": 7,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 4399,
+        "end_s_exclusive": 4405,
+        "duration_s": 6,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      }
+    ],
+    "timer_pauses": [
+      {
+        "start_s": 23.0,
+        "end_s_exclusive": 43.0,
+        "elapsed_s": 20.0,
+        "trigger": "auto"
+      },
+      {
+        "start_s": 431.0,
+        "end_s_exclusive": 495.0,
+        "elapsed_s": 64.0,
+        "trigger": "auto"
+      },
+      {
+        "start_s": 777.0,
+        "end_s_exclusive": 784.0,
+        "elapsed_s": 7.0,
+        "trigger": "manual"
+      },
+      {
+        "start_s": 1616.0,
+        "end_s_exclusive": 1644.0,
+        "elapsed_s": 28.0,
+        "trigger": "manual"
+      },
+      {
+        "start_s": 3214.0,
+        "end_s_exclusive": 3229.0,
+        "elapsed_s": 15.0,
+        "trigger": "auto"
+      },
+      {
+        "start_s": 3531.0,
+        "end_s_exclusive": 3532.0,
+        "elapsed_s": 1.0,
+        "trigger": "manual"
+      },
+      {
+        "start_s": 3637.0,
+        "end_s_exclusive": 3678.0,
+        "elapsed_s": 41.0,
+        "trigger": "auto"
+      },
+      {
+        "start_s": 3679.0,
+        "end_s_exclusive": 3680.0,
+        "elapsed_s": 1.0,
+        "trigger": "auto"
+      },
+      {
+        "start_s": 4358.0,
+        "end_s_exclusive": 4366.0,
+        "elapsed_s": 8.0,
+        "trigger": "auto"
+      },
+      {
+        "start_s": 4398.0,
+        "end_s_exclusive": 4405.0,
+        "elapsed_s": 7.0,
+        "trigger": "auto"
+      }
+    ],
+    "zero_power_runs": [
+      {
+        "start_s": 307,
+        "end_s_exclusive": 309,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 114.0
+      },
+      {
+        "start_s": 339,
+        "end_s_exclusive": 343,
+        "duration_s": 4,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 119.25
+      },
+      {
+        "start_s": 383,
+        "end_s_exclusive": 432,
+        "duration_s": 49,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 105.917
+      },
+      {
+        "start_s": 682,
+        "end_s_exclusive": 683,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 116.0
+      },
+      {
+        "start_s": 695,
+        "end_s_exclusive": 696,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 115.0
+      },
+      {
+        "start_s": 725,
+        "end_s_exclusive": 778,
+        "duration_s": 53,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 108.604
+      },
+      {
+        "start_s": 785,
+        "end_s_exclusive": 787,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 100.5
+      },
+      {
+        "start_s": 1590,
+        "end_s_exclusive": 1617,
+        "duration_s": 27,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 127.111
+      },
+      {
+        "start_s": 2658,
+        "end_s_exclusive": 2660,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 136.0
+      },
+      {
+        "start_s": 2832,
+        "end_s_exclusive": 2834,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 139.0
+      },
+      {
+        "start_s": 2948,
+        "end_s_exclusive": 2968,
+        "duration_s": 20,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 132.8
+      },
+      {
+        "start_s": 3056,
+        "end_s_exclusive": 3057,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 138.0
+      },
+      {
+        "start_s": 3066,
+        "end_s_exclusive": 3084,
+        "duration_s": 18,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 135.556
+      },
+      {
+        "start_s": 3201,
+        "end_s_exclusive": 3204,
+        "duration_s": 3,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 145.0
+      },
+      {
+        "start_s": 3533,
+        "end_s_exclusive": 3536,
+        "duration_s": 3,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 161.333
+      },
+      {
+        "start_s": 3544,
+        "end_s_exclusive": 3549,
+        "duration_s": 5,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 152.6
+      },
+      {
+        "start_s": 3592,
+        "end_s_exclusive": 3638,
+        "duration_s": 46,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 126.31
+      },
+      {
+        "start_s": 3679,
+        "end_s_exclusive": 3682,
+        "duration_s": 3,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 111.667
+      },
+      {
+        "start_s": 3690,
+        "end_s_exclusive": 3692,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 114.5
+      },
+      {
+        "start_s": 3695,
+        "end_s_exclusive": 3716,
+        "duration_s": 21,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 117.286
+      },
+      {
+        "start_s": 3809,
+        "end_s_exclusive": 3810,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 119.0
+      },
+      {
+        "start_s": 3819,
+        "end_s_exclusive": 3820,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 124.0
+      },
+      {
+        "start_s": 3823,
+        "end_s_exclusive": 3824,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 123.0
+      },
+      {
+        "start_s": 3842,
+        "end_s_exclusive": 3843,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 128.0
+      },
+      {
+        "start_s": 3867,
+        "end_s_exclusive": 3869,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 123.5
+      },
+      {
+        "start_s": 4176,
+        "end_s_exclusive": 4182,
+        "duration_s": 6,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 162.833
+      },
+      {
+        "start_s": 4184,
+        "end_s_exclusive": 4190,
+        "duration_s": 6,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 161.833
+      },
+      {
+        "start_s": 4290,
+        "end_s_exclusive": 4291,
+        "duration_s": 1,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 124.0
+      },
+      {
+        "start_s": 4339,
+        "end_s_exclusive": 4345,
+        "duration_s": 6,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 117.667
+      },
+      {
+        "start_s": 4375,
+        "end_s_exclusive": 4398,
+        "duration_s": 23,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 105.0
+      },
+      {
+        "start_s": 4709,
+        "end_s_exclusive": 4712,
+        "duration_s": 3,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 167.333
+      },
+      {
+        "start_s": 4883,
+        "end_s_exclusive": 4885,
+        "duration_s": 2,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 133.0
+      }
+    ],
+    "zero_cadence_runs": [
+      {
+        "start_s": 307,
+        "end_s_exclusive": 310,
+        "duration_s": 3,
+        "avg_power_w": 14.333,
+        "raw_avg_hr_bpm": 114.0
+      },
+      {
+        "start_s": 339,
+        "end_s_exclusive": 344,
+        "duration_s": 5,
+        "avg_power_w": 18.0,
+        "raw_avg_hr_bpm": 119.0
+      },
+      {
+        "start_s": 384,
+        "end_s_exclusive": 432,
+        "duration_s": 48,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 105.478
+      },
+      {
+        "start_s": 682,
+        "end_s_exclusive": 684,
+        "duration_s": 2,
+        "avg_power_w": 7.5,
+        "raw_avg_hr_bpm": 116.0
+      },
+      {
+        "start_s": 695,
+        "end_s_exclusive": 697,
+        "duration_s": 2,
+        "avg_power_w": 23.0,
+        "raw_avg_hr_bpm": 115.0
+      },
+      {
+        "start_s": 725,
+        "end_s_exclusive": 778,
+        "duration_s": 53,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 108.604
+      },
+      {
+        "start_s": 785,
+        "end_s_exclusive": 788,
+        "duration_s": 3,
+        "avg_power_w": 28.0,
+        "raw_avg_hr_bpm": 100.667
+      },
+      {
+        "start_s": 1590,
+        "end_s_exclusive": 1617,
+        "duration_s": 27,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 127.111
+      },
+      {
+        "start_s": 2447,
+        "end_s_exclusive": 2449,
+        "duration_s": 2,
+        "avg_power_w": 37.0,
+        "raw_avg_hr_bpm": 141.0
+      },
+      {
+        "start_s": 2658,
+        "end_s_exclusive": 2661,
+        "duration_s": 3,
+        "avg_power_w": 9.0,
+        "raw_avg_hr_bpm": 136.0
+      },
+      {
+        "start_s": 2832,
+        "end_s_exclusive": 2835,
+        "duration_s": 3,
+        "avg_power_w": 9.333,
+        "raw_avg_hr_bpm": 138.667
+      },
+      {
+        "start_s": 2951,
+        "end_s_exclusive": 2968,
+        "duration_s": 17,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 132.059
+      },
+      {
+        "start_s": 3056,
+        "end_s_exclusive": 3059,
+        "duration_s": 3,
+        "avg_power_w": 7.667,
+        "raw_avg_hr_bpm": 138.333
+      },
+      {
+        "start_s": 3068,
+        "end_s_exclusive": 3085,
+        "duration_s": 17,
+        "avg_power_w": 3.235,
+        "raw_avg_hr_bpm": 134.824
+      },
+      {
+        "start_s": 3201,
+        "end_s_exclusive": 3205,
+        "duration_s": 4,
+        "avg_power_w": 16.0,
+        "raw_avg_hr_bpm": 145.0
+      },
+      {
+        "start_s": 3534,
+        "end_s_exclusive": 3537,
+        "duration_s": 3,
+        "avg_power_w": 10.667,
+        "raw_avg_hr_bpm": 160.333
+      },
+      {
+        "start_s": 3548,
+        "end_s_exclusive": 3551,
+        "duration_s": 3,
+        "avg_power_w": 13.333,
+        "raw_avg_hr_bpm": 153.0
+      },
+      {
+        "start_s": 3592,
+        "end_s_exclusive": 3638,
+        "duration_s": 46,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 126.31
+      },
+      {
+        "start_s": 3679,
+        "end_s_exclusive": 3683,
+        "duration_s": 4,
+        "avg_power_w": 11.5,
+        "raw_avg_hr_bpm": 111.0
+      },
+      {
+        "start_s": 3695,
+        "end_s_exclusive": 3717,
+        "duration_s": 22,
+        "avg_power_w": 0.773,
+        "raw_avg_hr_bpm": 117.455
+      },
+      {
+        "start_s": 3809,
+        "end_s_exclusive": 3813,
+        "duration_s": 4,
+        "avg_power_w": 15.5,
+        "raw_avg_hr_bpm": 119.25
+      },
+      {
+        "start_s": 3819,
+        "end_s_exclusive": 3821,
+        "duration_s": 2,
+        "avg_power_w": 8.5,
+        "raw_avg_hr_bpm": 123.5
+      },
+      {
+        "start_s": 3823,
+        "end_s_exclusive": 3825,
+        "duration_s": 2,
+        "avg_power_w": 10.5,
+        "raw_avg_hr_bpm": 123.5
+      },
+      {
+        "start_s": 3842,
+        "end_s_exclusive": 3845,
+        "duration_s": 3,
+        "avg_power_w": 9.0,
+        "raw_avg_hr_bpm": 127.333
+      },
+      {
+        "start_s": 3869,
+        "end_s_exclusive": 3871,
+        "duration_s": 2,
+        "avg_power_w": 10.0,
+        "raw_avg_hr_bpm": 123.5
+      },
+      {
+        "start_s": 4179,
+        "end_s_exclusive": 4183,
+        "duration_s": 4,
+        "avg_power_w": 5.5,
+        "raw_avg_hr_bpm": 161.75
+      },
+      {
+        "start_s": 4187,
+        "end_s_exclusive": 4191,
+        "duration_s": 4,
+        "avg_power_w": 3.25,
+        "raw_avg_hr_bpm": 160.0
+      },
+      {
+        "start_s": 4290,
+        "end_s_exclusive": 4293,
+        "duration_s": 3,
+        "avg_power_w": 16.667,
+        "raw_avg_hr_bpm": 123.333
+      },
+      {
+        "start_s": 4342,
+        "end_s_exclusive": 4346,
+        "duration_s": 4,
+        "avg_power_w": 6.0,
+        "raw_avg_hr_bpm": 117.0
+      },
+      {
+        "start_s": 4379,
+        "end_s_exclusive": 4398,
+        "duration_s": 19,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": 105.0
+      },
+      {
+        "start_s": 4709,
+        "end_s_exclusive": 4713,
+        "duration_s": 4,
+        "avg_power_w": 21.25,
+        "raw_avg_hr_bpm": 167.0
+      }
+    ],
+    "missing_power_runs": [
+      {
+        "start_s": 23,
+        "end_s_exclusive": 44,
+        "duration_s": 21,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": 116.0
+      },
+      {
+        "start_s": 432,
+        "end_s_exclusive": 495,
+        "duration_s": 63,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 778,
+        "end_s_exclusive": 785,
+        "duration_s": 7,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 1617,
+        "end_s_exclusive": 1645,
+        "duration_s": 28,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3214,
+        "end_s_exclusive": 3230,
+        "duration_s": 16,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": 143.0
+      },
+      {
+        "start_s": 3532,
+        "end_s_exclusive": 3533,
+        "duration_s": 1,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3638,
+        "end_s_exclusive": 3679,
+        "duration_s": 41,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 4358,
+        "end_s_exclusive": 4367,
+        "duration_s": 9,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": 121.0
+      },
+      {
+        "start_s": 4398,
+        "end_s_exclusive": 4406,
+        "duration_s": 8,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": 105.0
+      }
+    ],
+    "missing_raw_hr_runs": [
+      {
+        "start_s": 24,
+        "end_s_exclusive": 44,
+        "duration_s": 20,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 399,
+        "end_s_exclusive": 424,
+        "duration_s": 25,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 432,
+        "end_s_exclusive": 495,
+        "duration_s": 63,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 778,
+        "end_s_exclusive": 785,
+        "duration_s": 7,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 1617,
+        "end_s_exclusive": 1645,
+        "duration_s": 28,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3215,
+        "end_s_exclusive": 3231,
+        "duration_s": 16,
+        "avg_power_w": 97.0,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3532,
+        "end_s_exclusive": 3533,
+        "duration_s": 1,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3615,
+        "end_s_exclusive": 3632,
+        "duration_s": 17,
+        "avg_power_w": 0.0,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 3638,
+        "end_s_exclusive": 3679,
+        "duration_s": 41,
+        "avg_power_w": null,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 4359,
+        "end_s_exclusive": 4396,
+        "duration_s": 37,
+        "avg_power_w": 21.172,
+        "raw_avg_hr_bpm": null
+      },
+      {
+        "start_s": 4399,
+        "end_s_exclusive": 4412,
+        "duration_s": 13,
+        "avg_power_w": 99.0,
+        "raw_avg_hr_bpm": null
+      }
+    ],
+    "hr_step_ge_10bpm": [],
+    "applied_exclusions": []
+  },
+  "timer_events": [
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T08:33:16"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T08:33:40"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "manual",
+      "timestamp": "2026-02-24T08:33:46"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T08:34:00"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T08:40:28"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T08:41:32"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "manual",
+      "timestamp": "2026-02-24T08:46:14"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T08:46:21"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "manual",
+      "timestamp": "2026-02-24T09:00:13"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:00:41"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T09:26:51"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:27:06"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "manual",
+      "timestamp": "2026-02-24T09:32:08"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:32:09"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T09:33:54"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "manual",
+      "timestamp": "2026-02-24T09:34:32"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:34:35"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T09:34:36"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:34:37"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T09:45:55"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:46:03"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop",
+      "timer_trigger": "auto",
+      "timestamp": "2026-02-24T09:46:35"
+    },
+    {
+      "event": "timer",
+      "event_type": "start",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:46:42"
+    },
+    {
+      "event": "timer",
+      "event_type": "stop_all",
+      "timer_trigger": null,
+      "timestamp": "2026-02-24T09:54:41"
+    },
+    {
+      "data": null,
+      "event": "session",
+      "event_type": "stop_disable_all",
+      "timestamp": "2026-02-24T09:54:41"
+    }
+  ],
+  "session_tail_windows_s": {
+    "60": {
+      "span_s": 60,
+      "recorded_s": 60,
+      "valid_power_s": 60,
+      "valid_hr_s": 60,
+      "avg_power_w": 69.817,
+      "avg_hr_bpm": 133.983,
+      "max_hr_bpm": 139.0,
+      "avg_cadence_rpm": 91.2,
+      "zero_power_s": 2,
+      "zero_cadence_s": 0
+    },
+    "180": {
+      "span_s": 180,
+      "recorded_s": 180,
+      "valid_power_s": 180,
+      "valid_hr_s": 180,
+      "avg_power_w": 71.983,
+      "avg_hr_bpm": 144.272,
+      "max_hr_bpm": 168.0,
+      "avg_cadence_rpm": 90.083,
+      "zero_power_s": 5,
+      "zero_cadence_s": 4
+    },
+    "300": {
+      "span_s": 300,
+      "recorded_s": 300,
+      "valid_power_s": 300,
+      "valid_hr_s": 300,
+      "avg_power_w": 96.21,
+      "avg_hr_bpm": 152.63,
+      "max_hr_bpm": 170.0,
+      "avg_cadence_rpm": 96.197,
+      "zero_power_s": 5,
+      "zero_cadence_s": 4
+    },
+    "600": {
+      "span_s": 600,
+      "recorded_s": 587,
+      "valid_power_s": 583,
+      "valid_hr_s": 550,
+      "avg_power_w": 95.863,
+      "avg_hr_bpm": 148.327,
+      "max_hr_bpm": 170.0,
+      "avg_cadence_rpm": 93.76,
+      "zero_power_s": 35,
+      "zero_cadence_s": 30
+    },
+    "900": {
+      "span_s": 900,
+      "recorded_s": 887,
+      "valid_power_s": 883,
+      "valid_hr_s": 850,
+      "avg_power_w": 96.292,
+      "avg_hr_bpm": 149.651,
+      "max_hr_bpm": 170.0,
+      "avg_cadence_rpm": 94.179,
+      "zero_power_s": 47,
+      "zero_cadence_s": 38
+    },
+    "1200": {
+      "span_s": 1200,
+      "recorded_s": 1187,
+      "valid_power_s": 1183,
+      "valid_hr_s": 1150,
+      "avg_power_w": 90.245,
+      "avg_hr_bpm": 144.651,
+      "max_hr_bpm": 170.0,
+      "avg_cadence_rpm": 91.421,
+      "zero_power_s": 76,
+      "zero_cadence_s": 73
+    },
+    "1800": {
+      "span_s": 1800,
+      "recorded_s": 1731,
+      "valid_power_s": 1725,
+      "valid_hr_s": 1675,
+      "avg_power_w": 93.386,
+      "avg_hr_bpm": 145.635,
+      "max_hr_bpm": 170.0,
+      "avg_cadence_rpm": 89.947,
+      "zero_power_s": 136,
+      "zero_cadence_s": 133
+    },
+    "3600": {
+      "span_s": 3600,
+      "recorded_s": 3503,
+      "valid_power_s": 3497,
+      "valid_hr_s": 3447,
+      "avg_power_w": 91.979,
+      "avg_hr_bpm": 140.896,
+      "max_hr_bpm": 170.0,
+      "avg_cadence_rpm": 89.743,
+      "zero_power_s": 206,
+      "zero_cadence_s": 205
+    }
+  },
+  "minute_profile": {
+    "columns": ["start_s", "span_s", "recorded_s", "power_valid_s", "avg_power_w", "hr_valid_s", "avg_hr_bpm", "max_hr_bpm", "raw_avg_hr_bpm", "avg_cadence_rpm", "zero_power_s", "zero_cadence_s", "avg_device_temperature_c"],
+    "rows": [
+      [0, 60, 40, 39, 47.667, 40, 112.625, 116.0, 112.625, 93.923, 0, 0, 24.0],
+      [60, 60, 60, 60, 40.717, 60, 113.583, 116.0, 113.583, 99.267, 0, 0, 24.0],
+      [120, 60, 60, 60, 40.583, 60, 110.417, 115.0, 110.417, 99.0, 0, 0, 24.0],
+      [180, 60, 60, 60, 40.35, 60, 110.25, 115.0, 110.25, 96.417, 0, 0, 24.617],
+      [240, 60, 60, 60, 40.467, 60, 111.3, 116.0, 111.3, 98.35, 0, 0, 25.0],
+      [300, 60, 60, 60, 40.683, 60, 116.8, 120.0, 116.8, 83.7, 6, 8, 25.0],
+      [360, 60, 60, 60, 15.667, 39, 113.949, 116.0, 113.949, 38.3, 37, 36, 25.0],
+      [420, 60, 12, 12, 0.0, 8, 92.125, 95.0, 92.125, 0.0, 12, 12, 25.0],
+      [480, 60, 45, 45, 42.6, 45, 116.933, 120.0, 116.933, 90.6, 0, 0, 25.0],
+      [540, 60, 60, 60, 41.0, 60, 112.133, 115.0, 112.133, 95.667, 0, 0, 25.0],
+      [600, 60, 60, 60, 40.583, 60, 113.267, 117.0, 113.267, 99.433, 0, 0, 25.0],
+      [660, 60, 60, 60, 52.517, 60, 116.617, 120.0, 116.617, 89.9, 2, 4, 25.0],
+      [720, 60, 58, 58, 8.017, 58, 109.431, 120.0, 109.431, 7.931, 53, 53, 25.448],
+      [780, 60, 55, 55, 90.273, 55, 115.673, 125.0, 115.673, 80.455, 2, 3, 26.0],
+      [840, 60, 60, 60, 94.95, 60, 126.05, 129.0, 126.05, 88.65, 0, 0, 26.0],
+      [900, 60, 60, 60, 95.033, 60, 132.317, 139.0, 132.317, 91.567, 0, 0, 26.0],
+      [960, 60, 60, 60, 94.767, 60, 128.95, 130.0, 128.95, 93.017, 0, 0, 26.0],
+      [1020, 60, 60, 60, 94.6, 60, 131.767, 136.0, 131.767, 92.6, 0, 0, 26.0],
+      [1080, 60, 60, 60, 94.067, 60, 133.533, 137.0, 133.533, 91.267, 0, 0, 26.0],
+      [1140, 60, 60, 60, 94.7, 60, 136.85, 140.0, 136.85, 89.55, 0, 0, 26.0],
+      [1200, 60, 60, 60, 94.717, 60, 132.65, 136.0, 132.65, 90.1, 0, 0, 26.083],
+      [1260, 60, 60, 60, 94.7, 60, 134.4, 138.0, 134.4, 91.283, 0, 0, 27.0],
+      [1320, 60, 60, 60, 94.533, 60, 135.817, 139.0, 135.817, 92.533, 0, 0, 27.0],
+      [1380, 60, 60, 60, 94.383, 60, 136.083, 140.0, 136.083, 90.533, 0, 0, 27.0],
+      [1440, 60, 60, 60, 95.75, 60, 137.683, 143.0, 137.683, 89.517, 0, 0, 27.0],
+      [1500, 60, 60, 60, 94.95, 60, 138.7, 141.0, 138.7, 90.15, 0, 0, 27.0],
+      [1560, 60, 57, 57, 49.509, 57, 131.86, 139.0, 131.86, 48.14, 27, 27, 27.0],
+      [1620, 60, 35, 35, 93.314, 35, 120.2, 127.0, 120.2, 93.571, 0, 0, 27.0],
+      [1680, 60, 60, 60, 94.4, 60, 131.933, 136.0, 131.933, 92.333, 0, 0, 27.0],
+      [1740, 60, 60, 60, 95.267, 60, 134.283, 136.0, 134.283, 94.383, 0, 0, 27.0],
+      [1800, 60, 60, 60, 94.4, 60, 135.85, 138.0, 135.85, 95.033, 0, 0, 26.283],
+      [1860, 60, 60, 60, 94.467, 60, 135.75, 139.0, 135.75, 93.883, 0, 0, 26.0],
+      [1920, 60, 60, 60, 94.883, 60, 137.467, 142.0, 137.467, 94.283, 0, 0, 26.0],
+      [1980, 60, 60, 60, 94.45, 60, 137.55, 140.0, 137.55, 95.533, 0, 0, 26.0],
+      [2040, 60, 60, 60, 94.7, 60, 137.967, 143.0, 137.967, 96.333, 0, 0, 26.0],
+      [2100, 60, 60, 60, 94.817, 60, 139.033, 143.0, 139.033, 97.233, 0, 0, 26.0],
+      [2160, 60, 60, 60, 94.55, 60, 139.45, 142.0, 139.45, 96.45, 0, 0, 26.0],
+      [2220, 60, 60, 60, 94.55, 60, 137.133, 139.0, 137.133, 94.083, 0, 0, 25.45],
+      [2280, 60, 60, 60, 94.633, 60, 136.683, 139.0, 136.683, 95.167, 0, 0, 25.367],
+      [2340, 60, 60, 60, 94.867, 60, 138.183, 142.0, 138.183, 93.533, 0, 0, 26.0],
+      [2400, 60, 60, 60, 94.233, 60, 136.683, 141.0, 136.683, 89.55, 0, 2, 26.0],
+      [2460, 60, 60, 60, 95.233, 60, 136.8, 141.0, 136.8, 93.65, 0, 0, 26.0],
+      [2520, 60, 60, 60, 94.65, 60, 136.383, 140.0, 136.383, 95.017, 0, 0, 26.0],
+      [2580, 60, 60, 60, 94.567, 60, 137.867, 141.0, 137.867, 96.033, 0, 0, 26.0],
+      [2640, 60, 60, 60, 90.25, 60, 138.817, 144.0, 138.817, 88.35, 2, 3, 26.0],
+      [2700, 60, 60, 60, 94.783, 60, 135.483, 138.0, 135.483, 94.183, 0, 0, 26.0],
+      [2760, 60, 60, 60, 94.617, 60, 143.167, 147.0, 143.167, 93.95, 0, 0, 26.0],
+      [2820, 60, 60, 60, 91.633, 60, 141.817, 143.0, 141.817, 86.483, 2, 3, 26.0],
+      [2880, 60, 60, 60, 95.8, 60, 139.883, 145.0, 139.883, 94.583, 0, 0, 26.0],
+      [2940, 60, 60, 60, 56.467, 60, 128.883, 138.0, 128.883, 58.0, 20, 17, 26.0],
+      [3000, 60, 60, 60, 90.65, 60, 132.55, 139.0, 132.55, 89.017, 1, 3, 26.0],
+      [3060, 60, 60, 60, 63.467, 60, 130.717, 141.0, 130.717, 62.733, 18, 17, 26.0],
+      [3120, 60, 60, 60, 94.867, 60, 133.983, 139.0, 133.983, 94.3, 0, 0, 26.0],
+      [3180, 60, 46, 44, 96.091, 44, 142.25, 146.0, 142.25, 82.455, 3, 4, 26.0],
+      [3240, 60, 60, 60, 132.717, 60, 150.217, 155.0, 150.217, 99.867, 0, 0, 26.0],
+      [3300, 60, 60, 60, 132.617, 60, 154.917, 160.0, 154.917, 101.867, 0, 0, 26.0],
+      [3360, 60, 60, 60, 131.783, 60, 159.167, 162.0, 159.167, 100.333, 0, 0, 26.0],
+      [3420, 60, 60, 60, 134.233, 60, 160.233, 163.0, 160.233, 100.1, 0, 0, 26.0],
+      [3480, 60, 59, 59, 121.763, 59, 161.898, 165.0, 161.898, 96.051, 3, 3, 26.0],
+      [3540, 60, 60, 60, 34.35, 60, 142.2, 155.0, 142.2, 77.283, 13, 11, 26.0],
+      [3600, 60, 38, 38, 0.0, 21, 125.571, 130.0, 125.571, 0.0, 38, 38, 25.184],
+      [3660, 60, 41, 41, 13.439, 41, 115.878, 123.0, 115.878, 31.805, 26, 26, 25.0],
+      [3720, 60, 60, 60, 44.65, 60, 119.933, 123.0, 119.933, 92.1, 0, 0, 25.0],
+      [3780, 60, 60, 60, 40.067, 60, 122.833, 128.0, 122.833, 82.183, 3, 8, 25.0],
+      [3840, 60, 60, 60, 80.033, 60, 127.983, 139.0, 127.983, 82.767, 3, 5, 25.0],
+      [3900, 60, 60, 60, 134.567, 60, 149.283, 154.0, 149.283, 98.383, 0, 0, 25.0],
+      [3960, 60, 60, 60, 133.067, 60, 156.45, 161.0, 156.45, 102.367, 0, 0, 25.0],
+      [4020, 60, 60, 60, 134.317, 60, 159.783, 163.0, 159.783, 101.917, 0, 0, 25.0],
+      [4080, 60, 60, 60, 132.6, 60, 161.533, 163.0, 161.533, 100.667, 0, 0, 25.0],
+      [4140, 60, 60, 60, 84.217, 60, 161.15, 166.0, 161.15, 79.95, 12, 8, 25.0],
+      [4200, 60, 60, 60, 41.1, 60, 133.6, 152.0, 133.6, 94.017, 0, 0, 25.0],
+      [4260, 60, 60, 60, 42.283, 60, 124.9, 128.0, 124.9, 88.067, 1, 3, 25.0],
+      [4320, 60, 53, 51, 38.765, 39, 119.615, 125.0, 119.615, 80.0, 11, 5, 25.0],
+      [4380, 60, 54, 52, 82.558, 31, 125.968, 140.0, 125.968, 61.712, 18, 18, 25.0],
+      [4440, 60, 60, 60, 132.483, 60, 151.733, 159.0, 151.733, 107.383, 0, 0, 25.0],
+      [4500, 60, 60, 60, 132.617, 60, 161.75, 164.0, 161.75, 107.267, 0, 0, 25.0],
+      [4560, 60, 60, 60, 132.583, 60, 162.067, 163.0, 162.067, 103.733, 0, 0, 25.0],
+      [4620, 60, 60, 60, 132.417, 60, 165.65, 168.0, 165.65, 105.633, 0, 0, 25.0],
+      [4680, 60, 60, 60, 98.383, 60, 165.733, 170.0, 165.733, 94.033, 3, 4, 25.0],
+      [4740, 60, 60, 60, 72.333, 60, 146.017, 158.0, 146.017, 91.95, 0, 0, 25.0],
+      [4800, 60, 60, 60, 72.3, 60, 135.733, 139.0, 135.733, 91.983, 0, 0, 25.0],
+      [4860, 25, 25, 25, 66.72, 25, 133.0, 134.0, 133.0, 90.56, 2, 0, 25.0]
+    ],
+    "anchor": "first FIT record, wall-clock seconds"
+  },
+  "intervals": {
+    "detection_threshold_w": 76.44,
+    "work_bouts": [
+      {
+        "id": "bout_1",
+        "start_s": 787,
+        "end_s_exclusive": 1590,
+        "metrics": {
+          "span_s": 803,
+          "recorded_s": 803,
+          "missing_record_s": 0,
+          "valid_power_s": 803,
+          "valid_hr_s": 803,
+          "valid_cadence_s": 803,
+          "timer_paused_s": 0,
+          "avg_power_w": 94.665,
+          "np_w": 94.753,
+          "np_valid_30s_windows": 774,
+          "vi": 1.001,
+          "power_p05_w": 90.0,
+          "power_p95_w": 100.0,
+          "max_power_w": 117.0,
+          "avg_hr_bpm": 132.669,
+          "max_hr_bpm": 143.0,
+          "raw_avg_hr_bpm": 132.669,
+          "raw_max_hr_bpm": 143.0,
+          "avg_cadence_rpm": 90.43,
+          "cadence_p05_rpm": 84.0,
+          "avg_nonzero_cadence_rpm": 90.542,
+          "zero_power_s": 0,
+          "zero_cadence_s": 1,
+          "observed_work_kj": 76.016,
+          "avg_device_temperature_c": 26.417,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 401,
+            "recorded_s": 401,
+            "valid_power_s": 401,
+            "valid_hr_s": 401,
+            "avg_power_w": 94.571,
+            "avg_hr_bpm": 129.419,
+            "max_hr_bpm": 140.0,
+            "avg_cadence_rpm": 90.145,
+            "zero_power_s": 0,
+            "zero_cadence_s": 1
+          },
+          "second": {
+            "span_s": 401,
+            "recorded_s": 401,
+            "valid_power_s": 401,
+            "valid_hr_s": 401,
+            "avg_power_w": 94.771,
+            "avg_hr_bpm": 135.908,
+            "max_hr_bpm": 143.0,
+            "avg_cadence_rpm": 90.716,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 4.793,
+          "hr_change_bpm": 6.489,
+          "power_change_pct": 0.211
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 94.967,
+            "avg_hr_bpm": 137.983,
+            "max_hr_bpm": 141.0,
+            "avg_cadence_rpm": 90.6,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 180,
+            "valid_power_s": 180,
+            "valid_hr_s": 180,
+            "avg_power_w": 94.967,
+            "avg_hr_bpm": 137.228,
+            "max_hr_bpm": 143.0,
+            "avg_cadence_rpm": 90.211,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "300": {
+            "span_s": 300,
+            "recorded_s": 300,
+            "valid_power_s": 300,
+            "valid_hr_s": 300,
+            "avg_power_w": 94.793,
+            "avg_hr_bpm": 136.817,
+            "max_hr_bpm": 143.0,
+            "avg_cadence_rpm": 90.917,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "600": {
+            "span_s": 600,
+            "recorded_s": 600,
+            "valid_power_s": 600,
+            "valid_hr_s": 600,
+            "avg_power_w": 94.692,
+            "avg_hr_bpm": 135.007,
+            "max_hr_bpm": 143.0,
+            "avg_cadence_rpm": 90.948,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": {
+            "span_s": 360,
+            "recorded_s": 360,
+            "missing_record_s": 0,
+            "valid_power_s": 360,
+            "valid_hr_s": 360,
+            "valid_cadence_s": 360,
+            "timer_paused_s": 0,
+            "avg_power_w": 94.808,
+            "np_w": 94.852,
+            "np_valid_30s_windows": 331,
+            "vi": 1.0,
+            "power_p05_w": 89.0,
+            "power_p95_w": 101.0,
+            "max_power_w": 117.0,
+            "avg_hr_bpm": 136.161,
+            "max_hr_bpm": 143.0,
+            "raw_avg_hr_bpm": 136.161,
+            "raw_max_hr_bpm": 143.0,
+            "avg_cadence_rpm": 90.781,
+            "cadence_p05_rpm": 87.0,
+            "avg_nonzero_cadence_rpm": 90.781,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0,
+            "observed_work_kj": 34.131,
+            "avg_device_temperature_c": 26.931,
+            "avg_power_pct_ftp": null
+          }
+        },
+        "flags": []
+      },
+      {
+        "id": "bout_2",
+        "start_s": 1645,
+        "end_s_exclusive": 2948,
+        "metrics": {
+          "span_s": 1303,
+          "recorded_s": 1303,
+          "missing_record_s": 0,
+          "valid_power_s": 1303,
+          "valid_hr_s": 1303,
+          "valid_cadence_s": 1303,
+          "timer_paused_s": 0,
+          "avg_power_w": 94.338,
+          "np_w": 94.414,
+          "np_valid_30s_windows": 1274,
+          "vi": 1.001,
+          "power_p05_w": 90.0,
+          "power_p95_w": 100.0,
+          "max_power_w": 137.0,
+          "avg_hr_bpm": 137.062,
+          "max_hr_bpm": 147.0,
+          "raw_avg_hr_bpm": 137.062,
+          "raw_max_hr_bpm": 147.0,
+          "avg_cadence_rpm": 93.813,
+          "cadence_p05_rpm": 90.0,
+          "avg_nonzero_cadence_rpm": 94.392,
+          "zero_power_s": 4,
+          "zero_cadence_s": 8,
+          "observed_work_kj": 122.923,
+          "avg_device_temperature_c": 26.078,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 651,
+            "recorded_s": 651,
+            "valid_power_s": 651,
+            "valid_hr_s": 651,
+            "avg_power_w": 94.593,
+            "avg_hr_bpm": 135.768,
+            "max_hr_bpm": 143.0,
+            "avg_cadence_rpm": 94.912,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "second": {
+            "span_s": 651,
+            "recorded_s": 651,
+            "valid_power_s": 651,
+            "valid_hr_s": 651,
+            "avg_power_w": 94.086,
+            "avg_hr_bpm": 138.355,
+            "max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 92.71,
+            "zero_power_s": 4,
+            "zero_cadence_s": 8
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 2.454,
+          "hr_change_bpm": 2.587,
+          "power_change_pct": -0.536
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 95.45,
+            "avg_hr_bpm": 139.067,
+            "max_hr_bpm": 145.0,
+            "avg_cadence_rpm": 94.667,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 180,
+            "valid_power_s": 180,
+            "valid_hr_s": 180,
+            "avg_power_w": 93.956,
+            "avg_hr_bpm": 141.583,
+            "max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 91.622,
+            "zero_power_s": 2,
+            "zero_cadence_s": 3
+          },
+          "300": {
+            "span_s": 300,
+            "recorded_s": 300,
+            "valid_power_s": 300,
+            "valid_hr_s": 300,
+            "avg_power_w": 93.343,
+            "avg_hr_bpm": 139.867,
+            "max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 91.463,
+            "zero_power_s": 4,
+            "zero_cadence_s": 6
+          },
+          "600": {
+            "span_s": 600,
+            "recorded_s": 600,
+            "valid_power_s": 600,
+            "valid_hr_s": 600,
+            "avg_power_w": 94.065,
+            "avg_hr_bpm": 138.452,
+            "max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 92.552,
+            "zero_power_s": 4,
+            "zero_cadence_s": 8
+          },
+          "900": {
+            "span_s": 900,
+            "recorded_s": 900,
+            "valid_power_s": 900,
+            "valid_hr_s": 900,
+            "avg_power_w": 94.249,
+            "avg_hr_bpm": 138.342,
+            "max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 93.634,
+            "zero_power_s": 4,
+            "zero_cadence_s": 8
+          },
+          "1200": {
+            "span_s": 1200,
+            "recorded_s": 1200,
+            "valid_power_s": 1200,
+            "valid_hr_s": 1200,
+            "avg_power_w": 94.365,
+            "avg_hr_bpm": 137.818,
+            "max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 93.898,
+            "zero_power_s": 4,
+            "zero_cadence_s": 8
+          },
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": {
+            "span_s": 360,
+            "recorded_s": 360,
+            "missing_record_s": 0,
+            "valid_power_s": 360,
+            "valid_hr_s": 360,
+            "valid_cadence_s": 360,
+            "timer_paused_s": 0,
+            "avg_power_w": 93.539,
+            "np_w": 93.666,
+            "np_valid_30s_windows": 331,
+            "vi": 1.001,
+            "power_p05_w": 89.0,
+            "power_p95_w": 100.0,
+            "max_power_w": 133.0,
+            "avg_hr_bpm": 139.506,
+            "max_hr_bpm": 147.0,
+            "raw_avg_hr_bpm": 139.506,
+            "raw_max_hr_bpm": 147.0,
+            "avg_cadence_rpm": 92.233,
+            "cadence_p05_rpm": 88.95,
+            "avg_nonzero_cadence_rpm": 93.797,
+            "zero_power_s": 4,
+            "zero_cadence_s": 6,
+            "observed_work_kj": 33.674,
+            "avg_device_temperature_c": 26.0,
+            "avg_power_pct_ftp": null
+          }
+        },
+        "flags": ["contains_recorded_zero_power"]
+      },
+      {
+        "id": "bout_3",
+        "start_s": 2973,
+        "end_s_exclusive": 3066,
+        "metrics": {
+          "span_s": 93,
+          "recorded_s": 93,
+          "missing_record_s": 0,
+          "valid_power_s": 93,
+          "valid_hr_s": 93,
+          "valid_cadence_s": 93,
+          "timer_paused_s": 0,
+          "avg_power_w": 91.602,
+          "np_w": 94.233,
+          "np_valid_30s_windows": 64,
+          "vi": 1.029,
+          "power_p05_w": 77.0,
+          "power_p95_w": 103.0,
+          "max_power_w": 105.0,
+          "avg_hr_bpm": 130.602,
+          "max_hr_bpm": 140.0,
+          "raw_avg_hr_bpm": 130.602,
+          "raw_max_hr_bpm": 140.0,
+          "avg_cadence_rpm": 87.29,
+          "cadence_p05_rpm": 78.0,
+          "avg_nonzero_cadence_rpm": 90.2,
+          "zero_power_s": 1,
+          "zero_cadence_s": 3,
+          "observed_work_kj": 8.519,
+          "avg_device_temperature_c": 26.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 46,
+            "recorded_s": 46,
+            "valid_power_s": 46,
+            "valid_hr_s": 46,
+            "avg_power_w": 93.261,
+            "avg_hr_bpm": 125.543,
+            "max_hr_bpm": 128.0,
+            "avg_cadence_rpm": 87.739,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "second": {
+            "span_s": 46,
+            "recorded_s": 46,
+            "valid_power_s": 46,
+            "valid_hr_s": 46,
+            "avg_power_w": 89.891,
+            "avg_hr_bpm": 135.739,
+            "max_hr_bpm": 140.0,
+            "avg_cadence_rpm": 86.739,
+            "zero_power_s": 1,
+            "zero_cadence_s": 3
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 12.174,
+          "hr_change_bpm": 10.196,
+          "power_change_pct": -3.613
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 91.033,
+            "avg_hr_bpm": 133.783,
+            "max_hr_bpm": 140.0,
+            "avg_cadence_rpm": 88.067,
+            "zero_power_s": 1,
+            "zero_cadence_s": 3
+          },
+          "180": null,
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": null
+        },
+        "flags": ["contains_recorded_zero_power"]
+      },
+      {
+        "id": "bout_4",
+        "start_s": 3087,
+        "end_s_exclusive": 3201,
+        "metrics": {
+          "span_s": 114,
+          "recorded_s": 114,
+          "missing_record_s": 0,
+          "valid_power_s": 114,
+          "valid_hr_s": 114,
+          "valid_cadence_s": 114,
+          "timer_paused_s": 0,
+          "avg_power_w": 94.07,
+          "np_w": 94.719,
+          "np_valid_30s_windows": 85,
+          "vi": 1.007,
+          "power_p05_w": 84.6,
+          "power_p95_w": 100.0,
+          "max_power_w": 102.0,
+          "avg_hr_bpm": 133.456,
+          "max_hr_bpm": 146.0,
+          "raw_avg_hr_bpm": 133.456,
+          "raw_max_hr_bpm": 146.0,
+          "avg_cadence_rpm": 92.886,
+          "cadence_p05_rpm": 87.0,
+          "avg_nonzero_cadence_rpm": 92.886,
+          "zero_power_s": 0,
+          "zero_cadence_s": 0,
+          "observed_work_kj": 10.724,
+          "avg_device_temperature_c": 26.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 57,
+            "recorded_s": 57,
+            "valid_power_s": 57,
+            "valid_hr_s": 57,
+            "avg_power_w": 93.579,
+            "avg_hr_bpm": 128.544,
+            "max_hr_bpm": 134.0,
+            "avg_cadence_rpm": 90.316,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "second": {
+            "span_s": 57,
+            "recorded_s": 57,
+            "valid_power_s": 57,
+            "valid_hr_s": 57,
+            "avg_power_w": 94.561,
+            "avg_hr_bpm": 138.368,
+            "max_hr_bpm": 146.0,
+            "avg_cadence_rpm": 95.456,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "middle_sample_omitted": 0,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 6.525,
+          "hr_change_bpm": 9.825,
+          "power_change_pct": 1.05
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 94.617,
+            "avg_hr_bpm": 138.133,
+            "max_hr_bpm": 146.0,
+            "avg_cadence_rpm": 95.317,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "180": null,
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": null
+        },
+        "flags": []
+      },
+      {
+        "id": "bout_5",
+        "start_s": 3230,
+        "end_s_exclusive": 3531,
+        "metrics": {
+          "span_s": 301,
+          "recorded_s": 301,
+          "missing_record_s": 0,
+          "valid_power_s": 301,
+          "valid_hr_s": 300,
+          "valid_cadence_s": 301,
+          "timer_paused_s": 0,
+          "avg_power_w": 132.777,
+          "np_w": 133.001,
+          "np_valid_30s_windows": 272,
+          "vi": 1.002,
+          "power_p05_w": 124.0,
+          "power_p95_w": 140.0,
+          "max_power_w": 159.0,
+          "avg_hr_bpm": 156.637,
+          "max_hr_bpm": 165.0,
+          "raw_avg_hr_bpm": 156.637,
+          "raw_max_hr_bpm": 165.0,
+          "avg_cadence_rpm": 100.545,
+          "cadence_p05_rpm": 94.0,
+          "avg_nonzero_cadence_rpm": 100.545,
+          "zero_power_s": 0,
+          "zero_cadence_s": 0,
+          "observed_work_kj": 39.966,
+          "avg_device_temperature_c": 26.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 150,
+            "recorded_s": 150,
+            "valid_power_s": 150,
+            "valid_hr_s": 149,
+            "avg_power_w": 132.733,
+            "avg_hr_bpm": 152.711,
+            "max_hr_bpm": 162.0,
+            "avg_cadence_rpm": 100.48,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "second": {
+            "span_s": 150,
+            "recorded_s": 150,
+            "valid_power_s": 150,
+            "valid_hr_s": 150,
+            "avg_power_w": 132.787,
+            "avg_hr_bpm": 160.513,
+            "max_hr_bpm": 165.0,
+            "avg_cadence_rpm": 100.613,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 99.668,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 5.067,
+          "hr_change_bpm": 7.802,
+          "power_change_pct": 0.04
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 132.867,
+            "avg_hr_bpm": 162.033,
+            "max_hr_bpm": 165.0,
+            "avg_cadence_rpm": 102.117,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 180,
+            "valid_power_s": 180,
+            "valid_hr_s": 180,
+            "avg_power_w": 132.811,
+            "avg_hr_bpm": 160.328,
+            "max_hr_bpm": 165.0,
+            "avg_cadence_rpm": 100.928,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "300": {
+            "span_s": 300,
+            "recorded_s": 300,
+            "valid_power_s": 300,
+            "valid_hr_s": 300,
+            "avg_power_w": 132.897,
+            "avg_hr_bpm": 156.637,
+            "max_hr_bpm": 165.0,
+            "avg_cadence_rpm": 100.577,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": null
+        },
+        "flags": []
+      },
+      {
+        "id": "bout_6",
+        "start_s": 3873,
+        "end_s_exclusive": 4174,
+        "metrics": {
+          "span_s": 301,
+          "recorded_s": 301,
+          "missing_record_s": 0,
+          "valid_power_s": 301,
+          "valid_hr_s": 301,
+          "valid_cadence_s": 301,
+          "timer_paused_s": 0,
+          "avg_power_w": 133.272,
+          "np_w": 133.58,
+          "np_valid_30s_windows": 272,
+          "vi": 1.002,
+          "power_p05_w": 125.0,
+          "power_p95_w": 142.0,
+          "max_power_w": 149.0,
+          "avg_hr_bpm": 155.156,
+          "max_hr_bpm": 166.0,
+          "raw_avg_hr_bpm": 155.156,
+          "raw_max_hr_bpm": 166.0,
+          "avg_cadence_rpm": 100.05,
+          "cadence_p05_rpm": 91.0,
+          "avg_nonzero_cadence_rpm": 100.05,
+          "zero_power_s": 0,
+          "zero_cadence_s": 0,
+          "observed_work_kj": 40.115,
+          "avg_device_temperature_c": 25.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 150,
+            "recorded_s": 150,
+            "valid_power_s": 150,
+            "valid_hr_s": 150,
+            "avg_power_w": 133.313,
+            "avg_hr_bpm": 149.153,
+            "max_hr_bpm": 161.0,
+            "avg_cadence_rpm": 98.687,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "second": {
+            "span_s": 150,
+            "recorded_s": 150,
+            "valid_power_s": 150,
+            "valid_hr_s": 150,
+            "avg_power_w": 133.24,
+            "avg_hr_bpm": 161.127,
+            "max_hr_bpm": 166.0,
+            "avg_cadence_rpm": 101.4,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 8.087,
+          "hr_change_bpm": 11.973,
+          "power_change_pct": -0.055
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 132.783,
+            "avg_hr_bpm": 161.883,
+            "max_hr_bpm": 166.0,
+            "avg_cadence_rpm": 101.117,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 180,
+            "valid_power_s": 180,
+            "valid_hr_s": 180,
+            "avg_power_w": 133.028,
+            "avg_hr_bpm": 160.689,
+            "max_hr_bpm": 166.0,
+            "avg_cadence_rpm": 101.622,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "300": {
+            "span_s": 300,
+            "recorded_s": 300,
+            "valid_power_s": 300,
+            "valid_hr_s": 300,
+            "avg_power_w": 133.33,
+            "avg_hr_bpm": 155.263,
+            "max_hr_bpm": 166.0,
+            "avg_cadence_rpm": 100.07,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": null
+        },
+        "flags": []
+      },
+      {
+        "id": "bout_7",
+        "start_s": 4407,
+        "end_s_exclusive": 4718,
+        "metrics": {
+          "span_s": 311,
+          "recorded_s": 311,
+          "missing_record_s": 0,
+          "valid_power_s": 311,
+          "valid_hr_s": 306,
+          "valid_cadence_s": 311,
+          "timer_paused_s": 0,
+          "avg_power_w": 129.971,
+          "np_w": 131.949,
+          "np_valid_30s_windows": 282,
+          "vi": 1.015,
+          "power_p05_w": 120.0,
+          "power_p95_w": 141.0,
+          "max_power_w": 147.0,
+          "avg_hr_bpm": 158.275,
+          "max_hr_bpm": 170.0,
+          "raw_avg_hr_bpm": 158.275,
+          "raw_max_hr_bpm": 170.0,
+          "avg_cadence_rpm": 103.605,
+          "cadence_p05_rpm": 96.0,
+          "avg_nonzero_cadence_rpm": 104.954,
+          "zero_power_s": 3,
+          "zero_cadence_s": 4,
+          "observed_work_kj": 40.421,
+          "avg_device_temperature_c": 25.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 155,
+            "recorded_s": 155,
+            "valid_power_s": 155,
+            "valid_hr_s": 150,
+            "avg_power_w": 131.839,
+            "avg_hr_bpm": 151.5,
+            "max_hr_bpm": 164.0,
+            "avg_cadence_rpm": 104.942,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "second": {
+            "span_s": 155,
+            "recorded_s": 155,
+            "valid_power_s": 155,
+            "valid_hr_s": 155,
+            "avg_power_w": 128.084,
+            "avg_hr_bpm": 164.806,
+            "max_hr_bpm": 170.0,
+            "avg_cadence_rpm": 102.252,
+            "zero_power_s": 3,
+            "zero_cadence_s": 4
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 98.392,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": 11.972,
+          "hr_change_bpm": 13.306,
+          "power_change_pct": -2.848
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 121.5,
+            "avg_hr_bpm": 167.117,
+            "max_hr_bpm": 170.0,
+            "avg_cadence_rpm": 99.883,
+            "zero_power_s": 3,
+            "zero_cadence_s": 4
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 180,
+            "valid_power_s": 180,
+            "valid_hr_s": 180,
+            "avg_power_w": 128.472,
+            "avg_hr_bpm": 164.472,
+            "max_hr_bpm": 170.0,
+            "avg_cadence_rpm": 102.9,
+            "zero_power_s": 3,
+            "zero_cadence_s": 4
+          },
+          "300": {
+            "span_s": 300,
+            "recorded_s": 300,
+            "valid_power_s": 300,
+            "valid_hr_s": 300,
+            "avg_power_w": 130.263,
+            "avg_hr_bpm": 159.117,
+            "max_hr_bpm": 170.0,
+            "avg_cadence_rpm": 104.363,
+            "zero_power_s": 3,
+            "zero_cadence_s": 4
+          },
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "ending_comparison_windows_s": {
+          "360": null
+        },
+        "flags": ["contains_recorded_zero_power"]
+      }
+    ],
+    "recoveries": [
+      {
+        "id": "recovery_1",
+        "start_s": 1590,
+        "end_s_exclusive": 1645,
+        "metrics": {
+          "span_s": 55,
+          "recorded_s": 27,
+          "missing_record_s": 28,
+          "valid_power_s": 27,
+          "valid_hr_s": 27,
+          "valid_cadence_s": 27,
+          "timer_paused_s": 28,
+          "avg_power_w": 0.0,
+          "np_w": null,
+          "np_valid_30s_windows": 0,
+          "vi": null,
+          "power_p05_w": 0.0,
+          "power_p95_w": 0.0,
+          "max_power_w": 0.0,
+          "avg_hr_bpm": 127.111,
+          "max_hr_bpm": 136.0,
+          "raw_avg_hr_bpm": 127.111,
+          "raw_max_hr_bpm": 136.0,
+          "avg_cadence_rpm": 0.0,
+          "cadence_p05_rpm": 0.0,
+          "avg_nonzero_cadence_rpm": null,
+          "zero_power_s": 27,
+          "zero_cadence_s": 27,
+          "observed_work_kj": 0.0,
+          "avg_device_temperature_c": 27.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 27,
+            "recorded_s": 27,
+            "valid_power_s": 27,
+            "valid_hr_s": 27,
+            "avg_power_w": 0.0,
+            "avg_hr_bpm": 127.111,
+            "max_hr_bpm": 136.0,
+            "avg_cadence_rpm": 0.0,
+            "zero_power_s": 27,
+            "zero_cadence_s": 27
+          },
+          "second": {
+            "span_s": 27,
+            "recorded_s": 0,
+            "valid_power_s": 0,
+            "valid_hr_s": 0,
+            "avg_power_w": null,
+            "avg_hr_bpm": null,
+            "max_hr_bpm": null,
+            "avg_cadence_rpm": null,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 49.091,
+          "has_timer_pause": true,
+          "quality_caution": true,
+          "decoupling_pct": null,
+          "hr_change_bpm": null,
+          "power_change_pct": null
+        },
+        "tail_windows_s": {
+          "60": null,
+          "180": null,
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "classification": "short_interruption_candidate",
+        "min_hr_bpm": 109.0
+      },
+      {
+        "id": "recovery_2",
+        "start_s": 2948,
+        "end_s_exclusive": 2973,
+        "metrics": {
+          "span_s": 25,
+          "recorded_s": 25,
+          "missing_record_s": 0,
+          "valid_power_s": 25,
+          "valid_hr_s": 25,
+          "valid_cadence_s": 25,
+          "timer_paused_s": 0,
+          "avg_power_w": 6.2,
+          "np_w": null,
+          "np_valid_30s_windows": 0,
+          "vi": null,
+          "power_p05_w": 0.0,
+          "power_p95_w": 45.0,
+          "max_power_w": 52.0,
+          "avg_hr_bpm": 131.28,
+          "max_hr_bpm": 138.0,
+          "raw_avg_hr_bpm": 131.28,
+          "raw_max_hr_bpm": 138.0,
+          "avg_cadence_rpm": 17.08,
+          "cadence_p05_rpm": 0.0,
+          "avg_nonzero_cadence_rpm": 53.375,
+          "zero_power_s": 20,
+          "zero_cadence_s": 17,
+          "observed_work_kj": 0.155,
+          "avg_device_temperature_c": 26.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 12,
+            "recorded_s": 12,
+            "valid_power_s": 12,
+            "valid_hr_s": 12,
+            "avg_power_w": 0.0,
+            "avg_hr_bpm": 136.0,
+            "max_hr_bpm": 138.0,
+            "avg_cadence_rpm": 24.0,
+            "zero_power_s": 12,
+            "zero_cadence_s": 9
+          },
+          "second": {
+            "span_s": 12,
+            "recorded_s": 12,
+            "valid_power_s": 12,
+            "valid_hr_s": 12,
+            "avg_power_w": 12.917,
+            "avg_hr_bpm": 126.417,
+            "max_hr_bpm": 133.0,
+            "avg_cadence_rpm": 11.583,
+            "zero_power_s": 7,
+            "zero_cadence_s": 7
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": null,
+          "hr_change_bpm": -9.583,
+          "power_change_pct": null
+        },
+        "tail_windows_s": {
+          "60": null,
+          "180": null,
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "classification": "short_interruption_candidate",
+        "min_hr_bpm": 122.0
+      },
+      {
+        "id": "recovery_3",
+        "start_s": 3066,
+        "end_s_exclusive": 3087,
+        "metrics": {
+          "span_s": 21,
+          "recorded_s": 21,
+          "missing_record_s": 0,
+          "valid_power_s": 21,
+          "valid_hr_s": 21,
+          "valid_cadence_s": 21,
+          "timer_paused_s": 0,
+          "avg_power_w": 7.667,
+          "np_w": null,
+          "np_valid_30s_windows": 0,
+          "vi": null,
+          "power_p05_w": 0.0,
+          "power_p95_w": 53.0,
+          "max_power_w": 55.0,
+          "avg_hr_bpm": 134.952,
+          "max_hr_bpm": 141.0,
+          "raw_avg_hr_bpm": 134.952,
+          "raw_max_hr_bpm": 141.0,
+          "avg_cadence_rpm": 16.381,
+          "cadence_p05_rpm": 0.0,
+          "avg_nonzero_cadence_rpm": 86.0,
+          "zero_power_s": 18,
+          "zero_cadence_s": 17,
+          "observed_work_kj": 0.161,
+          "avg_device_temperature_c": 26.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 10,
+            "recorded_s": 10,
+            "valid_power_s": 10,
+            "valid_hr_s": 10,
+            "avg_power_w": 0.0,
+            "avg_hr_bpm": 137.8,
+            "max_hr_bpm": 141.0,
+            "avg_cadence_rpm": 16.2,
+            "zero_power_s": 10,
+            "zero_cadence_s": 8
+          },
+          "second": {
+            "span_s": 10,
+            "recorded_s": 10,
+            "valid_power_s": 10,
+            "valid_hr_s": 10,
+            "avg_power_w": 16.1,
+            "avg_hr_bpm": 132.3,
+            "max_hr_bpm": 134.0,
+            "avg_cadence_rpm": 18.2,
+            "zero_power_s": 7,
+            "zero_cadence_s": 8
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 100.0,
+          "has_timer_pause": false,
+          "quality_caution": false,
+          "decoupling_pct": null,
+          "hr_change_bpm": -5.5,
+          "power_change_pct": null
+        },
+        "tail_windows_s": {
+          "60": null,
+          "180": null,
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "classification": "short_interruption_candidate",
+        "min_hr_bpm": 128.0
+      },
+      {
+        "id": "recovery_4",
+        "start_s": 3201,
+        "end_s_exclusive": 3230,
+        "metrics": {
+          "span_s": 29,
+          "recorded_s": 15,
+          "missing_record_s": 14,
+          "valid_power_s": 13,
+          "valid_hr_s": 14,
+          "valid_cadence_s": 13,
+          "timer_paused_s": 15,
+          "avg_power_w": 69.846,
+          "np_w": null,
+          "np_valid_30s_windows": 0,
+          "vi": null,
+          "power_p05_w": 0.0,
+          "power_p95_w": 110.0,
+          "max_power_w": 110.0,
+          "avg_hr_bpm": 143.571,
+          "max_hr_bpm": 145.0,
+          "raw_avg_hr_bpm": 143.571,
+          "raw_max_hr_bpm": 145.0,
+          "avg_cadence_rpm": 55.0,
+          "cadence_p05_rpm": 0.0,
+          "avg_nonzero_cadence_rpm": 79.444,
+          "zero_power_s": 3,
+          "zero_cadence_s": 4,
+          "observed_work_kj": 0.908,
+          "avg_device_temperature_c": 26.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 14,
+            "recorded_s": 14,
+            "valid_power_s": 13,
+            "valid_hr_s": 14,
+            "avg_power_w": 69.846,
+            "avg_hr_bpm": 143.571,
+            "max_hr_bpm": 145.0,
+            "avg_cadence_rpm": 55.0,
+            "zero_power_s": 3,
+            "zero_cadence_s": 4
+          },
+          "second": {
+            "span_s": 14,
+            "recorded_s": 1,
+            "valid_power_s": 0,
+            "valid_hr_s": 0,
+            "avg_power_w": null,
+            "avg_hr_bpm": null,
+            "max_hr_bpm": null,
+            "avg_cadence_rpm": null,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 44.828,
+          "has_timer_pause": true,
+          "quality_caution": true,
+          "decoupling_pct": null,
+          "hr_change_bpm": null,
+          "power_change_pct": null
+        },
+        "tail_windows_s": {
+          "60": null,
+          "180": null,
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "classification": "short_interruption_candidate",
+        "min_hr_bpm": 142.0
+      },
+      {
+        "id": "recovery_5",
+        "start_s": 3531,
+        "end_s_exclusive": 3873,
+        "metrics": {
+          "span_s": 342,
+          "recorded_s": 300,
+          "missing_record_s": 42,
+          "valid_power_s": 300,
+          "valid_hr_s": 283,
+          "valid_cadence_s": 300,
+          "timer_paused_s": 43,
+          "avg_power_w": 31.287,
+          "np_w": 38.471,
+          "np_valid_30s_windows": 239,
+          "vi": 1.23,
+          "power_p05_w": 0.0,
+          "power_p95_w": 67.1,
+          "max_power_w": 129.0,
+          "avg_hr_bpm": 126.813,
+          "max_hr_bpm": 162.0,
+          "raw_avg_hr_bpm": 126.813,
+          "raw_max_hr_bpm": 162.0,
+          "avg_cadence_rpm": 64.54,
+          "cadence_p05_rpm": 0.0,
+          "avg_nonzero_cadence_rpm": 92.641,
+          "zero_power_s": 86,
+          "zero_cadence_s": 91,
+          "observed_work_kj": 9.386,
+          "avg_device_temperature_c": 25.25,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 171,
+            "recorded_s": 129,
+            "valid_power_s": 129,
+            "valid_hr_s": 112,
+            "avg_power_w": 22.783,
+            "avg_hr_bpm": 134.295,
+            "max_hr_bpm": 162.0,
+            "avg_cadence_rpm": 47.845,
+            "zero_power_s": 66,
+            "zero_cadence_s": 63
+          },
+          "second": {
+            "span_s": 171,
+            "recorded_s": 171,
+            "valid_power_s": 171,
+            "valid_hr_s": 171,
+            "avg_power_w": 37.702,
+            "avg_hr_bpm": 121.912,
+            "max_hr_bpm": 128.0,
+            "avg_cadence_rpm": 77.135,
+            "zero_power_s": 20,
+            "zero_cadence_s": 28
+          },
+          "middle_sample_omitted": 0,
+          "paired_power_hr_coverage_pct": 82.749,
+          "has_timer_pause": true,
+          "quality_caution": true,
+          "decoupling_pct": -45.142,
+          "hr_change_bpm": -12.382,
+          "power_change_pct": 65.482
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 60,
+            "valid_power_s": 60,
+            "valid_hr_s": 60,
+            "avg_power_w": 40.183,
+            "avg_hr_bpm": 125.067,
+            "max_hr_bpm": 128.0,
+            "avg_cadence_rpm": 76.917,
+            "zero_power_s": 5,
+            "zero_cadence_s": 9
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 180,
+            "valid_power_s": 180,
+            "valid_hr_s": 180,
+            "avg_power_w": 36.183,
+            "avg_hr_bpm": 121.461,
+            "max_hr_bpm": 128.0,
+            "avg_cadence_rpm": 74.2,
+            "zero_power_s": 27,
+            "zero_cadence_s": 35
+          },
+          "300": {
+            "span_s": 300,
+            "recorded_s": 259,
+            "valid_power_s": 259,
+            "valid_hr_s": 242,
+            "avg_power_w": 29.622,
+            "avg_hr_bpm": 122.632,
+            "max_hr_bpm": 141.0,
+            "avg_cadence_rpm": 62.035,
+            "zero_power_s": 78,
+            "zero_cadence_s": 85
+          },
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "classification": "between_sets_candidate",
+        "min_hr_bpm": 109.0
+      },
+      {
+        "id": "recovery_6",
+        "start_s": 4174,
+        "end_s_exclusive": 4407,
+        "metrics": {
+          "span_s": 233,
+          "recorded_s": 220,
+          "missing_record_s": 13,
+          "valid_power_s": 216,
+          "valid_hr_s": 188,
+          "valid_cadence_s": 216,
+          "timer_paused_s": 15,
+          "avg_power_w": 34.995,
+          "np_w": 40.308,
+          "np_valid_30s_windows": 157,
+          "vi": 1.152,
+          "power_p05_w": 0.0,
+          "power_p95_w": 65.5,
+          "max_power_w": 115.0,
+          "avg_hr_bpm": 131.048,
+          "max_hr_bpm": 166.0,
+          "raw_avg_hr_bpm": 131.048,
+          "raw_max_hr_bpm": 166.0,
+          "avg_cadence_rpm": 75.792,
+          "cadence_p05_rpm": 0.0,
+          "avg_nonzero_cadence_rpm": 89.951,
+          "zero_power_s": 42,
+          "zero_cadence_s": 34,
+          "observed_work_kj": 7.559,
+          "avg_device_temperature_c": 25.0,
+          "avg_power_pct_ftp": null
+        },
+        "halves": {
+          "first": {
+            "span_s": 116,
+            "recorded_s": 116,
+            "valid_power_s": 116,
+            "valid_hr_s": 116,
+            "avg_power_w": 36.526,
+            "avg_hr_bpm": 137.25,
+            "max_hr_bpm": 166.0,
+            "avg_cadence_rpm": 84.0,
+            "zero_power_s": 12,
+            "zero_cadence_s": 8
+          },
+          "second": {
+            "span_s": 116,
+            "recorded_s": 103,
+            "valid_power_s": 99,
+            "valid_hr_s": 71,
+            "avg_power_w": 33.556,
+            "avg_hr_bpm": 121.014,
+            "max_hr_bpm": 127.0,
+            "avg_cadence_rpm": 66.939,
+            "zero_power_s": 29,
+            "zero_cadence_s": 25
+          },
+          "middle_sample_omitted": 1,
+          "paired_power_hr_coverage_pct": 79.828,
+          "has_timer_pause": true,
+          "quality_caution": true,
+          "decoupling_pct": -4.025,
+          "hr_change_bpm": -16.236,
+          "power_change_pct": -8.132
+        },
+        "tail_windows_s": {
+          "60": {
+            "span_s": 60,
+            "recorded_s": 47,
+            "valid_power_s": 43,
+            "valid_hr_s": 15,
+            "avg_power_w": 27.256,
+            "avg_hr_bpm": 117.867,
+            "max_hr_bpm": 123.0,
+            "avg_cadence_rpm": 45.767,
+            "zero_power_s": 23,
+            "zero_cadence_s": 19
+          },
+          "180": {
+            "span_s": 180,
+            "recorded_s": 167,
+            "valid_power_s": 163,
+            "valid_hr_s": 135,
+            "avg_power_w": 36.123,
+            "avg_hr_bpm": 123.948,
+            "max_hr_bpm": 133.0,
+            "avg_cadence_rpm": 77.117,
+            "zero_power_s": 30,
+            "zero_cadence_s": 26
+          },
+          "300": null,
+          "600": null,
+          "900": null,
+          "1200": null,
+          "1800": null,
+          "3600": null
+        },
+        "classification": "between_sets_candidate",
+        "min_hr_bpm": 105.0
+      }
+    ],
+    "candidate_sets": [
+      {
+        "id": "set_1",
+        "bout_ids": ["bout_1", "bout_2", "bout_3", "bout_4", "bout_5"],
+        "start_s": 787,
+        "end_s_exclusive": 3531,
+        "elapsed_span_s": 2744,
+        "work_span_s": 2614,
+        "longest_continuous_bout_s": 1303,
+        "observed_work_metrics": {
+          "work_span_s": 2614,
+          "observed_work_kj": 258.148,
+          "valid_power_s": 2614,
+          "avg_power_w": 98.756,
+          "valid_hr_s": 2613,
+          "avg_hr_bpm": 137.572,
+          "valid_cadence_s": 2614,
+          "avg_cadence_rpm": 93.276,
+          "max_hr_bpm": 165.0
+        },
+        "fragmented": true,
+        "continuity_semantics": "recorded power continuity; gaps/auto-pauses do not by themselves prove a physiological rest"
+      },
+      {
+        "id": "set_2",
+        "bout_ids": ["bout_6"],
+        "start_s": 3873,
+        "end_s_exclusive": 4174,
+        "elapsed_span_s": 301,
+        "work_span_s": 301,
+        "longest_continuous_bout_s": 301,
+        "observed_work_metrics": {
+          "work_span_s": 301,
+          "observed_work_kj": 40.115,
+          "valid_power_s": 301,
+          "avg_power_w": 133.272,
+          "valid_hr_s": 301,
+          "avg_hr_bpm": 155.156,
+          "valid_cadence_s": 301,
+          "avg_cadence_rpm": 100.05,
+          "max_hr_bpm": 166.0
+        },
+        "fragmented": false,
+        "continuity_semantics": "recorded power continuity; gaps/auto-pauses do not by themselves prove a physiological rest"
+      },
+      {
+        "id": "set_3",
+        "bout_ids": ["bout_7"],
+        "start_s": 4407,
+        "end_s_exclusive": 4718,
+        "elapsed_span_s": 311,
+        "work_span_s": 311,
+        "longest_continuous_bout_s": 311,
+        "observed_work_metrics": {
+          "work_span_s": 311,
+          "observed_work_kj": 40.421,
+          "valid_power_s": 311,
+          "avg_power_w": 129.971,
+          "valid_hr_s": 306,
+          "avg_hr_bpm": 158.275,
+          "valid_cadence_s": 311,
+          "avg_cadence_rpm": 103.605,
+          "max_hr_bpm": 170.0
+        },
+        "fragmented": false,
+        "continuity_semantics": "recorded power continuity; gaps/auto-pauses do not by themselves prove a physiological rest"
+      }
+    ],
+    "grouping_rule": "Activation: each bout is separate. Otherwise gap <120 wall-clock seconds joins fragments into a candidate set; never implies continuity.",
+    "totals": {
+      "work_span_s": 3226,
+      "observed_work_s": 3226,
+      "observed_work_kj": 338.684,
+      "avg_work_power_w": 104.986
+    }
+  },
+  "warmup_recorded": {
+    "id": "before_first_work",
+    "start_s": 0,
+    "end_s_exclusive": 787,
+    "metrics": {
+      "span_s": 787,
+      "recorded_s": 697,
+      "missing_record_s": 90,
+      "valid_power_s": 696,
+      "valid_hr_s": 672,
+      "valid_cadence_s": 696,
+      "timer_paused_s": 91,
+      "avg_power_w": 36.487,
+      "np_w": 41.44,
+      "np_valid_30s_windows": 611,
+      "vi": 1.136,
+      "power_p05_w": 0.0,
+      "power_p95_w": 58.0,
+      "max_power_w": 102.0,
+      "avg_hr_bpm": 112.735,
+      "max_hr_bpm": 120.0,
+      "raw_avg_hr_bpm": 112.735,
+      "raw_max_hr_bpm": 120.0,
+      "avg_cadence_rpm": 80.75,
+      "cadence_p05_rpm": 0.0,
+      "avg_nonzero_cadence_rpm": 96.733,
+      "zero_power_s": 112,
+      "zero_cadence_s": 115,
+      "observed_work_kj": 25.395,
+      "avg_device_temperature_c": 24.778,
+      "avg_power_pct_ftp": null
+    },
+    "halves": {
+      "first": {
+        "span_s": 393,
+        "recorded_s": 373,
+        "valid_power_s": 372,
+        "valid_hr_s": 373,
+        "avg_power_w": 40.234,
+        "avg_hr_bpm": 112.643,
+        "max_hr_bpm": 120.0,
+        "avg_cadence_rpm": 92.917,
+        "zero_power_s": 16,
+        "zero_cadence_s": 17
+      },
+      "second": {
+        "span_s": 393,
+        "recorded_s": 323,
+        "valid_power_s": 323,
+        "valid_hr_s": 298,
+        "avg_power_w": 32.285,
+        "avg_hr_bpm": 112.856,
+        "max_hr_bpm": 120.0,
+        "avg_cadence_rpm": 66.988,
+        "zero_power_s": 95,
+        "zero_cadence_s": 97
+      },
+      "middle_sample_omitted": 1,
+      "paired_power_hr_coverage_pct": 85.26,
+      "has_timer_pause": true,
+      "quality_caution": true,
+      "decoupling_pct": 24.856,
+      "hr_change_bpm": 0.212,
+      "power_change_pct": -19.757
+    },
+    "tail_windows_s": {
+      "60": {
+        "span_s": 60,
+        "recorded_s": 53,
+        "valid_power_s": 53,
+        "valid_hr_s": 53,
+        "avg_power_w": 0.0,
+        "avg_hr_bpm": 107.887,
+        "max_hr_bpm": 119.0,
+        "avg_cadence_rpm": 0.0,
+        "zero_power_s": 53,
+        "zero_cadence_s": 53
+      },
+      "180": {
+        "span_s": 180,
+        "recorded_s": 173,
+        "valid_power_s": 173,
+        "valid_hr_s": 173,
+        "avg_power_w": 33.347,
+        "avg_hr_bpm": 113.017,
+        "max_hr_bpm": 120.0,
+        "avg_cadence_rpm": 64.347,
+        "zero_power_s": 57,
+        "zero_cadence_s": 59
+      },
+      "300": {
+        "span_s": 300,
+        "recorded_s": 285,
+        "valid_power_s": 285,
+        "valid_hr_s": 285,
+        "avg_power_w": 36.589,
+        "avg_hr_bpm": 113.442,
+        "max_hr_bpm": 120.0,
+        "avg_cadence_rpm": 75.919,
+        "zero_power_s": 57,
+        "zero_cadence_s": 59
+      },
+      "600": {
+        "span_s": 600,
+        "recorded_s": 530,
+        "valid_power_s": 530,
+        "valid_hr_s": 505,
+        "avg_power_w": 34.674,
+        "avg_hr_bpm": 112.954,
+        "max_hr_bpm": 120.0,
+        "avg_cadence_rpm": 75.351,
+        "zero_power_s": 112,
+        "zero_cadence_s": 115
+      },
+      "900": null,
+      "1200": null,
+      "1800": null,
+      "3600": null
+    }
+  },
+  "cooldown_recorded": {
+    "id": "after_last_work",
+    "start_s": 4718,
+    "end_s_exclusive": 4885,
+    "metrics": {
+      "span_s": 167,
+      "recorded_s": 167,
+      "missing_record_s": 0,
+      "valid_power_s": 167,
+      "valid_hr_s": 167,
+      "valid_cadence_s": 167,
+      "timer_paused_s": 0,
+      "avg_power_w": 71.287,
+      "np_w": 72.202,
+      "np_valid_30s_windows": 138,
+      "vi": 1.013,
+      "power_p05_w": 69.0,
+      "power_p95_w": 76.0,
+      "max_power_w": 80.0,
+      "avg_hr_bpm": 142.539,
+      "max_hr_bpm": 166.0,
+      "raw_avg_hr_bpm": 142.539,
+      "raw_max_hr_bpm": 166.0,
+      "avg_cadence_rpm": 91.856,
+      "cadence_p05_rpm": 89.0,
+      "avg_nonzero_cadence_rpm": 91.856,
+      "zero_power_s": 2,
+      "zero_cadence_s": 0,
+      "observed_work_kj": 11.905,
+      "avg_device_temperature_c": 25.0,
+      "avg_power_pct_ftp": null
+    },
+    "halves": {
+      "first": {
+        "span_s": 83,
+        "recorded_s": 83,
+        "valid_power_s": 83,
+        "valid_hr_s": 83,
+        "avg_power_w": 71.964,
+        "avg_hr_bpm": 150.289,
+        "max_hr_bpm": 166.0,
+        "avg_cadence_rpm": 92.181,
+        "zero_power_s": 0,
+        "zero_cadence_s": 0
+      },
+      "second": {
+        "span_s": 83,
+        "recorded_s": 83,
+        "valid_power_s": 83,
+        "valid_hr_s": 83,
+        "avg_power_w": 70.578,
+        "avg_hr_bpm": 134.843,
+        "max_hr_bpm": 139.0,
+        "avg_cadence_rpm": 91.506,
+        "zero_power_s": 2,
+        "zero_cadence_s": 0
+      },
+      "middle_sample_omitted": 1,
+      "paired_power_hr_coverage_pct": 100.0,
+      "has_timer_pause": false,
+      "quality_caution": false,
+      "decoupling_pct": -8.516,
+      "hr_change_bpm": -15.446,
+      "power_change_pct": -1.925
+    },
+    "tail_windows_s": {
+      "60": {
+        "span_s": 60,
+        "recorded_s": 60,
+        "valid_power_s": 60,
+        "valid_hr_s": 60,
+        "avg_power_w": 69.817,
+        "avg_hr_bpm": 133.983,
+        "max_hr_bpm": 139.0,
+        "avg_cadence_rpm": 91.2,
+        "zero_power_s": 2,
+        "zero_cadence_s": 0
+      },
+      "180": null,
+      "300": null,
+      "600": null,
+      "900": null,
+      "1200": null,
+      "1800": null,
+      "3600": null
+    }
+  },
+  "page_source": {
+    "id": "44928320",
+    "date": "2026-02-24",
+    "start": "16:33",
+    "mode": "indoor",
+    "distance_km": 21.62,
+    "recorded_s": 4693,
+    "elapsed_time": "01:21:24",
+    "page_avg_power_w": 84,
+    "page_avg_hr_bpm": 135,
+    "page_avg_cadence_rpm": 94,
+    "page_max_power_w": 159,
+    "page_max_hr_bpm": 170,
+    "page_np_w": 98,
+    "page_if": 0.67,
+    "page_tss": 57.9,
+    "url": "https://app.igpsport.cn/sport/detail/44928320"
+  },
+  "blocks_30min_recording_anchor": [
+    {
+      "start_s": 0,
+      "end_s_exclusive": 1800,
+      "partial_block": false,
+      "metrics": {
+        "span_s": 1800,
+        "recorded_s": 1682,
+        "missing_record_s": 118,
+        "valid_power_s": 1681,
+        "valid_hr_s": 1657,
+        "valid_cadence_s": 1681,
+        "timer_paused_s": 119,
+        "avg_power_w": 69.04,
+        "np_w": 83.518,
+        "np_valid_30s_windows": 1539,
+        "vi": 1.21,
+        "power_p05_w": 0.0,
+        "power_p95_w": 99.0,
+        "max_power_w": 117.0,
+        "avg_hr_bpm": 124.263,
+        "max_hr_bpm": 143.0,
+        "raw_avg_hr_bpm": 124.263,
+        "raw_max_hr_bpm": 143.0,
+        "avg_cadence_rpm": 85.244,
+        "cadence_p05_rpm": 0.0,
+        "avg_nonzero_cadence_rpm": 93.17,
+        "zero_power_s": 139,
+        "zero_cadence_s": 143,
+        "observed_work_kj": 116.057,
+        "avg_device_temperature_c": 25.801,
+        "avg_power_pct_ftp": null
+      },
+      "last_5min": {
+        "span_s": 300,
+        "recorded_s": 272,
+        "valid_power_s": 272,
+        "valid_hr_s": 272,
+        "avg_power_w": 85.165,
+        "avg_hr_bpm": 132.419,
+        "max_hr_bpm": 141.0,
+        "avg_cadence_rpm": 83.202,
+        "zero_power_s": 27,
+        "zero_cadence_s": 27
+      }
+    },
+    {
+      "start_s": 1800,
+      "end_s_exclusive": 3600,
+      "partial_block": false,
+      "metrics": {
+        "span_s": 1800,
+        "recorded_s": 1785,
+        "missing_record_s": 15,
+        "valid_power_s": 1783,
+        "valid_hr_s": 1783,
+        "valid_cadence_s": 1783,
+        "timer_paused_s": 16,
+        "avg_power_w": 96.021,
+        "np_w": 102.655,
+        "np_valid_30s_windows": 1695,
+        "vi": 1.069,
+        "power_p05_w": 41.0,
+        "power_p95_w": 136.0,
+        "max_power_w": 159.0,
+        "avg_hr_bpm": 140.606,
+        "max_hr_bpm": 165.0,
+        "raw_avg_hr_bpm": 140.606,
+        "raw_max_hr_bpm": 165.0,
+        "avg_cadence_rpm": 91.59,
+        "cadence_p05_rpm": 81.0,
+        "avg_nonzero_cadence_rpm": 94.945,
+        "zero_power_s": 62,
+        "zero_cadence_s": 63,
+        "observed_work_kj": 171.206,
+        "avg_device_temperature_c": 25.97,
+        "avg_power_pct_ftp": null
+      },
+      "last_5min": {
+        "span_s": 300,
+        "recorded_s": 299,
+        "valid_power_s": 299,
+        "valid_hr_s": 299,
+        "avg_power_w": 110.913,
+        "avg_hr_bpm": 155.662,
+        "max_hr_bpm": 165.0,
+        "avg_cadence_rpm": 95.124,
+        "zero_power_s": 16,
+        "zero_cadence_s": 14
+      }
+    },
+    {
+      "start_s": 3600,
+      "end_s_exclusive": 4885,
+      "partial_block": true,
+      "metrics": {
+        "span_s": 1285,
+        "recorded_s": 1231,
+        "missing_record_s": 54,
+        "valid_power_s": 1227,
+        "valid_hr_s": 1177,
+        "valid_cadence_s": 1227,
+        "timer_paused_s": 57,
+        "avg_power_w": 87.115,
+        "np_w": 113.275,
+        "np_valid_30s_windows": 1109,
+        "vi": 1.3,
+        "power_p05_w": 0.0,
+        "power_p95_w": 139.0,
+        "max_power_w": 149.0,
+        "avg_hr_bpm": 144.138,
+        "max_hr_bpm": 170.0,
+        "raw_avg_hr_bpm": 144.138,
+        "raw_max_hr_bpm": 170.0,
+        "avg_cadence_rpm": 88.281,
+        "cadence_p05_rpm": 0.0,
+        "avg_nonzero_cadence_rpm": 97.411,
+        "zero_power_s": 117,
+        "zero_cadence_s": 115,
+        "observed_work_kj": 106.89,
+        "avg_device_temperature_c": 25.006,
+        "avg_power_pct_ftp": null
+      },
+      "last_5min": {
+        "span_s": 300,
+        "recorded_s": 300,
+        "valid_power_s": 300,
+        "valid_hr_s": 300,
+        "avg_power_w": 96.21,
+        "avg_hr_bpm": 152.63,
+        "max_hr_bpm": 170.0,
+        "avg_cadence_rpm": 96.197,
+        "zero_power_s": 5,
+        "zero_cadence_s": 4
+      }
+    }
+  ],
+  "blocks_60min_recording_anchor": [
+    {
+      "start_s": 0,
+      "end_s_exclusive": 3600,
+      "partial_block": false,
+      "metrics": {
+        "span_s": 3600,
+        "recorded_s": 3467,
+        "missing_record_s": 133,
+        "valid_power_s": 3464,
+        "valid_hr_s": 3440,
+        "valid_cadence_s": 3464,
+        "timer_paused_s": 135,
+        "avg_power_w": 82.928,
+        "np_w": 94.972,
+        "np_valid_30s_windows": 3263,
+        "vi": 1.145,
+        "power_p05_w": 0.0,
+        "power_p95_w": 132.0,
+        "max_power_w": 159.0,
+        "avg_hr_bpm": 132.734,
+        "max_hr_bpm": 165.0,
+        "raw_avg_hr_bpm": 132.734,
+        "raw_max_hr_bpm": 165.0,
+        "avg_cadence_rpm": 88.51,
+        "cadence_p05_rpm": 0.0,
+        "avg_nonzero_cadence_rpm": 94.107,
+        "zero_power_s": 201,
+        "zero_cadence_s": 206,
+        "observed_work_kj": 287.263,
+        "avg_device_temperature_c": 25.888,
+        "avg_power_pct_ftp": null
+      },
+      "last_5min": {
+        "span_s": 300,
+        "recorded_s": 299,
+        "valid_power_s": 299,
+        "valid_hr_s": 299,
+        "avg_power_w": 110.913,
+        "avg_hr_bpm": 155.662,
+        "max_hr_bpm": 165.0,
+        "avg_cadence_rpm": 95.124,
+        "zero_power_s": 16,
+        "zero_cadence_s": 14
+      }
+    },
+    {
+      "start_s": 3600,
+      "end_s_exclusive": 4885,
+      "partial_block": true,
+      "metrics": {
+        "span_s": 1285,
+        "recorded_s": 1231,
+        "missing_record_s": 54,
+        "valid_power_s": 1227,
+        "valid_hr_s": 1177,
+        "valid_cadence_s": 1227,
+        "timer_paused_s": 57,
+        "avg_power_w": 87.115,
+        "np_w": 113.275,
+        "np_valid_30s_windows": 1109,
+        "vi": 1.3,
+        "power_p05_w": 0.0,
+        "power_p95_w": 139.0,
+        "max_power_w": 149.0,
+        "avg_hr_bpm": 144.138,
+        "max_hr_bpm": 170.0,
+        "raw_avg_hr_bpm": 144.138,
+        "raw_max_hr_bpm": 170.0,
+        "avg_cadence_rpm": 88.281,
+        "cadence_p05_rpm": 0.0,
+        "avg_nonzero_cadence_rpm": 97.411,
+        "zero_power_s": 117,
+        "zero_cadence_s": 115,
+        "observed_work_kj": 106.89,
+        "avg_device_temperature_c": 25.006,
+        "avg_power_pct_ftp": null
+      },
+      "last_5min": {
+        "span_s": 300,
+        "recorded_s": 300,
+        "valid_power_s": 300,
+        "valid_hr_s": 300,
+        "avg_power_w": 96.21,
+        "avg_hr_bpm": 152.63,
+        "max_hr_bpm": 170.0,
+        "avg_cadence_rpm": 96.197,
+        "zero_power_s": 5,
+        "zero_cadence_s": 4
+      }
+    }
+  ],
+  "power_profile": {
+    "quantiles_w": {
+      "0.1": 39.0,
+      "0.25": 47.0,
+      "0.5": 94.0,
+      "0.75": 98.0,
+      "0.9": 132.0,
+      "0.95": 136.0
+    },
+    "top_5w_bins": [
+      [95.0, 1506],
+      [40.0, 632],
+      [90.0, 436],
+      [135.0, 325],
+      [130.0, 325],
+      [0.0, 320],
+      [100.0, 302],
+      [45.0, 151],
+      [140.0, 110],
+      [70.0, 102],
+      [125.0, 101],
+      [75.0, 83]
+    ],
+    "longest_recorded_unpaused_power_run_s": 1569,
+    "note": "A power bin is not a training zone. Continuity of recording does not itself establish target-power compliance."
+  },
+  "description_zh": "分段功率课：13.4min@95W + 21.7min@94W + 5.0min@133W + 5.0min@133W + 5.2min@130W；另有2个短片段共3.5min；检测片段累计53.8min（不同瓦数不可合并称为阈值时间）；计时暂停合计3.2min，累计不等于连续。核对：2月24日是约95 W耐力段加约133 W短组的混合课。自动P75参考仅98 W，78%检测门槛会把95 W段也计入；intervals.totals的53.8分钟是检测片段累计，不是133 W工作时间，更不是4/5区时长。必须按各work_bout的实测功率分别读取。",
+  "review": {
+    "observed_kind": "mixed",
+    "note_zh": "2月24日是约95 W耐力段加约133 W短组的混合课。自动P75参考仅98 W，78%检测门槛会把95 W段也计入；intervals.totals的53.8分钟是检测片段累计，不是133 W工作时间，更不是4/5区时长。必须按各work_bout的实测功率分别读取。"
+  }
+}

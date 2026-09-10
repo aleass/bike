@@ -1,0 +1,135 @@
+{
+  "schema_version": "legacy-1.0.0",
+  "activity_id": "28周_07_11_100%",
+  "source": {
+    "fit_path": "bike_inside/28周_07_11_100%.fit",
+    "sha256": "2772137ee7f641f57dffc3b82bb29cfef71ba4ffb14386cd6941ce6f0024db55",
+    "size_bytes": 136809,
+    "mtime_ns": 1784057667595969800,
+    "sha256_semantics": "Current source identity verified during migration, not an original extraction fingerprint."
+  },
+  "context": {
+    "date_local": "2026-07-11",
+    "kind": "interval",
+    "mode": "indoor",
+    "zone": null,
+    "ftp_reference_w": 162
+  },
+  "session": {
+    "timer_s": 3873,
+    "elapsed_s": 4203,
+    "distance_km": 30.67,
+    "avg_power_w": 123,
+    "np_w": 142.0,
+    "max_power_w": 250,
+    "avg_hr_bpm_raw": 151,
+    "max_hr_bpm_raw": 182,
+    "avg_cadence_rpm": 79,
+    "max_cadence_rpm": 99,
+    "estimated_tss": 82.7
+  },
+  "analysis": {
+    "work_intervals": [
+      {
+        "duration_s": 1201,
+        "avg_power_w": 161.5,
+        "np_w": 161.4,
+        "avg_hr_bpm": 160.5,
+        "max_hr_bpm": 174,
+        "avg_cadence_rpm": 83.4,
+        "max_cadence_rpm": 99,
+        "interval_no": 1,
+        "start_min": 10.0,
+        "end_min": 30.02,
+        "last_5m_power_w": 162.0,
+        "last_5m_hr_bpm": 170.6,
+        "last_5m_cadence_rpm": 81.8
+      },
+      {
+        "duration_s": 1194,
+        "avg_power_w": 161.0,
+        "np_w": 161.2,
+        "avg_hr_bpm": 173.0,
+        "max_hr_bpm": 182,
+        "avg_cadence_rpm": 78.2,
+        "max_cadence_rpm": 91,
+        "interval_no": 2,
+        "start_min": 35.05,
+        "end_min": 54.95,
+        "last_5m_power_w": 158.3,
+        "last_5m_hr_bpm": 180.3,
+        "last_5m_cadence_rpm": 74.5
+      }
+    ]
+  },
+  "legacy_record_fields": {
+    "file": "bike_inside/28周_07_11_100%.fit",
+    "filename": "28周_07_11_100%.fit",
+    "date": "2026-07-11",
+    "week": 28,
+    "activity_type": "threshold",
+    "ftp_reference_w": 162
+  },
+  "legacy_export": {
+    "activity": {
+      "date": "2026-07-11",
+      "week": "28",
+      "activity_type": "threshold",
+      "activity_name": "阈值",
+      "duration_min": "64.6",
+      "distance_km": "30.67",
+      "avg_power_w": "123",
+      "np_w": "142",
+      "avg_hr_bpm_raw": "151",
+      "max_hr_bpm_raw": "182",
+      "avg_cadence_rpm": "79",
+      "ftp_reference_w": "162",
+      "source_file": "bike_inside/28周_07_11_100%.fit",
+      "hr_data_quality": "FIT原始心率",
+      "notes": "第1组 161.5W/160.5bpm/83.4rpm；第2组 161W/173bpm/78.2rpm"
+    },
+    "intervals": [
+      {
+        "date": "2026-07-11",
+        "week": "28",
+        "activity_type": "threshold",
+        "segment": "工作组1",
+        "duration_min": "20.016666666666666",
+        "start_min": "10",
+        "end_min": "30.02",
+        "avg_power_w": "161.5",
+        "pct_ftp": "0.9969135802469136",
+        "avg_hr_bpm": "160.5",
+        "max_hr_bpm": "174",
+        "avg_cadence_rpm": "83.4",
+        "last_5m_power_w": "162",
+        "last_5m_hr_bpm": "170.6",
+        "last_5m_cadence_rpm": "81.8",
+        "data_quality": "有效",
+        "source_file": "bike_inside/28周_07_11_100%.fit"
+      },
+      {
+        "date": "2026-07-11",
+        "week": "28",
+        "activity_type": "threshold",
+        "segment": "工作组2",
+        "duration_min": "19.9",
+        "start_min": "35.05",
+        "end_min": "54.95",
+        "avg_power_w": "161",
+        "pct_ftp": "0.9938271604938271",
+        "avg_hr_bpm": "173",
+        "max_hr_bpm": "182",
+        "avg_cadence_rpm": "78.2",
+        "last_5m_power_w": "158.3",
+        "last_5m_hr_bpm": "180.3",
+        "last_5m_cadence_rpm": "74.5",
+        "data_quality": "有效",
+        "source_file": "bike_inside/28周_07_11_100%.fit"
+      }
+    ]
+  },
+  "quality": {
+    "flags": ["legacy_summary_not_reparsed", "legacy_metrics_not_directly_comparable_with_timestamp_aware_schema"]
+  }
+}

@@ -1,0 +1,2252 @@
+{
+  "schema_version": "1.0.0",
+  "annotations": {
+    "31周_07_29_105%.fit": {
+      "source": "User statements in this task",
+      "exclude_first_work_bout_hr": true,
+      "notes": ["用户确认第一组心率带异常，忽略其心率；后两组有中断。原始心率保留，不用于有效心率比较。"]
+    },
+    "33周_08_10_96%.fit": {
+      "source": "User statements in this task",
+      "notes": ["用户说明热身10分钟后曾骑到5分多被打断，然后重来；本FIT只记录重来后的两组约20分钟。文件外的热身和被打断骑行不虚构进本次统计。"]
+    },
+    "31周_08_01_96%.fit": {
+      "source": "User statement contrasted with FIT timer events",
+      "notes": ["用户描述为直接骑45分钟；FIT工作段中有两次自动暂停事件和约20秒缺失记录。累计工作约45分钟，但不能仅凭自动暂停确定用户真的休息；分别保留用户描述、累计时间和可验证记录连续性。"]
+    },
+    "32周_08_06_80%.fit": {
+      "source": "User statements in this task",
+      "notes": ["用户说明开头暂停属于热身；中途约55秒暂停是去开风扇。不据此判定体能不足。"]
+    },
+    "33周_08_16_64%.fit": {
+      "source": "User statements in this task",
+      "notes": ["用户确认这次全程没有停脚；部分瞬间0功率/0踏频发生在站骑切换。保留零值并标注，不直接解释为真实暂停。"]
+    },
+    "34周_08_19_120%.fit": {
+      "source": "User statements in this task",
+      "detection_reference_w": 210,
+      "detection_reference_source": "filename 120% multiplied by cycle FTP175 W; segmentation reference only, not measured power",
+      "declared_work_durations_s": [20, 30, 30, 30],
+      "notes": ["用户描述激活为第一次20秒、后面3次30秒；实际短段由FIT提取。"]
+    },
+    "34周_08_23_CP5.fit": {
+      "source": "README and user statements in this task",
+      "notes": ["训练日期按README为2026-08-22；用户确认45公里骑行发生在CP5测试之后，测试热身已去掉。45公里户外骑不可计入本FIT测试段。"]
+    },
+    "36周_09_02_81%.fit": {
+      "source": "User statements in this task",
+      "nutrition": {
+        "water_ml": 900,
+        "glucose_g": 45,
+        "salt_g": 1.5
+      },
+      "notes": ["用户报告60多分钟喝完饮料，最后20–30分钟未补给；末段/骑后强烈饥饿、发冷，补70–80g碳水后缓解。未测血糖，不标注为已确诊低血糖。"]
+    },
+    "36周_09_06_66%.fit": {
+      "source": "User statements in this task",
+      "nutrition": {
+        "water_ml_per_hour": 600,
+        "glucose_g_per_hour_range": [40, 50],
+        "cooked_rice_g_reported": 50,
+        "rice_timing_hours": [2, 3],
+        "rice_amount_each_or_total": "unconfirmed"
+      },
+      "notes": ["用户确认结束没有饥饿、发冷或明显乏力。米饭50g是每次还是合计未明确，不填入确定的总碳水量。"]
+    }
+  },
+  "history_reviews": {
+    "scope": "Human-readable review of cached FIT summaries. These notes do not modify source samples or invent original prescriptions.",
+    "44685791": {
+      "observed_kind": "interrupted_test",
+      "note_zh": "2月13日首次测试：用户确认中途离台；FIT未找到完整、无暂停且功率不缺失的连续1200秒窗口。保留历史143 W标记但不把它当作已验证FTP。",
+      "ftp_validated": false
+    },
+    "44928320": {
+      "observed_kind": "mixed",
+      "note_zh": "2月24日是约95 W耐力段加约133 W短组的混合课。自动P75参考仅98 W，78%检测门槛会把95 W段也计入；intervals.totals的53.8分钟是检测片段累计，不是133 W工作时间，更不是4/5区时长。必须按各work_bout的实测功率分别读取。"
+    },
+    "45215620": {
+      "note_zh": "3月7日有一段约20分钟142 W，其余8个短片段共约9.4分钟；不能把累计29.4分钟写成连续30分钟142 W。"
+    },
+    "46942006": {
+      "note_zh": "4月11日约152 W工作累计40分钟，第二部分分成约3.4+6.6分钟；全堂暂停17.4分钟，不能称完整连续4×10分钟。"
+    },
+    "48875481": {
+      "note_zh": "5月13日两段约25分钟148 W，但全堂暂停约39.4分钟。长恢复明显降低和短恢复2×25的可比性。"
+    },
+    "49055636": {
+      "note_zh": "5月16日约162 W：20.0+14.1+5.3分钟，累计39.4分钟；组数/碎片以实测为准。微小计时暂停显示为0.0分钟只是四舍五入，不是完全无暂停。"
+    },
+    "49668624": {
+      "note_zh": "5月27日两段约25分钟147–148 W，但全堂暂停约45.9分钟，不能据此单独判断阈值耐力提升。"
+    },
+    "54238634": {
+      "note_zh": "8月9日02:02补录：约20.4+3.9分钟168–169 W；不是原README计划中的完整2×20。网页日期保留8月9日，不擅自改为8月8日。"
+    },
+    "55083416": {
+      "note_zh": "8月23日21:51补录：两小时约114 W，独立于8月22日CP5；没有把用户提到的CP5后45公里骑行混算进本FIT。"
+    }
+  },
+  "sources": {
+    "igpsport_history": {
+      "source_list_url": "https://app.igpsport.cn/sport/record",
+      "detail_url_prefix": "https://app.igpsport.cn/sport/detail/",
+      "retrieved_on": "2026-09-10",
+      "filter": ["2026-02-01", "2026-05-31"],
+      "visible_count": 45,
+      "included_count": 41,
+      "supplemental_filter": ["2026-06-29", "2026-09-10"],
+      "supplemental_new_count": 2,
+      "inclusion_rule": "Whole activity page recorded time >=600 seconds. Do not filter individual work bouts; no cloud deletion.",
+      "date_authority": "iGPSPORT displayed local start; retain late-night dates. No inferred rest days.",
+      "metric_semantics": "page values are whole-session, rounded by the website. NP/IF/TSS are device/platform values, not independently verified FTP or harmonized cross-period load.",
+      "columns": ["id", "date", "start", "mode", "distance_km", "recorded_s", "elapsed_time", "page_avg_power_w", "page_avg_hr_bpm", "page_avg_cadence_rpm", "page_max_power_w", "page_max_hr_bpm", "page_np_w", "page_if", "page_tss"],
+      "rows": [
+        ["44685791", "2026-02-13", "14:44", "indoor", 20.18, 3639, "01:04:57", 113, 152, 90, 387, 184, 128, 0.85, 72.7],
+        ["44730915", "2026-02-14", "23:32", "indoor", 46.98, 8406, "02:22:41", 90, 136, 90, 226, 150, 91, 0.62, 89.4],
+        ["44760412", "2026-02-17", "01:13", "indoor", 21.1, 3606, "01:01:41", 84, 139, 94, 137, 160, 96, 0.65, 42.7],
+        ["44774005", "2026-02-17", "21:05", "indoor", 61.72, 10817, "03:04:43", 90, 130, 92, 161, 144, 91, 0.62, 115.1],
+        ["44810305", "2026-02-19", "21:35", "indoor", 32.43, 6035, "01:46:05", 99, 142, 95, 156, 163, 107, 0.73, 88.6],
+        ["44865764", "2026-02-21", "20:45", "indoor", 73.72, 15355, "04:26:19", 92, 135, 85, 145, 151, 92, 0.63, 166.6],
+        ["44897159", "2026-02-23", "10:10", "indoor", 8.19, 1475, "00:32:26", 101, 143, 99, 150, 169, 111, 0.75, 23.3],
+        ["44914934", "2026-02-23", "21:01", "indoor", 19, 3488, "01:03:22", 92, 142, 95, 158, 168, 106, 0.72, 50.3],
+        ["44928320", "2026-02-24", "16:33", "indoor", 21.62, 4693, "01:21:24", 84, 135, 94, 159, 170, 98, 0.67, 57.9],
+        ["45032518", "2026-02-28", "21:45", "indoor", 18.54, 4031, "01:08:19", 105, 143, 91, 153, 162, 117, 0.8, 70.7],
+        ["45052689", "2026-03-01", "21:03", "indoor", 39.51, 9002, "02:44:36", 90, 133, 90, 152, 143, 88, 0.6, 89.4],
+        ["45094744", "2026-03-03", "22:55", "indoor", 24.44, 5402, "01:32:38", 110, 141, 91, 154, 157, 120, 0.82, 99.9],
+        ["45215620", "2026-03-07", "20:57", "indoor", 18.41, 3749, "01:06:20", 101, 139, 87, 279, 189, 115, 0.78, 63.7],
+        ["45245952", "2026-03-08", "15:21", "indoor", 25.94, 5542, "01:37:11", 97, 135, 95, 129, 148, 96, 0.65, 65.6],
+        ["45343194", "2026-03-10", "22:10", "indoor", 15.13, 3224, "00:57:28", 106, 141, 92, 162, 162, 122, 0.83, 61.5],
+        ["45437960", "2026-03-12", "22:18", "indoor", 33.35, 7204, "02:02:45", 101, 134, 87, 141, 144, 101, 0.69, 94.4],
+        ["45530268", "2026-03-14", "21:20", "indoor", 13.1, 2761, "00:48:00", 110, 143, 94, 174, 167, 124, 0.84, 54.5],
+        ["45566409", "2026-03-15", "15:34", "indoor", 30.73, 6803, "01:54:50", 101, 138, 91, 153, 149, 101, 0.69, 89.1],
+        ["45649055", "2026-03-17", "22:22", "indoor", 13.63, 2916, "00:49:42", 113, 145, 90, 172, 169, 126, 0.86, 59.4],
+        ["45680638", "2026-03-18", "22:05", "indoor", 34.59, 7205, "02:02:30", 101, 132, 85, 146, 141, 101, 0.69, 94.4],
+        ["45824290", "2026-03-21", "20:25", "indoor", 19.79, 4205, "01:11:59", 114, 145, 91, 169, 164, 126, 0.86, 86.4],
+        ["45894864", "2026-03-22", "22:03", "outdoor", 21.75, 4931, "01:24:05", 101, 133, 86, 126, 145, 100, 0.68, 63.3],
+        ["46045039", "2026-03-25", "22:46", "outdoor", 9.83, 2151, "00:36:21", 109, 134, 86, 172, 158, 124, 0.84, 42.4],
+        ["46217747", "2026-03-28", "22:59", "indoor", 18.54, 4204, "01:12:48", 114, 141, 87, 196, 163, 127, 0.86, 86.9],
+        ["46280394", "2026-03-29", "20:52", "indoor", 32.89, 7214, "02:11:34", 90, 125, 86, 135, 137, 89, 0.61, 73.3],
+        ["46783025", "2026-04-08", "22:41", "indoor", 29.35, 3824, "01:03:52", 113, 140, 79, 214, 167, 127, 0.86, 79.1],
+        ["46942006", "2026-04-11", "22:48", "indoor", 32.43, 4205, "01:27:28", 115, 142, 79, 235, 171, 129, 0.88, 90.8],
+        ["47097000", "2026-04-14", "22:26", "indoor", 35.32, 4563, "01:16:02", 115, 138, 77, 194, 159, 128, 0.87, 97.3],
+        ["47262006", "2026-04-17", "23:23", "indoor", 32.76, 4204, "01:17:22", 117, 134, 75, 207, 160, 131, 0.89, 92.7],
+        ["47393756", "2026-04-19", "15:28", "indoor", 43.97, 6125, "01:47:35", 91, 124, 83, 432, 184, 90, 0.61, 63.7],
+        ["47548300", "2026-04-22", "23:11", "indoor", 35.51, 4568, "01:17:49", 115, 137, 74, 195, 174, 128, 0.87, 96.4],
+        ["47744560", "2026-04-25", "22:17", "indoor", 32.69, 4208, "01:14:49", 117, 135, 82, 188, 161, 131, 0.89, 92.7],
+        ["47918384", "2026-04-28", "23:07", "indoor", 35.32, 4562, "01:16:36", 115, 137, 81, 222, 163, 128, 0.87, 95.9],
+        ["48106156", "2026-05-01", "22:47", "indoor", 33.55, 4205, "01:11:23", 123, 144, 78, 213, 167, 136, 0.93, 99.9],
+        ["48271273", "2026-05-04", "22:23", "indoor", 35.32, 4564, "01:16:03", 115, 134, 80, 186, 156, 128, 0.87, 96.3],
+        ["48875481", "2026-05-13", "22:06", "indoor", 36.82, 4566, "01:55:26", 121, 148, 83, 229, 171, 133, 0.82, 85.3],
+        ["49055636", "2026-05-16", "23:41", "indoor", 27.91, 3369, "00:56:10", 136, 148, 79, 282, 168, 148, 0.91, 78.2],
+        ["49111842", "2026-05-17", "20:07", "indoor", 54.65, 7202, "02:10:10", 104, 131, 82, 170, 151, 103, 0.63, 80.6],
+        ["49254074", "2026-05-20", "22:40", "indoor", 35.91, 4566, "01:22:43", 119, 145, 82, 262, 171, 131, 0.81, 83.1],
+        ["49445197", "2026-05-23", "23:53", "indoor", 29.61, 3605, "01:12:17", 132, 147, 78, 245, 176, 142, 0.88, 76.8],
+        ["49668624", "2026-05-27", "23:06", "indoor", 35.84, 4563, "02:01:55", 120, 148, 80, 187, 180, 130, 0.8, 82.4],
+        ["54238634", "2026-08-09", "02:02", "indoor", 18.15, 2228, "00:43:13", 131, 145, 84, 204, 173, 149, 0.88, 48],
+        ["55083416", "2026-08-23", "21:51", "indoor", 56.48, 7206, "02:00:05", 114, 128, 83, 213, 143, 113, 0.64, 83.2]
+      ],
+      "later_audit_columns": ["page_date", "page_distance_km", "page_recorded_s"],
+      "later_audit_rows": [
+        ["2026-09-09", 19.98, 2641],
+        ["2026-09-06", 114.08, 14403],
+        ["2026-09-05", 28.17, 3407],
+        ["2026-09-02", 46.85, 5517],
+        ["2026-09-01", 20.57, 2719],
+        ["2026-08-29", 24.11, 3092],
+        ["2026-08-26", 24.5, 3271],
+        ["2026-08-23", 56.48, 7206],
+        ["2026-08-22", 3.01, 310],
+        ["2026-08-16", 112.97, 14402],
+        ["2026-08-16", 22.8, 2909],
+        ["2026-08-13", 23.78, 3186],
+        ["2026-08-11", 25.55, 3150],
+        ["2026-08-09", 18.15, 2228],
+        ["2026-08-06", 44.42, 5425],
+        ["2026-08-05", 22.86, 3096],
+        ["2026-08-02", 112.51, 14402],
+        ["2026-08-02", 31.58, 3912],
+        ["2026-07-30", 50.52, 6308],
+        ["2026-07-29", 23.98, 3020],
+        ["2026-07-26", 109.3, 14402],
+        ["2026-07-25", 11.33, 1211],
+        ["2026-07-20", 29.48, 3603],
+        ["2026-07-15", 109.5, 14411],
+        ["2026-07-14", 35.45, 4705],
+        ["2026-07-12", 30.66, 3873],
+        ["2026-07-08", 36.95, 4881],
+        ["2026-07-05", 82.1, 10803],
+        ["2026-07-04", 29.22, 3628],
+        ["2026-07-01", 33.94, 4294]
+      ],
+      "later_audit_note": "30 website activities = 28 already archived + 2 new. Existing 310s CP5 remains a valid archived test, not newly imported short noise. Existing activation FIT is absent from this website list and remains in repository. Match timer/distance and recorded date; do not duplicate midnight activities because README training date differs.",
+      "excluded": [
+        {
+          "date": "2026-02-13",
+          "mode": "outdoor",
+          "distance_km": 0.85,
+          "recorded_s": 133
+        },
+        {
+          "date": "2026-03-08",
+          "mode": "indoor",
+          "distance_km": 2.09,
+          "recorded_s": 449
+        },
+        {
+          "date": "2026-03-21",
+          "mode": "indoor",
+          "distance_km": 0.06,
+          "recorded_s": 30
+        },
+        {
+          "date": "2026-03-29",
+          "mode": "indoor",
+          "distance_km": 1.11,
+          "recorded_s": 221
+        }
+      ]
+    },
+    "igpsport_june": {
+      "source_list_url": "https://app.igpsport.cn/sport/record",
+      "retrieved_on_local_date": "2026-09-10",
+      "filter": {
+        "start_date": "2026-06-01",
+        "end_date": "2026-06-28"
+      },
+      "page_record_count": 11,
+      "scope": "11 visible indoor cycling activities, iGS630S, general training; downloaded using the page Export > .fit menu. No cloud activity was edited or deleted.",
+      "date_authority": "Preserve activity date/time displayed by iGPSPORT; do not infer an earlier day from late-night habits. A timezone/date correction needs user confirmation.",
+      "missing_data": "No RHR, HRV, sleep or commute records were exposed in this filtered page. Missing dates are not confirmed rest days.",
+      "metric_semantics": "page_* metrics are whole-session values displayed by the website, including warmup/recovery/cooldown. They are not work-interval metrics. filename power labels use the approximate work plateau observed in FIT, relative to cycle FTP162 W.",
+      "records": [
+        {
+          "id": "50174687",
+          "url": "https://app.igpsport.cn/sport/detail/50174687",
+          "page_start": "2026-06-03 23:13",
+          "week": 23,
+          "download_filename": "ride-1-2026-06-03-23-13-27.fit",
+          "fit_path": "bike_inside/23周_06_03_91%.fit",
+          "page_distance_km": 17.95,
+          "page_recorded_time": "00:38:17",
+          "page_elapsed_time": "00:52:15",
+          "page_avg_power_w": 121,
+          "page_max_power_w": 205,
+          "page_avg_hr_bpm": 138,
+          "page_max_hr_bpm": 163,
+          "page_avg_cadence_rpm": 81,
+          "page_max_cadence_rpm": 94,
+          "page_np_w": 128,
+          "page_tss": 39.8,
+          "page_if": 0.79
+        },
+        {
+          "id": "50239558",
+          "url": "https://app.igpsport.cn/sport/detail/50239558",
+          "page_start": "2026-06-04 22:24",
+          "week": 23,
+          "download_filename": "ride-1-2026-06-04-22-24-41.fit",
+          "fit_path": "bike_inside/23周_06_04_91%.fit",
+          "page_distance_km": 35.84,
+          "page_recorded_time": "01:16:03",
+          "page_elapsed_time": "01:19:34",
+          "page_avg_power_w": 120,
+          "page_max_power_w": 249,
+          "page_avg_hr_bpm": 150,
+          "page_max_hr_bpm": 173,
+          "page_avg_cadence_rpm": 82,
+          "page_max_cadence_rpm": 104,
+          "page_np_w": 132,
+          "page_tss": 83.9,
+          "page_if": 0.81
+        },
+        {
+          "id": "50375479",
+          "url": "https://app.igpsport.cn/sport/detail/50375479",
+          "page_start": "2026-06-07 01:13",
+          "week": 23,
+          "download_filename": "ride-1-2026-06-07-01-13-28.fit",
+          "fit_path": "bike_inside/23周_06_07_100%.fit",
+          "page_distance_km": 36.1,
+          "page_recorded_time": "01:16:03",
+          "page_elapsed_time": "01:35:40",
+          "page_avg_power_w": 123,
+          "page_max_power_w": 234,
+          "page_avg_hr_bpm": 149,
+          "page_max_hr_bpm": 182,
+          "page_avg_cadence_rpm": 79,
+          "page_max_cadence_rpm": 99,
+          "page_np_w": 137,
+          "page_tss": 90.5,
+          "page_if": 0.85
+        },
+        {
+          "id": "50656751",
+          "url": "https://app.igpsport.cn/sport/detail/50656751",
+          "page_start": "2026-06-10 23:20",
+          "week": 24,
+          "download_filename": "ride-1-2026-06-10-23-20-31.fit",
+          "fit_path": "bike_inside/24周_06_10_91%.fit",
+          "page_distance_km": 35.38,
+          "page_recorded_time": "01:16:12",
+          "page_elapsed_time": "01:18:24",
+          "page_avg_power_w": 116,
+          "page_max_power_w": 189,
+          "page_avg_hr_bpm": 137,
+          "page_max_hr_bpm": 169,
+          "page_avg_cadence_rpm": 80,
+          "page_max_cadence_rpm": 100,
+          "page_np_w": 132,
+          "page_tss": 84.7,
+          "page_if": 0.81
+        },
+        {
+          "id": "50863486",
+          "url": "https://app.igpsport.cn/sport/detail/50863486",
+          "page_start": "2026-06-14 01:18",
+          "week": 24,
+          "download_filename": "ride-1-2026-06-14-01-18-48.fit",
+          "fit_path": "bike_inside/24周_06_14_100%.fit",
+          "page_distance_km": 36.17,
+          "page_recorded_time": "01:16:05",
+          "page_elapsed_time": "01:25:07",
+          "page_avg_power_w": 122,
+          "page_max_power_w": 214,
+          "page_avg_hr_bpm": 147,
+          "page_max_hr_bpm": 177,
+          "page_avg_cadence_rpm": 79,
+          "page_max_cadence_rpm": 95,
+          "page_np_w": 137,
+          "page_tss": 90.5,
+          "page_if": 0.85
+        },
+        {
+          "id": "50934325",
+          "url": "https://app.igpsport.cn/sport/detail/50934325",
+          "page_start": "2026-06-14 20:28",
+          "week": 24,
+          "download_filename": "ride-1-2026-06-14-20-28-21.fit",
+          "fit_path": "bike_inside/24周_06_14_65%.fit",
+          "page_distance_km": 81.97,
+          "page_recorded_time": "03:00:02",
+          "page_elapsed_time": "03:08:12",
+          "page_avg_power_w": 104,
+          "page_max_power_w": 160,
+          "page_avg_hr_bpm": 136,
+          "page_max_hr_bpm": 158,
+          "page_avg_cadence_rpm": 81,
+          "page_max_cadence_rpm": 102,
+          "page_np_w": 103,
+          "page_tss": 120.9,
+          "page_if": 0.63
+        },
+        {
+          "id": "51102189",
+          "url": "https://app.igpsport.cn/sport/detail/51102189",
+          "page_start": "2026-06-17 23:00",
+          "week": 25,
+          "download_filename": "ride-1-2026-06-17-23-00-27.fit",
+          "fit_path": "bike_inside/25周_06_17_91%.fit",
+          "page_distance_km": 32.76,
+          "page_recorded_time": "01:10:54",
+          "page_elapsed_time": "01:10:53",
+          "page_avg_power_w": 115,
+          "page_max_power_w": 238,
+          "page_avg_hr_bpm": 145,
+          "page_max_hr_bpm": 171,
+          "page_avg_cadence_rpm": 84,
+          "page_max_cadence_rpm": 109,
+          "page_np_w": 131,
+          "page_tss": 77.8,
+          "page_if": 0.81
+        },
+        {
+          "id": "51148422",
+          "url": "https://app.igpsport.cn/sport/detail/51148422",
+          "page_start": "2026-06-18 22:50",
+          "week": 25,
+          "download_filename": "ride-1-2026-06-18-22-50-27.fit",
+          "fit_path": "bike_inside/25周_06_18_65%.fit",
+          "page_distance_km": 41.02,
+          "page_recorded_time": "01:30:03",
+          "page_elapsed_time": "01:34:24",
+          "page_avg_power_w": 105,
+          "page_max_power_w": 151,
+          "page_avg_hr_bpm": 129,
+          "page_max_hr_bpm": 141,
+          "page_avg_cadence_rpm": 80,
+          "page_max_cadence_rpm": 100,
+          "page_np_w": 104,
+          "page_tss": 61.6,
+          "page_if": 0.64
+        },
+        {
+          "id": "51262066",
+          "url": "https://app.igpsport.cn/sport/detail/51262066",
+          "page_start": "2026-06-21 01:26",
+          "week": 25,
+          "download_filename": "ride-1-2026-06-21-01-26-50.fit",
+          "fit_path": "bike_inside/25周_06_21_100%.fit",
+          "page_distance_km": 34.27,
+          "page_recorded_time": "01:10:03",
+          "page_elapsed_time": "01:10:02",
+          "page_avg_power_w": 131,
+          "page_max_power_w": 205,
+          "page_avg_hr_bpm": 152,
+          "page_max_hr_bpm": 176,
+          "page_avg_cadence_rpm": 82,
+          "page_max_cadence_rpm": 102,
+          "page_np_w": 145,
+          "page_tss": 93.5,
+          "page_if": 0.89
+        },
+        {
+          "id": "51315812",
+          "url": "https://app.igpsport.cn/sport/detail/51315812",
+          "page_start": "2026-06-21 19:49",
+          "week": 25,
+          "download_filename": "ride-1-2026-06-21-19-49-32.fit",
+          "fit_path": "bike_inside/25周_06_21_65%.fit",
+          "page_distance_km": 81.71,
+          "page_recorded_time": "03:00:04",
+          "page_elapsed_time": "03:19:44",
+          "page_avg_power_w": 104,
+          "page_max_power_w": 181,
+          "page_avg_hr_bpm": 139,
+          "page_max_hr_bpm": 159,
+          "page_avg_cadence_rpm": 81,
+          "page_max_cadence_rpm": 108,
+          "page_np_w": 103,
+          "page_tss": 121,
+          "page_if": 0.63
+        },
+        {
+          "id": "51703531",
+          "url": "https://app.igpsport.cn/sport/detail/51703531",
+          "page_start": "2026-06-28 04:10",
+          "week": 26,
+          "download_filename": "ride-1-2026-06-28-04-10-54.fit",
+          "fit_path": "bike_inside/26周_06_28_100%.fit",
+          "page_distance_km": 10.68,
+          "page_recorded_time": "00:30:08",
+          "page_elapsed_time": "00:30:07",
+          "page_avg_power_w": 73,
+          "page_max_power_w": 224,
+          "page_avg_hr_bpm": 124,
+          "page_max_hr_bpm": 167,
+          "page_avg_cadence_rpm": 85,
+          "page_max_cadence_rpm": 112,
+          "page_np_w": 122,
+          "page_tss": 28.4,
+          "page_if": 0.75
+        }
+      ]
+    }
+  },
+  "validation": {
+    "igpsport_history": {
+      "included_count": 43,
+      "fit_decodes_this_run": 0,
+      "cached_without_fit_read": 43,
+      "page_fit_checks": [
+        {
+          "page_id": "44685791",
+          "fit_path": "bike_inside/07周_02_13_1444_igps44685791.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.003,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44730915",
+          "fit_path": "bike_inside/07周_02_14_2332_igps44730915.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44760412",
+          "fit_path": "bike_inside/08周_02_17_0113_igps44760412.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44774005",
+          "fit_path": "bike_inside/08周_02_17_2105_igps44774005.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.009,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44810305",
+          "fit_path": "bike_inside/08周_02_19_2135_igps44810305.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.007,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44865764",
+          "fit_path": "bike_inside/08周_02_21_2045_igps44865764.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44897159",
+          "fit_path": "bike_inside/09周_02_23_1010_igps44897159.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44914934",
+          "fit_path": "bike_inside/09周_02_23_2101_igps44914934.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.004,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "44928320",
+          "fit_path": "bike_inside/09周_02_24_1633_igps44928320.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45032518",
+          "fit_path": "bike_inside/09周_02_28_2145_igps45032518.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45052689",
+          "fit_path": "bike_inside/09周_03_01_2103_igps45052689.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45094744",
+          "fit_path": "bike_inside/10周_03_03_2255_igps45094744.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.003,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45215620",
+          "fit_path": "bike_inside/10周_03_07_2057_igps45215620.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.004,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45245952",
+          "fit_path": "bike_inside/10周_03_08_1521_igps45245952.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.01,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45343194",
+          "fit_path": "bike_inside/11周_03_10_2210_igps45343194.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.007,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45437960",
+          "fit_path": "bike_inside/11周_03_12_2218_igps45437960.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45530268",
+          "fit_path": "bike_inside/11周_03_14_2120_igps45530268.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.006,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45566409",
+          "fit_path": "bike_inside/11周_03_15_1534_igps45566409.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.004,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45649055",
+          "fit_path": "bike_inside/12周_03_17_2222_igps45649055.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.0,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45680638",
+          "fit_path": "bike_inside/12周_03_18_2205_igps45680638.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.01,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45824290",
+          "fit_path": "bike_inside/12周_03_21_2025_igps45824290.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.0,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "45894864",
+          "fit_path": "bike_inside/12周_03_22_2203_igps45894864.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.009,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "46045039",
+          "fit_path": "bike_inside/13周_03_25_2246_igps46045039.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "46217747",
+          "fit_path": "bike_inside/13周_03_28_2259_igps46217747.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "46280394",
+          "fit_path": "bike_inside/13周_03_29_2052_igps46280394.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.006,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "46783025",
+          "fit_path": "bike_inside/15周_04_08_2241_igps46783025.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.007,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "46942006",
+          "fit_path": "bike_inside/15周_04_11_2248_igps46942006.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.007,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "47097000",
+          "fit_path": "bike_inside/16周_04_14_2226_igps47097000.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "47262006",
+          "fit_path": "bike_inside/16周_04_17_2323_igps47262006.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "47393756",
+          "fit_path": "bike_inside/16周_04_19_1528_igps47393756.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "47548300",
+          "fit_path": "bike_inside/17周_04_22_2311_igps47548300.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.007,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "47744560",
+          "fit_path": "bike_inside/17周_04_25_2217_igps47744560.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.009,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "47918384",
+          "fit_path": "bike_inside/18周_04_28_2307_igps47918384.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "48106156",
+          "fit_path": "bike_inside/18周_05_01_2247_igps48106156.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "48271273",
+          "fit_path": "bike_inside/19周_05_04_2223_igps48271273.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.001,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "48875481",
+          "fit_path": "bike_inside/20周_05_13_2206_igps48875481.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.008,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "49055636",
+          "fit_path": "bike_inside/20周_05_16_2341_igps49055636.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.006,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "49111842",
+          "fit_path": "bike_inside/20周_05_17_2007_igps49111842.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.002,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "49254074",
+          "fit_path": "bike_inside/21周_05_20_2240_igps49254074.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.0,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "49445197",
+          "fit_path": "bike_inside/21周_05_23_2353_igps49445197.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.01,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "49668624",
+          "fit_path": "bike_inside/22周_05_27_2306_igps49668624.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.005,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "54238634",
+          "fit_path": "bike_inside/32周_08_09_0202_igps54238634.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.002,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        },
+        {
+          "page_id": "55083416",
+          "fit_path": "bike_inside/34周_08_23_2151_igps55083416.fit",
+          "page_minus_device_timer_s": 0.0,
+          "page_minus_fit_distance_km": -0.007,
+          "fit_local_minute_matches_page": true,
+          "device_timer_ge_600s": true
+        }
+      ],
+      "download_hash_checks": [
+        {
+          "page_id": "44685791",
+          "download_filename": "ride-1-2026-02-13-14-44-51.fit",
+          "fit_path": "bike_inside/07周_02_13_1444_igps44685791.fit",
+          "sha256": "2458bad1c06e472ca4d3ca57dde9c9ba5798c899fc364aad0e74de19a7bc0409",
+          "identical": true
+        },
+        {
+          "page_id": "44730915",
+          "download_filename": "ride-1-2026-02-14-23-32-50.fit",
+          "fit_path": "bike_inside/07周_02_14_2332_igps44730915.fit",
+          "sha256": "8cc364f8a5e6da1038dddb80131b1ee1883d8aa4dc719d7d69790de7ba314851",
+          "identical": true
+        },
+        {
+          "page_id": "44760412",
+          "download_filename": "ride-1-2026-02-17-01-13-51.fit",
+          "fit_path": "bike_inside/08周_02_17_0113_igps44760412.fit",
+          "sha256": "1d413c24a71149576ac54f2c96096e576ff8fc01771dc1a729b010dd95b95cb6",
+          "identical": true
+        },
+        {
+          "page_id": "44774005",
+          "download_filename": "ride-1-2026-02-17-21-05-34.fit",
+          "fit_path": "bike_inside/08周_02_17_2105_igps44774005.fit",
+          "sha256": "6e3c8890d2eb7fde8dd8838e9b581a23b8d0ed4f7b54a2d4254099bcea373583",
+          "identical": true
+        },
+        {
+          "page_id": "44810305",
+          "download_filename": "ride-1-2026-02-19-21-35-27.fit",
+          "fit_path": "bike_inside/08周_02_19_2135_igps44810305.fit",
+          "sha256": "a6f70c84a32469f29bd95f0abb2db034cbb4dfa3d3ef206d93555bd40459e6f2",
+          "identical": true
+        },
+        {
+          "page_id": "44865764",
+          "download_filename": "ride-1-2026-02-21-20-45-05.fit",
+          "fit_path": "bike_inside/08周_02_21_2045_igps44865764.fit",
+          "sha256": "2c82eea2d74cf84d280c794c796048160d15d9063b41294915f299c1b2267df3",
+          "identical": true
+        },
+        {
+          "page_id": "44897159",
+          "download_filename": "ride-1-2026-02-23-10-10-13.fit",
+          "fit_path": "bike_inside/09周_02_23_1010_igps44897159.fit",
+          "sha256": "b44aba88597163cb785c2ee380ecedd6a5ac25539a1d43659a82e3a2b785ed9c",
+          "identical": true
+        },
+        {
+          "page_id": "44914934",
+          "download_filename": "ride-1-2026-02-23-21-01-32.fit",
+          "fit_path": "bike_inside/09周_02_23_2101_igps44914934.fit",
+          "sha256": "05a5a4c7732da20ce4898255419139bf81e006e9aa99f10e4853854c7ce436c9",
+          "identical": true
+        },
+        {
+          "page_id": "44928320",
+          "download_filename": "ride-1-2026-02-24-16-33-17.fit",
+          "fit_path": "bike_inside/09周_02_24_1633_igps44928320.fit",
+          "sha256": "e2fedf3843b2a8eb2eacdc021553a727c65f283c3b321ab3002668957b923f09",
+          "identical": true
+        },
+        {
+          "page_id": "45032518",
+          "download_filename": "ride-1-2026-02-28-21-45-54.fit",
+          "fit_path": "bike_inside/09周_02_28_2145_igps45032518.fit",
+          "sha256": "c01d355742148c61cc54167534801588f0884a3c307282482cb75b8404549401",
+          "identical": true
+        },
+        {
+          "page_id": "45052689",
+          "download_filename": "ride-1-2026-03-01-21-03-38.fit",
+          "fit_path": "bike_inside/09周_03_01_2103_igps45052689.fit",
+          "sha256": "78132bc96e06740df79c0f66d998cde1c80c2a50b9979a585fd6354e396c57c1",
+          "identical": true
+        },
+        {
+          "page_id": "45094744",
+          "download_filename": "ride-1-2026-03-03-22-55-09.fit",
+          "fit_path": "bike_inside/10周_03_03_2255_igps45094744.fit",
+          "sha256": "0fe9cc57dbcdafc86d0e8b99b01f43b7e660f9c0e605e84217510efbd94bc30e",
+          "identical": true
+        },
+        {
+          "page_id": "45215620",
+          "download_filename": "ride-1-2026-03-07-20-57-21.fit",
+          "fit_path": "bike_inside/10周_03_07_2057_igps45215620.fit",
+          "sha256": "955d079dc79a633cefe50d2f89ca06ee303aa5a33e21a3838bec4bd0ea8ac41c",
+          "identical": true
+        },
+        {
+          "page_id": "45245952",
+          "download_filename": "ride-1-2026-03-08-15-21-31.fit",
+          "fit_path": "bike_inside/10周_03_08_1521_igps45245952.fit",
+          "sha256": "cfe657f785ac10e003949ac95301f562099e723b82cd71d682bf5f268f83470d",
+          "identical": true
+        },
+        {
+          "page_id": "45343194",
+          "download_filename": "ride-1-2026-03-10-22-10-16.fit",
+          "fit_path": "bike_inside/11周_03_10_2210_igps45343194.fit",
+          "sha256": "010aac173e56e80e0bf36a5823ea63f56b15bb399db3a298df4a6ac32a80b20c",
+          "identical": true
+        },
+        {
+          "page_id": "45437960",
+          "download_filename": "ride-1-2026-03-12-22-18-33.fit",
+          "fit_path": "bike_inside/11周_03_12_2218_igps45437960.fit",
+          "sha256": "cf9ce6b9f042ccc05630838643b2aae3ac3dc53482c518a34867e841ba1a93cc",
+          "identical": true
+        },
+        {
+          "page_id": "45530268",
+          "download_filename": "ride-1-2026-03-14-21-20-28.fit",
+          "fit_path": "bike_inside/11周_03_14_2120_igps45530268.fit",
+          "sha256": "5e5427ebacc64d6121423189b46a6baeabecb68b63a7c51306a37a29d5571d61",
+          "identical": true
+        },
+        {
+          "page_id": "45566409",
+          "download_filename": "ride-1-2026-03-15-15-34-56.fit",
+          "fit_path": "bike_inside/11周_03_15_1534_igps45566409.fit",
+          "sha256": "ecf0d276a5b16e988984fbdd52c8a66a78bbb1e0a5cc50eb1adb932b9e490cd4",
+          "identical": true
+        },
+        {
+          "page_id": "45649055",
+          "download_filename": "ride-1-2026-03-17-22-22-08.fit",
+          "fit_path": "bike_inside/12周_03_17_2222_igps45649055.fit",
+          "sha256": "5c5ccc0cd10fcf9842bdb301cc9cc2c856630dace453a7689b5f5fa6d8584a9e",
+          "identical": true
+        },
+        {
+          "page_id": "45680638",
+          "download_filename": "ride-1-2026-03-18-22-05-55.fit",
+          "fit_path": "bike_inside/12周_03_18_2205_igps45680638.fit",
+          "sha256": "28bc2eaa8041bf011ffd5df5b46c116b023907749043844ca53b0b0fc68e107d",
+          "identical": true
+        },
+        {
+          "page_id": "45824290",
+          "download_filename": "ride-1-2026-03-21-20-25-45.fit",
+          "fit_path": "bike_inside/12周_03_21_2025_igps45824290.fit",
+          "sha256": "1b68df6ab77abd68f39202f4069db7db867435196314af88a46b6b42b867e103",
+          "identical": true
+        },
+        {
+          "page_id": "45894864",
+          "download_filename": "ride-0-2026-03-22-22-03-38.fit",
+          "fit_path": "bike_inside/12周_03_22_2203_igps45894864.fit",
+          "sha256": "48cc18331babab4bdce8bd776c9882194311346ce4247c645e02c38d0b70287e",
+          "identical": true
+        },
+        {
+          "page_id": "46045039",
+          "download_filename": "ride-0-2026-03-25-22-46-00.fit",
+          "fit_path": "bike_inside/13周_03_25_2246_igps46045039.fit",
+          "sha256": "3ab4a2ad04982bf2baa7eaa2f894aae084b7bf2ab053742713e186b1c46d9f2d",
+          "identical": true
+        },
+        {
+          "page_id": "46217747",
+          "download_filename": "ride-1-2026-03-28-22-59-29.fit",
+          "fit_path": "bike_inside/13周_03_28_2259_igps46217747.fit",
+          "sha256": "012c8ec4c6da8aba77d8eb6b61f24f858204a002a3dc6fe764d56b5ec38d7ce4",
+          "identical": true
+        },
+        {
+          "page_id": "46280394",
+          "download_filename": "ride-1-2026-03-29-20-52-42.fit",
+          "fit_path": "bike_inside/13周_03_29_2052_igps46280394.fit",
+          "sha256": "63709d6198c87628b03bae1737142003af86daf33c1ce8d633f9ee7c0b05aad4",
+          "identical": true
+        },
+        {
+          "page_id": "46783025",
+          "download_filename": "ride-1-2026-04-08-22-41-42.fit",
+          "fit_path": "bike_inside/15周_04_08_2241_igps46783025.fit",
+          "sha256": "0c7610896416b7eeb1fdc40ff63be706c8c1f135cb011d7cf8f5ccfa4d7028d9",
+          "identical": true
+        },
+        {
+          "page_id": "46942006",
+          "download_filename": "ride-1-2026-04-11-22-48-42.fit",
+          "fit_path": "bike_inside/15周_04_11_2248_igps46942006.fit",
+          "sha256": "286d4ba28a76da77d857d0cf1bf3fb15a36e3148741a00f25a6052bf1240a5fb",
+          "identical": true
+        },
+        {
+          "page_id": "47097000",
+          "download_filename": "ride-1-2026-04-14-22-26-23.fit",
+          "fit_path": "bike_inside/16周_04_14_2226_igps47097000.fit",
+          "sha256": "dd97b1ba86784a621f5ec43a8d36ae75946e75e810c8ad26df6f237356d68430",
+          "identical": true
+        },
+        {
+          "page_id": "47262006",
+          "download_filename": "ride-1-2026-04-17-23-23-39.fit",
+          "fit_path": "bike_inside/16周_04_17_2323_igps47262006.fit",
+          "sha256": "5d3df6bebaebd888538273a2d8dd022eac0578c079456ca9752e04a7819b5d51",
+          "identical": true
+        },
+        {
+          "page_id": "47393756",
+          "download_filename": "ride-1-2026-04-19-15-28-34.fit",
+          "fit_path": "bike_inside/16周_04_19_1528_igps47393756.fit",
+          "sha256": "fd8c0390680eb6240469efad6d8560579b0289e9b487b5ca4ae161ae866dddca",
+          "identical": true
+        },
+        {
+          "page_id": "47548300",
+          "download_filename": "ride-1-2026-04-22-23-11-53.fit",
+          "fit_path": "bike_inside/17周_04_22_2311_igps47548300.fit",
+          "sha256": "5fa3b0ed81e93f6d122cc372e37a15b3db5c83b8727960237917fb7a3be8bcf0",
+          "identical": true
+        },
+        {
+          "page_id": "47744560",
+          "download_filename": "ride-1-2026-04-25-22-17-23.fit",
+          "fit_path": "bike_inside/17周_04_25_2217_igps47744560.fit",
+          "sha256": "0b326edc8484944186455b579633091004c36903cb6faf4c30468483e1b21a51",
+          "identical": true
+        },
+        {
+          "page_id": "47918384",
+          "download_filename": "ride-1-2026-04-28-23-07-07.fit",
+          "fit_path": "bike_inside/18周_04_28_2307_igps47918384.fit",
+          "sha256": "2d7c9ac045268d28046d3dc15658ed2cfdcc7ac37d58463ec1fca8b15309e00c",
+          "identical": true
+        },
+        {
+          "page_id": "48106156",
+          "download_filename": "ride-1-2026-05-01-22-47-54.fit",
+          "fit_path": "bike_inside/18周_05_01_2247_igps48106156.fit",
+          "sha256": "39e04d947b280102caf47a754ca280d96ad788e9012c9228a15f065aef667013",
+          "identical": true
+        },
+        {
+          "page_id": "48271273",
+          "download_filename": "ride-1-2026-05-04-22-23-42.fit",
+          "fit_path": "bike_inside/19周_05_04_2223_igps48271273.fit",
+          "sha256": "c63adb6a8363753cbefbe7502c6f60cfab160cc8efe5d4839b5a6c69511a75c8",
+          "identical": true
+        },
+        {
+          "page_id": "48875481",
+          "download_filename": "ride-1-2026-05-13-22-06-48.fit",
+          "fit_path": "bike_inside/20周_05_13_2206_igps48875481.fit",
+          "sha256": "a23d5f6cefd779693e0481989fdaafc875b77802dcccb7d99c3a27e578bd65f8",
+          "identical": true
+        },
+        {
+          "page_id": "49055636",
+          "download_filename": "ride-1-2026-05-16-23-41-21.fit",
+          "fit_path": "bike_inside/20周_05_16_2341_igps49055636.fit",
+          "sha256": "16136f09cc86e6cce0c27e90df117057f2ecb9cc3d729d7ce1bf87036eee3a13",
+          "identical": true
+        },
+        {
+          "page_id": "49111842",
+          "download_filename": "ride-1-2026-05-17-20-07-34.fit",
+          "fit_path": "bike_inside/20周_05_17_2007_igps49111842.fit",
+          "sha256": "842c4ef58489f486303fc2787ae07ead00f37fe79dfbeb2568c6ad9f8c02fec7",
+          "identical": true
+        },
+        {
+          "page_id": "49254074",
+          "download_filename": "ride-1-2026-05-20-22-40-29.fit",
+          "fit_path": "bike_inside/21周_05_20_2240_igps49254074.fit",
+          "sha256": "95aa4699de8a345b459f467869df5d916b6ca20efdf4bcd47379f6b6053efd6b",
+          "identical": true
+        },
+        {
+          "page_id": "49445197",
+          "download_filename": "ride-1-2026-05-23-23-53-32.fit",
+          "fit_path": "bike_inside/21周_05_23_2353_igps49445197.fit",
+          "sha256": "933e17d362872b1f2465b6e82e6027d00ec0c1cfdd12f30dcf525fcb0da5db71",
+          "identical": true
+        },
+        {
+          "page_id": "49668624",
+          "download_filename": "ride-1-2026-05-27-23-06-23.fit",
+          "fit_path": "bike_inside/22周_05_27_2306_igps49668624.fit",
+          "sha256": "dd9e01fbe172bff3d4f593dcf43a506db80b6ea579c33c3b848ed369dae8819d",
+          "identical": true
+        },
+        {
+          "page_id": "54238634",
+          "download_filename": "ride-1-2026-08-09-02-02-54.fit",
+          "fit_path": "bike_inside/32周_08_09_0202_igps54238634.fit",
+          "sha256": "d22551f17cead9778b7e91d4e933975297bf8df4c52e1d84f6b7a2bcb26cdfef",
+          "identical": true
+        },
+        {
+          "page_id": "55083416",
+          "download_filename": "ride-1-2026-08-23-21-51-01.fit",
+          "fit_path": "bike_inside/34周_08_23_2151_igps55083416.fit",
+          "sha256": "0e198efa57fdbb2c8af271ed0aa7e725f2a47d078fa10a31cd8059fef38948b5",
+          "identical": true
+        }
+      ],
+      "hash_check_note": "Prior explicit download verification retained; no FIT hash read in this cached run."
+    },
+    "igpsport_june": {
+      "status": "passed",
+      "imported_fit_count": 11,
+      "verification": "Compared original download bytes with project copy, checked FIT header, summary SHA, README links, dates, FTP, missing readiness and platform summary values. No FIT re-decoding.",
+      "page_rounding_note": "Sub-watt/sub-bpm differences from whole-session web integer display are preserved, not treated as interval power differences.",
+      "files": [
+        {
+          "id": "50174687",
+          "fit_path": "bike_inside/23周_06_03_91%.fit",
+          "sha256": "9f2bf85f4b4a828d2ccc2957944d9352d3eca440df6788091d95d66b9c0e41f8",
+          "bytes": 81772,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/23周_06_03_91%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.155,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.164
+        },
+        {
+          "id": "50239558",
+          "fit_path": "bike_inside/23周_06_04_91%.fit",
+          "sha256": "fd62d101395d9338d3c51d38ce4a077c92f0727eafdf2999b40f1cad3307a10b",
+          "bytes": 160959,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/23周_06_04_91%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.244,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.185
+        },
+        {
+          "id": "50375479",
+          "fit_path": "bike_inside/23周_06_07_100%.fit",
+          "sha256": "0d81af3fa7de9407ec535a37c434d900f8fcbbe4bdb89cef09b546c71ea34c13",
+          "bytes": 161139,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/23周_06_07_100%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.53,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.814
+        },
+        {
+          "id": "50656751",
+          "fit_path": "bike_inside/24周_06_10_91%.fit",
+          "sha256": "c0686ca432dd1ece7927a18fb223767d986ce4e05ec540fa78e0855d2c962ef9",
+          "bytes": 161318,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/24周_06_10_91%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.414,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.998
+        },
+        {
+          "id": "50863486",
+          "fit_path": "bike_inside/24周_06_14_100%.fit",
+          "sha256": "f13b091d3ec50b94090a00e8bfe0d127ee29889c48e8c227951196ada973c9f4",
+          "bytes": 161275,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/24周_06_14_100%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.982,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.064
+        },
+        {
+          "id": "50934325",
+          "fit_path": "bike_inside/24周_06_14_65%.fit",
+          "sha256": "219dcbe17154cebf70f7de5eccd4d739be8b24f804789bf7f532d8e43f3137d3",
+          "bytes": 379456,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/24周_06_14_65%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.906,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.68
+        },
+        {
+          "id": "51102189",
+          "fit_path": "bike_inside/25周_06_17_91%.fit",
+          "sha256": "73aff8d3633c8f71cdcf5fc950bd19480499a59253542c5e53971543fd9e4dca",
+          "bytes": 150122,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/25周_06_17_91%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.794,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.529
+        },
+        {
+          "id": "51148422",
+          "fit_path": "bike_inside/25周_06_18_65%.fit",
+          "sha256": "e3dca2c7b573602eb32ef44d9c4740101b05203930756390be6f8b6edf76c430",
+          "bytes": 190359,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/25周_06_18_65%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.027,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.03
+        },
+        {
+          "id": "51262066",
+          "fit_path": "bike_inside/25周_06_21_100%.fit",
+          "sha256": "8d84878c290d21908465cb5b1632921782e6306cb1bfcd1f256e41f09d7ad81c",
+          "bytes": 148302,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/25周_06_21_100%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.397,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.419
+        },
+        {
+          "id": "51315812",
+          "fit_path": "bike_inside/25周_06_21_65%.fit",
+          "sha256": "c66693ec37bbeaad02cc880332e707320c6c1a4584f693d8a97c624c01f29894",
+          "bytes": 379515,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/25周_06_21_65%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.371,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.065
+        },
+        {
+          "id": "51703531",
+          "fit_path": "bike_inside/26周_06_28_100%.fit",
+          "sha256": "1d9be746fb44827803631dd0db32fd756fc14435473bfbf111f29e112e79faab",
+          "bytes": 64512,
+          "source_and_copy_match": true,
+          "fit_header_valid": true,
+          "summary_fingerprint_matches": true,
+          "summary_path": "training_data/fit_summaries/activities/26周_06_28_100%.json",
+          "device_timer_minus_page_s": 0.0,
+          "recomputed_mean_power_minus_page_w": 0.233,
+          "recomputed_raw_mean_hr_minus_page_bpm": 0.988
+        }
+      ],
+      "weekly_page_totals": {
+        "23": {
+          "activities": 3,
+          "page_recorded_s": 11423,
+          "page_distance_km": 89.89
+        },
+        "24": {
+          "activities": 3,
+          "page_recorded_s": 19939,
+          "page_distance_km": 153.52
+        },
+        "25": {
+          "activities": 4,
+          "page_recorded_s": 24664,
+          "page_distance_km": 189.76
+        },
+        "26": {
+          "activities": 1,
+          "page_recorded_s": 1808,
+          "page_distance_km": 10.68
+        }
+      }
+    },
+    "later_website_audit": [
+      {
+        "page_date": "2026-09-09",
+        "page_distance_km": 19.98,
+        "page_recorded_s": 2641,
+        "fit_path": "bike_inside/37周_09_09_110%.fit",
+        "summary_path": "training_data/fit_summaries/activities/37周_09_09_110%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-09-06",
+        "page_distance_km": 114.08,
+        "page_recorded_s": 14403,
+        "fit_path": "bike_inside/36周_09_06_66%.fit",
+        "summary_path": "training_data/fit_summaries/activities/36周_09_06_66%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-09-05",
+        "page_distance_km": 28.17,
+        "page_recorded_s": 3407,
+        "fit_path": "bike_inside/36周_09_05_100%.fit",
+        "summary_path": "training_data/fit_summaries/activities/36周_09_05_100%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-09-02",
+        "page_distance_km": 46.85,
+        "page_recorded_s": 5517,
+        "fit_path": "bike_inside/36周_09_02_81%.fit",
+        "summary_path": "training_data/fit_summaries/activities/36周_09_02_81%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-09-01",
+        "page_distance_km": 20.57,
+        "page_recorded_s": 2719,
+        "fit_path": "bike_inside/36周_09_01_109%.fit",
+        "summary_path": "training_data/fit_summaries/activities/36周_09_01_109%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-29",
+        "page_distance_km": 24.11,
+        "page_recorded_s": 3092,
+        "fit_path": "bike_inside/35周_08_29_100%.fit",
+        "summary_path": "training_data/fit_summaries/activities/35周_08_29_100%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-26",
+        "page_distance_km": 24.5,
+        "page_recorded_s": 3271,
+        "fit_path": "bike_inside/35周_08_27_108%.fit",
+        "summary_path": "training_data/fit_summaries/activities/35周_08_27_108%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-23",
+        "page_distance_km": 56.48,
+        "page_recorded_s": 7206,
+        "fit_path": "bike_inside/34周_08_23_2151_igps55083416.fit",
+        "summary_path": "training_data/igpsport_history/activities/34周_08_23_2151_igps55083416.json",
+        "status": "newly_backfilled",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-22",
+        "page_distance_km": 3.01,
+        "page_recorded_s": 310,
+        "fit_path": "bike_inside/34周_08_23_CP5.fit",
+        "summary_path": "training_data/fit_summaries/activities/34周_08_23_CP5.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-16",
+        "page_distance_km": 112.97,
+        "page_recorded_s": 14402,
+        "fit_path": "bike_inside/33周_08_16_64%.fit",
+        "summary_path": "training_data/fit_summaries/activities/33周_08_16_64%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-16",
+        "page_distance_km": 22.8,
+        "page_recorded_s": 2909,
+        "fit_path": "bike_inside/33周_08_15_98%.fit",
+        "summary_path": "training_data/fit_summaries/activities/33周_08_15_98%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": true
+      },
+      {
+        "page_date": "2026-08-13",
+        "page_distance_km": 23.78,
+        "page_recorded_s": 3186,
+        "fit_path": "bike_inside/33周_08_13_106%.fit",
+        "summary_path": "training_data/fit_summaries/activities/33周_08_13_106%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-11",
+        "page_distance_km": 25.55,
+        "page_recorded_s": 3150,
+        "fit_path": "bike_inside/33周_08_10_96%.fit",
+        "summary_path": "training_data/fit_summaries/activities/33周_08_10_96%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": true
+      },
+      {
+        "page_date": "2026-08-09",
+        "page_distance_km": 18.15,
+        "page_recorded_s": 2228,
+        "fit_path": "bike_inside/32周_08_09_0202_igps54238634.fit",
+        "summary_path": "training_data/igpsport_history/activities/32周_08_09_0202_igps54238634.json",
+        "status": "newly_backfilled",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-06",
+        "page_distance_km": 44.42,
+        "page_recorded_s": 5425,
+        "fit_path": "bike_inside/32周_08_06_80%.fit",
+        "summary_path": "training_data/fit_summaries/activities/32周_08_06_80%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-05",
+        "page_distance_km": 22.86,
+        "page_recorded_s": 3096,
+        "fit_path": "bike_inside/32周_08_05_104%.fit",
+        "summary_path": "training_data/fit_summaries/activities/32周_08_05_104%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-02",
+        "page_distance_km": 112.51,
+        "page_recorded_s": 14402,
+        "fit_path": "bike_inside/31周_08_02_64%.fit",
+        "summary_path": "training_data/fit_summaries/activities/31周_08_02_64%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-08-02",
+        "page_distance_km": 31.58,
+        "page_recorded_s": 3912,
+        "fit_path": "bike_inside/31周_08_01_96%.fit",
+        "summary_path": "training_data/fit_summaries/activities/31周_08_01_96%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": true
+      },
+      {
+        "page_date": "2026-07-30",
+        "page_distance_km": 50.52,
+        "page_recorded_s": 6308,
+        "fit_path": "bike_inside/31周_07_30_78%.fit",
+        "summary_path": "training_data/fit_summaries/activities/31周_07_30_78%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-29",
+        "page_distance_km": 23.98,
+        "page_recorded_s": 3020,
+        "fit_path": "bike_inside/31周_07_29_105%.fit",
+        "summary_path": "training_data/fit_summaries/activities/31周_07_29_105%.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-26",
+        "page_distance_km": 109.3,
+        "page_recorded_s": 14402,
+        "fit_path": "bike_inside/30周_07-26_60%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-25",
+        "page_distance_km": 11.33,
+        "page_recorded_s": 1211,
+        "fit_path": "bike_inside/30周_07-25_CP20.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-20",
+        "page_distance_km": 29.48,
+        "page_recorded_s": 3603,
+        "fit_path": "bike_inside/29周_07_20_100%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": true
+      },
+      {
+        "page_date": "2026-07-15",
+        "page_distance_km": 109.5,
+        "page_recorded_s": 14411,
+        "fit_path": "bike_inside/29周_07_15_65%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-14",
+        "page_distance_km": 35.45,
+        "page_recorded_s": 4705,
+        "fit_path": "bike_inside/29周_07_14_94%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-12",
+        "page_distance_km": 30.66,
+        "page_recorded_s": 3873,
+        "fit_path": "bike_inside/28周_07_11_100%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": true
+      },
+      {
+        "page_date": "2026-07-08",
+        "page_distance_km": 36.95,
+        "page_recorded_s": 4881,
+        "fit_path": "bike_inside/28周_07_08_94%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-05",
+        "page_distance_km": 82.1,
+        "page_recorded_s": 10803,
+        "fit_path": "bike_inside/27周_07_05_65%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-04",
+        "page_distance_km": 29.22,
+        "page_recorded_s": 3628,
+        "fit_path": "bike_inside/27周_07_04_100%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      },
+      {
+        "page_date": "2026-07-01",
+        "page_distance_km": 33.94,
+        "page_recorded_s": 4294,
+        "fit_path": "bike_inside/27周_07_01_90%.fit",
+        "summary_path": "training_data/fit_analysis.json",
+        "status": "already_archived_not_redownloaded",
+        "training_date_differs_from_page": false
+      }
+    ]
+  },
+  "manual_activities": [
+    {
+      "date": "2026-07-10",
+      "week": "28",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "66",
+      "distance_km": "16.5",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "107",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": "工作日通勤"
+    },
+    {
+      "date": "2026-07-11",
+      "week": "28",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "56",
+      "distance_km": "13.6",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "122",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": "与阈值课同日"
+    },
+    {
+      "date": "2026-07-13",
+      "week": "29",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "65",
+      "distance_km": "19",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "125",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": ""
+    },
+    {
+      "date": "2026-07-16",
+      "week": "29",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "79",
+      "distance_km": "21",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "130",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": "4小时LSD次日"
+    },
+    {
+      "date": "2026-07-17",
+      "week": "29",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "73",
+      "distance_km": "21",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "130",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": ""
+    },
+    {
+      "date": "2026-07-18",
+      "week": "29",
+      "activity_type": "outdoor_easy",
+      "activity_name": "户外轻松骑",
+      "duration_min": "100",
+      "distance_km": "22.5",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "98",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": "恢复性质"
+    },
+    {
+      "date": "2026-07-20",
+      "week": "30",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "66",
+      "distance_km": "19",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "124",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": ""
+    },
+    {
+      "date": "2026-07-21",
+      "week": "30",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "66",
+      "distance_km": "19",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "119",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": ""
+    },
+    {
+      "date": "2026-07-22",
+      "week": "30",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "65",
+      "distance_km": "19",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "122",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "截图分段数据",
+      "notes": ""
+    },
+    {
+      "date": "2026-07-23",
+      "week": "30",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "68",
+      "distance_km": "19",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "122",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": ""
+    },
+    {
+      "date": "2026-07-24",
+      "week": "30",
+      "activity_type": "commute",
+      "activity_name": "通勤",
+      "duration_min": "64",
+      "distance_km": "19",
+      "avg_power_w": "",
+      "np_w": "",
+      "avg_hr_bpm_raw": "122",
+      "max_hr_bpm_raw": "",
+      "avg_cadence_rpm": "",
+      "ftp_reference_w": "",
+      "source_file": "README.md",
+      "hr_data_quality": "仅有平均心率",
+      "notes": "测试前最后一次通勤"
+    }
+  ],
+  "daily_readiness": [
+    {
+      "date": "2026-06-29",
+      "week": "27",
+      "rhr_bpm": "60",
+      "hrv_ms": "56",
+      "sleep_min": "262",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-06-30",
+      "week": "27",
+      "rhr_bpm": "54",
+      "hrv_ms": "65",
+      "sleep_min": "344",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-01",
+      "week": "27",
+      "rhr_bpm": "54",
+      "hrv_ms": "76",
+      "sleep_min": "304",
+      "activity_note": "2×25min @ 91% FTP"
+    },
+    {
+      "date": "2026-07-02",
+      "week": "27",
+      "rhr_bpm": "55",
+      "hrv_ms": "66",
+      "sleep_min": "349",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-03",
+      "week": "27",
+      "rhr_bpm": "53",
+      "hrv_ms": "63",
+      "sleep_min": "325",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-04",
+      "week": "27",
+      "rhr_bpm": "",
+      "hrv_ms": "39",
+      "sleep_min": "",
+      "activity_note": "2×20min @ 99% FTP；RHR/睡眠缺失"
+    },
+    {
+      "date": "2026-07-05",
+      "week": "27",
+      "rhr_bpm": "55",
+      "hrv_ms": "74",
+      "sleep_min": "368",
+      "activity_note": "180min LSD"
+    },
+    {
+      "date": "2026-07-06",
+      "week": "28",
+      "rhr_bpm": "49",
+      "hrv_ms": "95",
+      "sleep_min": "312",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-07",
+      "week": "28",
+      "rhr_bpm": "50",
+      "hrv_ms": "104",
+      "sleep_min": "313",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-08",
+      "week": "28",
+      "rhr_bpm": "50",
+      "hrv_ms": "77",
+      "sleep_min": "334",
+      "activity_note": "2×25min @ 94% FTP"
+    },
+    {
+      "date": "2026-07-09",
+      "week": "28",
+      "rhr_bpm": "50",
+      "hrv_ms": "87",
+      "sleep_min": "345",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-10",
+      "week": "28",
+      "rhr_bpm": "52",
+      "hrv_ms": "76",
+      "sleep_min": "261",
+      "activity_note": "通勤66min"
+    },
+    {
+      "date": "2026-07-11",
+      "week": "28",
+      "rhr_bpm": "51",
+      "hrv_ms": "83",
+      "sleep_min": "291",
+      "activity_note": "通勤56min＋2×20min @ 99% FTP"
+    },
+    {
+      "date": "2026-07-12",
+      "week": "28",
+      "rhr_bpm": "54",
+      "hrv_ms": "71",
+      "sleep_min": "270",
+      "activity_note": ""
+    },
+    {
+      "date": "2026-07-13",
+      "week": "29",
+      "rhr_bpm": "53",
+      "hrv_ms": "92",
+      "sleep_min": "342",
+      "activity_note": "通勤65min"
+    },
+    {
+      "date": "2026-07-14",
+      "week": "29",
+      "rhr_bpm": "52",
+      "hrv_ms": "65",
+      "sleep_min": "377",
+      "activity_note": "2×25min @ 94% FTP"
+    },
+    {
+      "date": "2026-07-15",
+      "week": "29",
+      "rhr_bpm": "57",
+      "hrv_ms": "63",
+      "sleep_min": "416",
+      "activity_note": "240min LSD"
+    },
+    {
+      "date": "2026-07-16",
+      "week": "29",
+      "rhr_bpm": "56",
+      "hrv_ms": "49",
+      "sleep_min": "365",
+      "activity_note": "通勤79min；长骑后HRV低点"
+    },
+    {
+      "date": "2026-07-17",
+      "week": "29",
+      "rhr_bpm": "52",
+      "hrv_ms": "88",
+      "sleep_min": "351",
+      "activity_note": "通勤73min"
+    },
+    {
+      "date": "2026-07-18",
+      "week": "29",
+      "rhr_bpm": "48",
+      "hrv_ms": "90",
+      "sleep_min": "349",
+      "activity_note": "户外轻松骑100min"
+    },
+    {
+      "date": "2026-07-19",
+      "week": "29",
+      "rhr_bpm": "50",
+      "hrv_ms": "93",
+      "sleep_min": "510",
+      "activity_note": "2×20min @ 99% FTP"
+    },
+    {
+      "date": "2026-07-20",
+      "week": "30",
+      "rhr_bpm": "55",
+      "hrv_ms": "93",
+      "sleep_min": "272",
+      "activity_note": "通勤66min"
+    },
+    {
+      "date": "2026-07-21",
+      "week": "30",
+      "rhr_bpm": "62",
+      "hrv_ms": "81",
+      "sleep_min": "353",
+      "activity_note": "通勤66min；RHR单日高点"
+    },
+    {
+      "date": "2026-07-22",
+      "week": "30",
+      "rhr_bpm": "55",
+      "hrv_ms": "86",
+      "sleep_min": "415",
+      "activity_note": "通勤65min"
+    },
+    {
+      "date": "2026-07-23",
+      "week": "30",
+      "rhr_bpm": "55",
+      "hrv_ms": "114",
+      "sleep_min": "336",
+      "activity_note": "通勤68min"
+    },
+    {
+      "date": "2026-07-24",
+      "week": "30",
+      "rhr_bpm": "54",
+      "hrv_ms": "96",
+      "sleep_min": "424",
+      "activity_note": "通勤64min"
+    },
+    {
+      "date": "2026-07-25",
+      "week": "30",
+      "rhr_bpm": "52",
+      "hrv_ms": "78",
+      "sleep_min": "524",
+      "activity_note": "20min FTP测试"
+    },
+    {
+      "date": "2026-07-26",
+      "week": "30",
+      "rhr_bpm": "48",
+      "hrv_ms": "94",
+      "sleep_min": "533",
+      "activity_note": "240min LSD @ 105W"
+    }
+  ],
+  "legacy_weekly_export": [
+    {
+      "week": "27",
+      "recorded_hours": "5.2",
+      "structured_indoor_hours": "5.2",
+      "commute_outdoor_hours": "0",
+      "indoor_est_tss": "287.4",
+      "avg_rhr_bpm": "55.2",
+      "avg_hrv_ms": "62.7",
+      "avg_sleep_hours": "5.42",
+      "notes": "完整执行3节骑行台；早期短通勤未记录，实际总量高于表内。"
+    },
+    {
+      "week": "28",
+      "recorded_hours": "4.47",
+      "structured_indoor_hours": "2.43",
+      "commute_outdoor_hours": "2.03",
+      "indoor_est_tss": "176.9",
+      "avg_rhr_bpm": "50.9",
+      "avg_hrv_ms": "84.7",
+      "avg_sleep_hours": "5.06",
+      "notes": "因工作未做周末LSD；形成被动减负。早期短通勤记录不完整。"
+    },
+    {
+      "week": "29",
+      "recorded_hours": "11.6",
+      "structured_indoor_hours": "6.31",
+      "commute_outdoor_hours": "5.28",
+      "indoor_est_tss": "339.8",
+      "avg_rhr_bpm": "52.6",
+      "avg_hrv_ms": "77.1",
+      "avg_sleep_hours": "6.45",
+      "notes": "峰值周；7天连续骑行，4小时LSD后HRV短暂降至49，随后恢复。"
+    },
+    {
+      "week": "30",
+      "recorded_hours": "9.82",
+      "structured_indoor_hours": "4.34",
+      "commute_outdoor_hours": "5.48",
+      "indoor_est_tss": "176.2",
+      "avg_rhr_bpm": "54.4",
+      "avg_hrv_ms": "91.7",
+      "avg_sleep_hours": "6.8",
+      "notes": "以强度减量为主；5次低强度通勤后FTP测试，周日完成4小时105W。"
+    }
+  ],
+  "legacy_export_semantics": "CSV fields retained as original strings, empty means missing. Legacy summaries/notes are historical interpretations, not fresh measurements or current plans. July 7 HRV104 and July 23 HRV114 are old export values, not newly validated corrections of ambiguous README text.",
+  "migration": {
+    "date": "2026-09-10",
+    "decoded_fit_count": 0,
+    "original_file_sha256": {
+      "training_data/activities.csv": "e1752d980202d2f6c5aaab45cd8e29ff6a65e8b03725899e5d7d0267a7b4e737",
+      "training_data/daily_readiness.csv": "d76c1e453394e24ce17f876460266e84c0b0ff6e4f6d3cb9a942a225a15f057e",
+      "training_data/fit_analysis.json": "c7697673089f9948a90cd68f1b3f4c651f9eb2ba3f934abdb541a9b3e02a984f",
+      "training_data/intervals.csv": "530970cbd3e2b89c58ab2fa6a78ed03aac39214c5ba0a6781e56d41bb3db51b1",
+      "training_data/training_archive.xlsx": "6b1a5d8e9ed6fed2dc4d9c913cd70dac90dcf62cfa05103e25d118f3697cbd1b",
+      "training_data/weekly_summary.csv": "6f9bec7fe0bb8e17827838f04950a4b02be7f2152db1d0be46bcedb7cec429d6",
+      "training_data/fit_summaries/annotations.json": "d0679fcc0eb5d3fb8164dd66f9a85035d3b9d6410a5ad661c99aec44214f790c",
+      "training_data/fit_summaries/comparisons.json": "7fce88d79a24eedaf0af31740cbeaa4f02773f4047d46bf8bf05b5149491c2c1",
+      "training_data/fit_summaries/index.json": "63ae12503c336af4a53ed07a6ac0770b391a766c9d4faadfacb9fd959e6a87da",
+      "training_data/fit_summaries/README.md": "b17a2586c3e652a41842f74ce82d767231475e83adf642c8465da30d6caf7a43",
+      "training_data/igpsport_2026_06/page_records.json": "6738551bee9aa67b73ecd1ddbbb95d4bc71670d738f60e57ccfb887917ee518c",
+      "training_data/igpsport_2026_06/README.md": "f57f779b13b6e4202bf23dd3719aee6ba7c96f2199222a51b7df3f7c50e7060e",
+      "training_data/igpsport_2026_06/validation.json": "bec98805224d00fbf413cbf717c9d0a65cf11fba3f527331a2977396c046d2e6",
+      "training_data/igpsport_history/comparisons.json": "a7fcd6641e9abccac87e16ac9fa6f664ced8943a853be1352b5a2740c97113e6",
+      "training_data/igpsport_history/index.json": "b1157d8a632bd731153d6b994b2d28f9cad219da95fbfb28f5c63058b903e0fd",
+      "training_data/igpsport_history/overview.json": "cc1c6cb66440901b72d7ed1fd42a6f17c1718fe205a9954fd6d7fd65c9e2a7f8",
+      "training_data/igpsport_history/page_records.json": "832dad3d9575b1e3bd8aa4d7ac4450fcf4e0bbff010b456cb934f509fa46f2b9",
+      "training_data/igpsport_history/README.md": "0843cfea123dc2547a6ba664f9ff0154932a643b20eec9762689a187abc3c2a4",
+      "training_data/igpsport_history/review_notes.json": "b7995f0566070e99e50fe80be0721b38093df211c8a4b06d966cb13260e0423b",
+      "training_data/igpsport_history/validation.json": "8766d13254092f1d923b05328f9c8442aaba69546dfc5ed3b097d814cb5c8c12",
+      "training_data/fit_summaries/activities/23周_06_03_91%.json": "060472184a39b9ec28d5389f845c25843d1f8602a836cd29821f7ec5517a54f2",
+      "training_data/fit_summaries/activities/23周_06_04_91%.json": "f8cf3fe8989a9ae735398648fa1d8892fd9c499e9e2a2093aa10039b93de8471",
+      "training_data/fit_summaries/activities/23周_06_07_100%.json": "a325d8468913e871dfe0e534b736f6323c48377c46f5bbf91aaf401bf8353e63",
+      "training_data/fit_summaries/activities/24周_06_10_91%.json": "6bf5accfb4d1d1e7991fda989872acf7d83fd98cb86f18e00fc7de6f35296f07",
+      "training_data/fit_summaries/activities/24周_06_14_100%.json": "95a340267a5eebc3e2a1a4ae6efae981fa7d2c4d05c1a63b0c9b5a29fde198de",
+      "training_data/fit_summaries/activities/24周_06_14_65%.json": "09b2040d48bcb9a4caabdbdec8c2d666069a5296b6316a71101ac535ffa081c6",
+      "training_data/fit_summaries/activities/25周_06_17_91%.json": "b50f743fabc89f81ab68c3199fb1cc5314b5347efdfa9d58ddb30780d061df3e",
+      "training_data/fit_summaries/activities/25周_06_18_65%.json": "3eca901a16cb7419c006562c9199c3fabf7a441e90dc12333cf084e2e0370761",
+      "training_data/fit_summaries/activities/25周_06_21_100%.json": "98207dc54fcf9097b8b466d9b776d19651dbffc4bb711b4ef34b479640f968dd",
+      "training_data/fit_summaries/activities/25周_06_21_65%.json": "8b2faf2c65821dc0514d6da8b448eb620cece5d4c5cb34421ad652aa40849f6d",
+      "training_data/fit_summaries/activities/26周_06_28_100%.json": "360b77035eaaceb8addefebad62e45e9e6973a66a6cadc08a23e0e90472af68a",
+      "training_data/fit_summaries/activities/31周_07_29_105%.json": "240cadef5b5d6c6353676420bf015b794a1e0342975fbd9142cd3c6af26456f7",
+      "training_data/fit_summaries/activities/31周_07_30_78%.json": "07536d2638e9b85e0c133dc212a9a4630f1fe18abd603a33c330f0a688c51a51",
+      "training_data/fit_summaries/activities/31周_08_01_96%.json": "a9a520bd7e7abc7be93ae2af116162886af0a5fcb60bbc5ea102dcf8a27b2d7b",
+      "training_data/fit_summaries/activities/31周_08_02_64%.json": "b06844687c3cdc68a621b643d83544bc64ce7dfd4dbf004453ce05813f5f3a60",
+      "training_data/fit_summaries/activities/32周_08_05_104%.json": "86b1ded5dea39eb12adb6115f4b4562cbc0901bbf028e4bae99183ad7d52d2ee",
+      "training_data/fit_summaries/activities/32周_08_06_80%.json": "3e11873fd3d444a1a81ad9e017970fb0ad3ad14d926eba8fd09fc3ab4115e71c",
+      "training_data/fit_summaries/activities/33周_08_10_96%.json": "62e14d60e41b9c44700c229d4f4a92739ee7157b49aeb793a8477b22c2d29cb0",
+      "training_data/fit_summaries/activities/33周_08_13_106%.json": "c4f7d93d7b2c17df275aded19470b755514fb358d15add251b9e1b32d3138237",
+      "training_data/fit_summaries/activities/33周_08_15_98%.json": "34ec802cffcf6b19bf5456fbc8f3a2c04c00193bfae82dce4a1802bc65119857",
+      "training_data/fit_summaries/activities/33周_08_16_64%.json": "8e8eb75aa0f03a5bb3457a8c2e37cff4098fa42bc6c39ac44c15d0993fbaf000",
+      "training_data/fit_summaries/activities/34周_08_19_120%.json": "7bcf6ec1b990cc874615f6a2799abb6a218bed043863723602a8a22eafc05ae4",
+      "training_data/fit_summaries/activities/34周_08_23_CP5.json": "26236f6e25f97785306aa7772908a8c571a16435eca7954d0e3b5f58f8e9a587",
+      "training_data/fit_summaries/activities/35周_08_27_108%.json": "dfc0c4ee0dc60330344727d5833647f87077833fe296a41fa0c1d1f2fdd113c9",
+      "training_data/fit_summaries/activities/35周_08_29_100%.json": "4dedb974a5d4df2ec22b35dcc58cce9304d94eb8ca1955cf65153c2e52e65fe3",
+      "training_data/fit_summaries/activities/36周_09_01_109%.json": "fee4b9bb92fda69428b78a669c803b6e32be434467be199cc4d30407ab6f88bb",
+      "training_data/fit_summaries/activities/36周_09_02_81%.json": "9231d41b722a71620cd775568bdfad2cc1f7b3209aa9a720b688c217079b254c",
+      "training_data/fit_summaries/activities/36周_09_05_100%.json": "5aee685d9121f2cf4a54a3d39ffeac0f17b2f941264c3905878a5bdf3b0bd89e",
+      "training_data/fit_summaries/activities/36周_09_06_66%.json": "a6545443580286af9c6743772bc8fdecde6aed861393e9067be9514b31ab015c",
+      "training_data/fit_summaries/activities/37周_09_09_110%.json": "8c5760fde03e53684504568af3e0fd32f23ada8236fe5db4601e53240149c11d",
+      "training_data/igpsport_history/activities/07周_02_13_1444_igps44685791.json": "145dc9161f6ae47dfaa1ace707a6f6363f4fb59394aea9a34ad0c739acb620f0",
+      "training_data/igpsport_history/activities/07周_02_14_2332_igps44730915.json": "d03e602fc476a0896cedd2a6e077cc6cba18cc025e3607fbb2c1a3cfdde7cff1",
+      "training_data/igpsport_history/activities/08周_02_17_0113_igps44760412.json": "ea923464dfd8d3124ef7e877ab09d15fd6e35c28fdea300de3acb36c1b565f05",
+      "training_data/igpsport_history/activities/08周_02_17_2105_igps44774005.json": "2c2dbb0e7f15d77d338d0889f6303521c7b576331aac17c015a43c144af7e2cd",
+      "training_data/igpsport_history/activities/08周_02_19_2135_igps44810305.json": "d24ff98c05e157723012da6daf33795d07a2395866139a99402aaac8da55c1e3",
+      "training_data/igpsport_history/activities/08周_02_21_2045_igps44865764.json": "f32d267585c9a2c9d18be66b884615e7f56cf9972ee1037cd67dc8f82a0a6b0d",
+      "training_data/igpsport_history/activities/09周_02_23_1010_igps44897159.json": "8ce5962d7600b34acd72b156c4b3b8d0f5f749f5923f201abc0416f80c2f8919",
+      "training_data/igpsport_history/activities/09周_02_23_2101_igps44914934.json": "54d6ccd9eb2a9dedebe2778d08f19e799e16deb49c455710e5ce4ff233a267a4",
+      "training_data/igpsport_history/activities/09周_02_24_1633_igps44928320.json": "b30b56f4025bbe698ececd5c985edc096babababa3d99544c9843e222f1108d6",
+      "training_data/igpsport_history/activities/09周_02_28_2145_igps45032518.json": "6d05cd7fa4fce36d63ce7e7d9151001ffeb9df68d78d31ba459a6403ec1d6404",
+      "training_data/igpsport_history/activities/09周_03_01_2103_igps45052689.json": "77ceeca3c69385a07d1933799e53a246c61183ea1833f2127b53512e532c4cd8",
+      "training_data/igpsport_history/activities/10周_03_03_2255_igps45094744.json": "be73c004d75bacd730ca72ac369abd074c3e962845ab21a74d5dc5704ff1aa6c",
+      "training_data/igpsport_history/activities/10周_03_07_2057_igps45215620.json": "d71cfb6d97edec8f63053a13e10c49a7e1e783fcb4d1be3f6c2302fa80c0ce3c",
+      "training_data/igpsport_history/activities/10周_03_08_1521_igps45245952.json": "c6d47bda1a8d3b9ee5f71e22b9cff63ae61413f29ce229d68b019704bf90d2d7",
+      "training_data/igpsport_history/activities/11周_03_10_2210_igps45343194.json": "9ccbee1381ae8f02b1205848cfe8f83b6ef9a0ad491a33561c9a200bc75c5799",
+      "training_data/igpsport_history/activities/11周_03_12_2218_igps45437960.json": "ce1bff0774c217b2129a91b158aa64eacad23fa0c1b340028f0e4d9bc524767a",
+      "training_data/igpsport_history/activities/11周_03_14_2120_igps45530268.json": "5ec013a3b387b11ac7960b6d780c2e833bcd33da26e70fcf6288b3dab20202af",
+      "training_data/igpsport_history/activities/11周_03_15_1534_igps45566409.json": "df43e0e816abd6d670225c138938ec0252df3bb352428b541e1a4f7772d86fab",
+      "training_data/igpsport_history/activities/12周_03_17_2222_igps45649055.json": "f04c735e07984922e06314176b5399e625cc6fd9379947a4fb83bd3bfb3ee03a",
+      "training_data/igpsport_history/activities/12周_03_18_2205_igps45680638.json": "0f881f93b51bc4c488bd1f1e13b1d6e9ee59226d5cff8bbeb585b0af944aac31",
+      "training_data/igpsport_history/activities/12周_03_21_2025_igps45824290.json": "b6f3ad32204d64528915f49c8e0572446003df0040e13fbf6ba625034e4e8327",
+      "training_data/igpsport_history/activities/12周_03_22_2203_igps45894864.json": "b911278118cec5aae419b2f4f51aacc27af9a424b98dad680fa21b0a9e999989",
+      "training_data/igpsport_history/activities/13周_03_25_2246_igps46045039.json": "4ec2d109680dc99249221703308767e5bcd2efddfa73278f197b891b22d0e8f9",
+      "training_data/igpsport_history/activities/13周_03_28_2259_igps46217747.json": "04c97b75b6cfcbe3199dd3fd3755913d2d1c48fda70e03644c2f0346545bd45a",
+      "training_data/igpsport_history/activities/13周_03_29_2052_igps46280394.json": "75ca5cd1411d5019f6adffbd69a8023f7f6772bf11ab83649d7fe8bd681b997d",
+      "training_data/igpsport_history/activities/15周_04_08_2241_igps46783025.json": "856ab4a96160a451f90345fa0e28f95690f6318913fe576d628ce32e6beafc5a",
+      "training_data/igpsport_history/activities/15周_04_11_2248_igps46942006.json": "04cbc7babf80ca6b1130bcb71d77de3a913706aa89efb0d3aefe4fd397e42c1a",
+      "training_data/igpsport_history/activities/16周_04_14_2226_igps47097000.json": "512728db66ddb7c674b04921c6df82fc7889e04a51cc93647082ec522e23a91c",
+      "training_data/igpsport_history/activities/16周_04_17_2323_igps47262006.json": "38287dfe766491a7ef33ae793b4fc3b494093dd01b9de6eb394ef1e07b87baa5",
+      "training_data/igpsport_history/activities/16周_04_19_1528_igps47393756.json": "6bd95d0e6b05d4a11263018018a08896e674e0d259edd299335fe6b6d1576371",
+      "training_data/igpsport_history/activities/17周_04_22_2311_igps47548300.json": "e3d2b1eb352d0b3d51a708f5b0db0c96bc6886c148a775ae9f13052b2bfd815a",
+      "training_data/igpsport_history/activities/17周_04_25_2217_igps47744560.json": "50840c519f5b8119d4603329758f0983973dc05887636e860a8a0f942a16d269",
+      "training_data/igpsport_history/activities/18周_04_28_2307_igps47918384.json": "a6803e89f582d1611defbf33f82fefaf36fba0852bd172c28b788fad84fe44d5",
+      "training_data/igpsport_history/activities/18周_05_01_2247_igps48106156.json": "cbd8f2312134eb4eb6a7239ce2251626d21d91e612d1d578a249414e4faa5d95",
+      "training_data/igpsport_history/activities/19周_05_04_2223_igps48271273.json": "024ee818009e99717cf600cf50186f35fe01025bdbbeafea68721646a518186a",
+      "training_data/igpsport_history/activities/20周_05_13_2206_igps48875481.json": "4691826e7fbcc77f5a8756d6f7ca89292f0849e94a0d1aee4d37e9c36da3d335",
+      "training_data/igpsport_history/activities/20周_05_16_2341_igps49055636.json": "47c5dc35209f8468f7b98f3b4e1bfa70ebe67f3b3af45e0a61782782170edaed",
+      "training_data/igpsport_history/activities/20周_05_17_2007_igps49111842.json": "3cd8f56619cf52900f679e1396b55df02d32a483114d3ee89f6223a2e13505aa",
+      "training_data/igpsport_history/activities/21周_05_20_2240_igps49254074.json": "b678318e10707a0fb0df51dd29f8d60a438175de9047c9dc2204e3a2bc167843",
+      "training_data/igpsport_history/activities/21周_05_23_2353_igps49445197.json": "e8e2c0e35559c542110edeb327852dcf2a39f2bb5a32e7e369c6a06c7f41750c",
+      "training_data/igpsport_history/activities/22周_05_27_2306_igps49668624.json": "ea3cb1d4ddb55c7329adb223b6b01f354a33f9aca7f23a1941a0c89b4e39b162",
+      "training_data/igpsport_history/activities/32周_08_09_0202_igps54238634.json": "b6a3939389e436e9bc9379fa8ac008d848ae75dd1fb7371950f7b7f333491c2b",
+      "training_data/igpsport_history/activities/34周_08_23_2151_igps55083416.json": "962b9570c01c1fdecdd68455477b229f892cb12ab22a39dedea08cb15914aac8"
+    },
+    "path_aliases": {
+      "bike_outside/": "bike_inside/",
+      "30周_07-25_ftp测试.fit": "30周_07-25_CP20.fit"
+    },
+    "workbook_csv_cells_checked": 857,
+    "metric_payload_sha256": {
+      "07周_02_13_1444_igps44685791": "d15b585dcf181e11b848792369f1b3ea155e313e389bd0a6551e056d69215be7",
+      "07周_02_14_2332_igps44730915": "45f3050888a63b2e1048b302b368f7c16051cb5f93764eca547e6cc94eb5aed7",
+      "08周_02_17_0113_igps44760412": "fc2c0cd8603f2d321f396ab26813965e92adcf19670ed7ee1ec7502e043173b5",
+      "08周_02_17_2105_igps44774005": "b23a365444897688d9ff1f2b3d8db1036a90c4342ebb070df46b275628662e4a",
+      "08周_02_19_2135_igps44810305": "04a2dfbf0e71bd90a793a8bd00592e5668851647e8421fdc102a3c07846b027a",
+      "08周_02_21_2045_igps44865764": "f52967c1e7680f7cda47f1a5716327b514cb0aad440f5aa246fed42da2064cc0",
+      "09周_02_23_1010_igps44897159": "7ee6ededfeae6f64a5f275985a059fba95564ead855f779e506c6583f67a38f7",
+      "09周_02_23_2101_igps44914934": "bd3134246a3102521082278f2789c8c88f2601b108d635f685985bd558ff6898",
+      "09周_02_24_1633_igps44928320": "2b60db955bec4fc31e42fb7dda1cdfcaa748fd6d58caca4bf76361dbae6d4235",
+      "09周_02_28_2145_igps45032518": "fca548740abf1f5e0ae1bf3b0f0bb5e63c09230bd2af2b3a82aaef590810bfb1",
+      "09周_03_01_2103_igps45052689": "ad9b8cd3d3788e1f379f06c887c1f16fbc292f5c3e424a6266e4469a6ac7f6b3",
+      "10周_03_03_2255_igps45094744": "53bcf3cd69f8e33b74dfab08bd2df62d74fbb77e1fd00d1eeadb9959b5e0511b",
+      "10周_03_07_2057_igps45215620": "a25fb9860c397be8d99eb198b0abb9fd3415c59678cb23bb2c4f261d434d13db",
+      "10周_03_08_1521_igps45245952": "54956d40e6073dcd6e3b877f09cf533c44ab5fe9f4a81b6c789043ce5538c4ba",
+      "11周_03_10_2210_igps45343194": "afc8f065d0b4278f5ee09b71bb274b2e4b851cc5a2b9b5bdb1f46fef7ea81d0c",
+      "11周_03_12_2218_igps45437960": "25670520e51d6f80c27ec6440d656647c237be7173ab16d4eb7aa2ba9da80fce",
+      "11周_03_14_2120_igps45530268": "0bc00ee8d5d770f9ad06e2c125c78e3c62251b57206d2de1fe93dd0ab23c2ec9",
+      "11周_03_15_1534_igps45566409": "a472bd7f6492998fb91e29234a0dd2f228f91f5fe5c7e5040874fbc2f3efb3f4",
+      "12周_03_17_2222_igps45649055": "b7b6bcc659349525a7adbc824cf248d16b1ad68eb9ab65982ae4cdaae74e6116",
+      "12周_03_18_2205_igps45680638": "e5e06ccba278d3c21e0b1d2f6b643f0181cff604d8698bc9423c0f5ce07defff",
+      "12周_03_21_2025_igps45824290": "7b8079bf920503b3cb680e92bea640ecc407f79b6d78f951c05e3ff0ac310301",
+      "12周_03_22_2203_igps45894864": "a95cbd508fdc610e3e638d27f8ddc63d4a1bc4178ab3e12bcd400e11314202a1",
+      "13周_03_25_2246_igps46045039": "f82ccb3433214bd7d4db6b650f1325b2edfc786374d9ac0a84513afc64f5fb35",
+      "13周_03_28_2259_igps46217747": "188c61e6d23f9ceb994517b0af436be3f7cae0a1593c47d8b7e78f6e9658cdd5",
+      "13周_03_29_2052_igps46280394": "38b5eedfa3915c3f5b31b583b77adc5a303449c66e4e0dceaf2ad0c861854d90",
+      "15周_04_08_2241_igps46783025": "5effb4c4a0ea9eb6d1f4766cba591c1cc458b769a792b9f0122d077fc9933bbb",
+      "15周_04_11_2248_igps46942006": "bc50ebed9fb2f6d6ac2e59b7d5f2779d2b08cc5748fbcee3786c1b9929aeff6d",
+      "16周_04_14_2226_igps47097000": "e5aea584b89295482538948ee9d1c9eda363dcd8e8cd3c30b92e5b040db17a02",
+      "16周_04_17_2323_igps47262006": "d59e39bfdce31a107dbfcd6247f0245f82a08bd5ff775c20f40d7ead310a4686",
+      "16周_04_19_1528_igps47393756": "c31482e5f34a96f78a3014ea7f83a34788174f568ff64e196633ad73c3a5470f",
+      "17周_04_22_2311_igps47548300": "bfeddefffc32c331e5ddd5e38e7be969a92b865be2caf45f929d3933123b07aa",
+      "17周_04_25_2217_igps47744560": "7d0bf52b77a0c35d4a35cb9cb94fa39f9c1d69cc059056cadac7ead874984245",
+      "18周_04_28_2307_igps47918384": "ae74a7c95f2a3af1b95bbf470ad4b065f5876c23e413f52d24597efe8441978c",
+      "18周_05_01_2247_igps48106156": "6bc84113083ab498ce3a77646cb655b4a419ec77609296652891aecbe28da4af",
+      "19周_05_04_2223_igps48271273": "5ed9b4ba7bd7b05bf03267778090bc5dbeb414312c3d1819aabe6aa8ba3888da",
+      "20周_05_13_2206_igps48875481": "3c0c38407351e43c605d19d6cf93143d847219d1cfbafda1dd102d636613dc1b",
+      "20周_05_16_2341_igps49055636": "2cef38bd6115120a1da5a4973eddf22b5b0b857a85b75b07522144c319cbe529",
+      "20周_05_17_2007_igps49111842": "1d37d2eeeed0f39d852bde45d6778eaf3ff3595c92f39f512c1db937cb1d395e",
+      "21周_05_20_2240_igps49254074": "858216bb5ffe11e003b2a3114150390cb36bb635cab0da50523a4c1f6c25c1b0",
+      "21周_05_23_2353_igps49445197": "3afacde408bd1ee1e8e0d8521432068258da8f920cf3d7827fa12098ae08287e",
+      "22周_05_27_2306_igps49668624": "4124dc79a9560289a1831f2576437157171813953cab1d117d58d5ee675680d3",
+      "23周_06_03_91%": "2e7333cc2c8622efaebd748688989b8b7f89faa6d653931530227d1d69bcbfc4",
+      "23周_06_04_91%": "89ebb7da490e63670f9113ed2d2a4fd60baf1324891ab006cc764d35a21babd3",
+      "23周_06_07_100%": "2b5892c45b361bc841711832df70ea1c081ab564741de6ee94638112d887fd0d",
+      "24周_06_10_91%": "9b488a82cb435b7d6d5327284208252bf4f86282c8d7a76ef266b2af0c196817",
+      "24周_06_14_100%": "4e5759d2617772e681eb913e7bcc1b3221c50aa6032f88a6267b7737bfa6f013",
+      "24周_06_14_65%": "bb34b912bcda96b20b53aa8ab68c03d4208c2a1935c9d498ce00aa8de013e1b6",
+      "25周_06_17_91%": "0019d94f6e8aeabfda183dd34c42b47db64fff4384e8f0be3f992682fa1cccd5",
+      "25周_06_18_65%": "1746bcfd045c21903e54d2788ca41750c2b759c84c16e1b299fdf98fafb5fa1d",
+      "25周_06_21_100%": "3c303499e6f8bb16a28aa4c950795768f2102fee5d9c245be5c4a15ba57b5b7f",
+      "25周_06_21_65%": "c0d5673014fc2d4f2e8586e7bee5a8672d212073f111126b684082a441c9da5e",
+      "26周_06_28_100%": "972dfcbdaed69f4c7affe7c0cc023e1afa1f5caa0d8f62502775009807f8fd19",
+      "27周_07_01_90%": "dffa69416c69f56ccc80e02847487bb365d987a28bbb881d920b888b89e13571",
+      "27周_07_04_100%": "49e4e353862166d68d1cc63c3ea38883c3e9761aba974995f235974532906b03",
+      "27周_07_05_65%": "ec497405c5a9fe9c2d08a297da96cb5e584e8075b2a2c8829c285b343cee8c5d",
+      "28周_07_08_94%": "61fd7792e5cdfab1dd76b0b06e40f00e430b7b412b8b0aa1a0a3bffe0547af3f",
+      "28周_07_11_100%": "a971e08997d5396db377e4ec540886a36f3e3d60c05bf40a5590bc3ebe94dc66",
+      "29周_07_14_94%": "c09b1834fc505a399da9dfbd02c78c6f6519cbc74469b37541f138967d027068",
+      "29周_07_15_65%": "4b0059d237bf8a568d2d186092bc172504e70f5767778f76a9d9d8202d1cff5c",
+      "29周_07_20_100%": "6705bc0784f96ee098aa2a81d220e2ce1de147c0571e82467ae4f0ea6e49e3cc",
+      "30周_07-25_CP20": "549dd9572bc3e1f1248fa2a26c266155447edb0ad7fb4e981d64303d87bcec1d",
+      "30周_07-26_60%": "71919e0f8ac1a0b282fe5124dd1debdb090f5b637330ec0868d4633cfe60b1f6",
+      "31周_07_29_105%": "4ad42931f3bf07ac535360a1643d25e62d77573fe9ecf9dfa8102ba21d6dc832",
+      "31周_07_30_78%": "3c2633d9580d7e06d18347af1fb466d55624234a5bc1a30c4489e7e83cb1f88b",
+      "31周_08_01_96%": "3e5b55727a31b659f82be1306e2505695e2242e26a9df0da5f78663f51a29ace",
+      "31周_08_02_64%": "00924b78c259f33d9bdb03bb2e6deb21c0ceee4ff5a47f082f9dd1d35d76b245",
+      "32周_08_05_104%": "f8397b06bcdeccadd171a2a185a402b8ba5de8f3195310ebb63041f53ed4b8a4",
+      "32周_08_06_80%": "e8c10138665386741a8fcb1eabb14917acc89bea7de979c81ae8acb627b22028",
+      "32周_08_09_0202_igps54238634": "0c4984e78cbb1ccb5217d05df8b2ecc506844e511b30704b0a849b7983b70ef2",
+      "33周_08_10_96%": "c915e44767fa6ce206faa802dd892eeed5f7d5b11ab41f0e4f4e1d99c036873a",
+      "33周_08_13_106%": "9b3d1c8307ebd03f0a0f69d359a4c18f84d9ccb56e0b817ff3b12b48e220c3d2",
+      "33周_08_15_98%": "c4735a83b9f72e7f64c9632d2481c1f9cd39fd942de93f295697cdbc4c97c4a1",
+      "33周_08_16_64%": "ea457180e0ef432bf9ca0f6b223c192ca4dc804e7e72a11c07df6bb221123036",
+      "34周_08_19_120%": "d7ebb692f8c9a089f9317002d8ad562179fa8031eb745a5dc17e93747fe18673",
+      "34周_08_23_2151_igps55083416": "a3309af338b2dda0b3ee1ecf8ac0dbb15edf3d399b10cbf924e50ade16dced08",
+      "34周_08_23_CP5": "70daefa45b5eba43db8f6bee70456f1366f9f6236dfef8c5161e1cfa7847fd9a",
+      "35周_08_27_108%": "86bac3efb6214fb2535bc55402f120edcba56a335d50d2a3e07183cf0121b32b",
+      "35周_08_29_100%": "689d70ee495dff615098ea3d9b104c103d696b8d3049ea496afce07549b441b9",
+      "36周_09_01_109%": "69b8d984bb49a546884e60e094b0ac92bbdd5fd67ec4038d945d8a81b93168a9",
+      "36周_09_02_81%": "ca74d6ef1f002accc965065d755bbb3c3760cab9ea3be1dd35c9c23ab80b188b",
+      "36周_09_05_100%": "4930a7931e697ecb350cc24fdac30e8a59d32e6462c214266b080f730cb09bac",
+      "36周_09_06_66%": "9c8bc22fe7c854767f704beef0ac6730f195d12e14db7b74996b4229e76d175b",
+      "37周_09_09_110%": "28a56aa878478834fe215b2e6461e77bafc76191f078da66d159c3e40f3d5bb9"
+    }
+  },
+  "legacy_workbook_notes": {
+    "methodology": [
+      {
+        "item": "FIT timezone",
+        "rule": "日期以人工训练日志确认值为准",
+        "reason": "部分FIT时间戳与文件名/本地日期不一致",
+        "source": "README.md"
+      },
+      {
+        "item": "Power/NP",
+        "rule": "活动级指标读取FIT；区间NP按30秒滚动四次方均值重算",
+        "reason": "保留可审计方法",
+        "source": "bike_inside/*.fit"
+      },
+      {
+        "item": "eTSS",
+        "rule": "hours × (NP/FTP)^2 × 100",
+        "reason": "仅估算有功率活动；FTP测试热身缺失",
+        "source": "Activities!P:Q"
+      },
+      {
+        "item": "LSD HR",
+        "rule": "统一从第20分钟后分析，并比较等长前后半程",
+        "reason": "减少热身心率滞后及心率带接触异常影响",
+        "source": "Intervals / fit_analysis.json"
+      },
+      {
+        "item": "2026-07-26 HR",
+        "rule": "前约15分钟出现150–166bpm尖峰/掉点，但功率约105W、踏频约81rpm稳定；前20分钟判为无效",
+        "reason": "功率和踏频不支持真实强度突然升高",
+        "source": "30周_07-26_60%.fit"
+      },
+      {
+        "item": "Commute",
+        "rule": "无功率时只记录时间、距离、平均心率",
+        "reason": "不能可靠估算TSS或心率区间分布",
+        "source": "README.md"
+      },
+      {
+        "item": "Missing commute",
+        "rule": "第27周及第28周部分<40min通勤未完整记录",
+        "reason": "周总时长为已记录下限",
+        "source": "用户补充"
+      },
+      {
+        "item": "FTP",
+        "rule": "20min均功率×0.95；本次184.4W→175W",
+        "reason": "配速不均，175W作为暂定训练FTP",
+        "source": "30周_07-25_CP20.fit"
+      }
+    ],
+    "historical_conclusions": ["1. FTP由162W提升至175W（+8.0%），功率体重比由2.89提升至3.13 W/kg。", "2. 甜点区从约147W提高到154W，同时第二组心率与踏频表现改善；但第28/29周组间恢复长于计划，比较时需注明。", "3. 阈值课第28周第二组后段掉功率/踏频，第29周已恢复稳定，是阈值耐力改善的直接证据。", "4. 三次LSD约105W下，有效平均心率141.5→139.0→132.4，解耦5.98%→5.42%→5.10%，耐力效率明显改善。", "5. 第30周主要是强度减量而非时长减量；低强度通勤与补足睡眠仍使测试状态良好。", "6. 下周期以FTP175W为训练基准；LSD先维持100–109W，避免立即用65%新FTP完成4小时。"]
+  }
+}
