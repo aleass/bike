@@ -28,8 +28,9 @@
 ### FIT命名
 
 - 统一为 `周次_月_日_标签.fit`；已有日期按原记录保留，分隔符用下划线。
-- FTP明确：标签为整数百分比，如 `32周_08_09_96%.fit`；CP5、CP20专门标签保留。已有百分比是历史标签，本次不重新定标。
-- FTP未确认：标签为整数瓦数，如 `15周_04_11_152W.fit`。匀速取主段平均功率；间歇取至少180秒、平均功率不低于最高长段90%的工作段，按有效功率秒数加权。只是检索标签，不代表每段同功率或全部连续完成。
+- 标签统一为整数瓦数，例如 `32周_08_09_168W.fit`；CP测试保留类型并追加测试功率，如 `CP5_214W`、`CP20_184W`。
+- 匀速取主段平均功率；间歇取至少180秒、平均功率不低于最高长段90%的工作段，按有效功率秒数加权；激活课最短段为10秒。旧版取工作段按时长加权或已有有效段平均功率，四舍五入到整数瓦数。只是检索标签，不代表每段同功率或全部连续完成。
+- 用户明确指定的三个示例优先：9月12日用172W（缓存工作段均功率约175W），CP5用214W，CP20用184W；数值摘要保持原值。
 - 首次中断测试没有有效测试窗口，用整堂均功率命名为 `07周_02_13_114W.fit`；114W不是FTP或有效CP20。
 - 同日同标签冲突时才加时分，如 `09周_02_23_1010_133W.fit`。JSON与FIT同名，网页ID仅保留在来源数据中。
 - `metadata.json` 的 `naming` 保存原名→新名和命名依据；原始迁移校验记录保留旧名。网页ID到当前路径的映射在 `sources.igpsport_history.fit_paths_by_id`。
@@ -42,7 +43,7 @@
 # 只读JSON，更新唯一索引
 .\.venv\Scripts\python.exe -B scripts\archive_training.py
 # 先在根README登记实际训练；仅解析指定的新文件
-.\.venv\Scripts\python.exe -B scripts\archive_training.py --file "37周_09_09_110%.fit"
+.\.venv\Scripts\python.exe -B scripts\archive_training.py --file "37周_09_09_194W.fit"
 # 验证归档与计算规则
 .\.venv\Scripts\python.exe -B -m unittest discover -s scripts -p "test_*.py"
 ```

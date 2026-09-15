@@ -111,7 +111,7 @@ class ArchiveRegressionTests(unittest.TestCase):
         for d in self.docs.values(): walk(d)
 
     def test_september9_known_boundaries_and_hr(self):
-        d = self.docs['37周_09_09_110%']
+        d = self.docs['37周_09_09_194W']
         b = d['intervals']['work_bouts']
         self.assertEqual([(x['start_s'],x['end_s_exclusive']) for x in b],[(139,505),(745,1111),(1350,1717),(1957,2322)])
         self.assertEqual([x['metrics']['span_s'] for x in b],[366,366,367,365])
@@ -119,30 +119,30 @@ class ArchiveRegressionTests(unittest.TestCase):
         self.assertAlmostEqual(b[0]['ending_comparison_windows_s']['360']['avg_power_w'],194.022,places=3)
 
     def test_august29_two_minute_fragment_not_lost(self):
-        d = self.docs['35周_08_29_100%']['intervals']
+        d = self.docs['35周_08_29_175W']['intervals']
         self.assertEqual(len(d['work_bouts']),3)
         self.assertEqual(d['candidate_sets'][1]['work_span_s'],600)
         self.assertTrue(d['candidate_sets'][1]['fragmented'])
         self.assertLess(d['candidate_sets'][1]['longest_continuous_bout_s'],600)
 
     def test_first_july29_hr_excluded_but_raw_retained(self):
-        b = self.docs['31周_07_29_105%']['intervals']['work_bouts'][0]
+        b = self.docs['31周_07_29_185W']['intervals']['work_bouts'][0]
         self.assertIsNone(b['metrics']['avg_hr_bpm'])
         self.assertEqual(b['metrics']['valid_hr_s'],0)
         self.assertIsNotNone(b['metrics']['raw_avg_hr_bpm'])
 
     def test_activation_four_separate_sets(self):
-        d = self.docs['34周_08_19_120%']
+        d = self.docs['34周_08_19_222W']
         self.assertEqual(d['context']['declared_work_durations_s'],[20,30,30,30])
         self.assertEqual(len(d['intervals']['candidate_sets']),4)
 
     def test_cp5_is_300_seconds_not_ftp_estimate(self):
-        t = self.docs['34周_08_23_CP5']['test']['best_continuous_window']
+        t = self.docs['34周_08_23_CP5_214W']['test']['best_continuous_window']
         self.assertEqual(t['metrics']['span_s'],300)
         self.assertAlmostEqual(t['metrics']['avg_power_w'],214.5,delta=1)
 
     def test_latest_lsd_drift_baseline(self):
-        d = self.docs['36周_09_06_66%']['steady']['decoupling_after_recording_20min']['result']
+        d = self.docs['36周_09_06_117W']['steady']['decoupling_after_recording_20min']['result']
         self.assertAlmostEqual(d['decoupling_pct'],5.84,delta=.05)
 
     def test_june_import_count_ftp_and_no_invented_readiness(self):
@@ -153,19 +153,19 @@ class ArchiveRegressionTests(unittest.TestCase):
             self.assertTrue(all(v is None for v in d['context']['readiness'].values()))
 
     def test_june7_not_falsely_two_by_twenty(self):
-        d=self.docs['23周_06_07_100%']
+        d=self.docs['23周_06_07_162W']
         self.assertEqual([b['metrics']['span_s'] for b in d['intervals']['work_bouts']],[1200,600,600])
         self.assertEqual(d['context']['declared_work_durations_s'],[1200,600,600])
 
     def test_june21_one_second_gap_not_claimed_rest(self):
-        d=self.docs['25周_06_21_100%']
+        d=self.docs['25周_06_21_161W']
         self.assertEqual(len(d['intervals']['candidate_sets']),3)
         self.assertTrue(d['intervals']['candidate_sets'][1]['fragmented'])
         self.assertEqual(d['quality']['timer_pauses'],[])
         self.assertEqual(d['quality']['missing_records'][0]['duration_s'],1)
 
     def test_june28_ten_minute_work_is_not_test(self):
-        d=self.docs['26周_06_28_100%']
+        d=self.docs['26周_06_28_161W']
         self.assertNotIn('test',d)
         self.assertEqual(d['intervals']['work_bouts'][0]['metrics']['span_s'],600)
 

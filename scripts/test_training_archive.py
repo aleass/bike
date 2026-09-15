@@ -38,7 +38,13 @@ class UnifiedArchiveTests(unittest.TestCase):
         m=t.read(t.OUT/'metadata.json')
         renames={t.Path(r['old']).stem:t.Path(r['new']).stem for r in m.get('naming',{}).get('renames',[])}
         for activity_id,expected in m['migration']['metric_payload_sha256'].items():
-            d=t.read(t.OUT/'activities'/f'{renames.get(activity_id,activity_id)}.json')
+            current_id=activity_id
+            seen=set()
+            while current_id in renames:
+                self.assertNotIn(current_id,seen,'Rename cycle')
+                seen.add(current_id)
+                current_id=renames[current_id]
+            d=t.read(t.OUT/'activities'/f'{current_id}.json')
             payload={k:v for k,v in d.items() if k not in ('source','context','page_source','review','description_zh','user_annotations','legacy_record_fields','legacy_export')}
             payload['activity_id']=activity_id  # Compare with the original, pre-rename checksum.
             import json
@@ -47,18 +53,18 @@ class UnifiedArchiveTests(unittest.TestCase):
 
     def test_cached_selected_file_does_not_decode_fit(self):
         with patch.object(t.a,'decode',side_effect=AssertionError('Unexpected decode')):
-            self.assertTrue(t.update_file('37周_09_09_110%.fit').startswith('cached'))
+            self.assertTrue(t.update_file('37周_09_09_194W.fit').startswith('cached'))
             self.assertEqual(t.refresh_index(),len(list((t.OUT/'activities').glob('*.json'))))
 
     def test_september12_two_continuous_work_bouts(self):
-        d=t.read(t.OUT/'activities/37周_09_12_100%.json')
+        d=t.read(t.OUT/'activities/37周_09_12_172W.json')
         self.assertEqual(d['context']['declared_work_durations_s'],[1200,1020])
         self.assertEqual([b['metrics']['span_s'] for b in d['intervals']['work_bouts']],[1209,1041])
         self.assertEqual(d['quality']['timer_pauses'],[])
         self.assertIsNone(d['intervals']['work_bouts'][1]['ending_comparison_windows_s']['1200'])
 
     def test_rescheduled_long_ride_keeps_actual_date_and_zone(self):
-        d=t.read(t.OUT/'activities/38周_09_14_77%.json')
+        d=t.read(t.OUT/'activities/38周_09_14_135W.json')
         self.assertEqual(d['context']['date_local'],'2026-09-14')
         self.assertEqual(d['context']['zone'],3)
         self.assertEqual(d['user_annotations']['original_planned_date'],'2026-09-13')
@@ -76,7 +82,7 @@ class UnifiedArchiveTests(unittest.TestCase):
     def test_all_fit_names_and_readme_references(self):
         import re
         for p in (t.ROOT/'bike_inside').glob('*.fit'):
-            self.assertRegex(p.name,r'^\d{2}周_\d{2}_\d{2}_(?:\d{4}_)?(?:\d+%|\d+W|CP5|CP20)\.fit$')
+            self.assertRegex(p.name,r'^\d{2}周_\d{2}_\d{2}_(?:\d{4}_)?(?:\d+W|CP(?:5|20)_\d+W)\.fit$')
         text=(t.ROOT/'README.md').read_text(encoding='utf-8')
         for path in re.findall(r'\]\((bike_inside/[^)]+\.fit)\)',text):
             self.assertTrue((t.ROOT/path).is_file(),path)
