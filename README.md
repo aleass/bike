@@ -75,89 +75,89 @@
 
 ## 周07（2月9–15日）
 
-- 2026-02-13: 首次测试 152AHR (中途离台,无完整20min功率窗,FTP未验证) [fit](bike_inside/07周_02_13_1444_igps44685791.fit)
-- 2026-02-14: 120min 95W 136AHR (整堂暂停2.5min) [fit](bike_inside/07周_02_14_2332_igps44730915.fit)
+- 2026-02-13: 首次测试 152AHR (中途离台,无完整20min功率窗,FTP未验证) [fit](bike_inside/07周_02_13_114W.fit)
+- 2026-02-14: 120min 95W 136AHR (整堂暂停2.5min) [fit](bike_inside/07周_02_14_95W.fit)
 
 ## 周08（2月16–22日）
 
-- 2026-02-17: 3×8min 120W 139AHR [fit](bike_inside/08周_02_17_0113_igps44760412.fit)
-- 2026-02-17: 160min 94W 130AHR (整堂暂停4.5min) [fit](bike_inside/08周_02_17_2105_igps44774005.fit)
-- 2026-02-19: 18.1+4.1+20+20min 120–121W 142AHR (累计62.3min,首部分中断) [fit](bike_inside/08周_02_19_2135_igps44810305.fit)
-- 2026-02-21: 240min 94W 135AHR (整堂暂停10.4min) [fit](bike_inside/08周_02_21_2045_igps44865764.fit)
+- 2026-02-17: 3×8min 120W 139AHR [fit](bike_inside/08周_02_17_120W.fit)
+- 2026-02-17: 160min 94W 130AHR (整堂暂停4.5min) [fit](bike_inside/08周_02_17_94W.fit)
+- 2026-02-19: 18.1+4.1+20+20min 120–121W 142AHR (累计62.3min,首部分中断) [fit](bike_inside/08周_02_19_121W.fit)
+- 2026-02-21: 240min 94W 135AHR (整堂暂停10.4min) [fit](bike_inside/08周_02_21_94W.fit)
 
 ## 周09（2月23日至3月1日）
 
-- 2026-02-23: 3×8min 133W 142AHR (整堂暂停5.2min) [fit](bike_inside/09周_02_23_2101_igps44914934.fit)
-- 2026-02-24: 3×5min 130–133W 135AHR (混合课,53.8min检测累计不等于133W工作时间) [fit](bike_inside/09周_02_24_1633_igps44928320.fit)
+- 2026-02-23: 3×8min 133W 142AHR (整堂暂停5.2min) [fit](bike_inside/09周_02_23_2101_133W.fit)
+- 2026-02-24: 3×5min 130–133W 135AHR (混合课,53.8min检测累计不等于133W工作时间) [fit](bike_inside/09周_02_24_132W.fit)
 
-- 2026-02-28: 4×10min 133W 143AHR [fit](bike_inside/09周_02_28_2145_igps45032518.fit)
-- 2026-03-01: 150min 91W 133AHR (整堂暂停14.4min) [fit](bike_inside/09周_03_01_2103_igps45052689.fit)
+- 2026-02-28: 4×10min 133W 143AHR [fit](bike_inside/09周_02_28_133W.fit)
+- 2026-03-01: 150min 91W 133AHR (整堂暂停14.4min) [fit](bike_inside/09周_03_01_91W.fit)
 
 ## 周10（3月2–8日）
 
-- 2026-03-03: 4×15min 133W 141AHR (累计60min) [fit](bike_inside/10周_03_03_2255_igps45094744.fit)
-- 2026-03-07: 20min 142W 139AHR (另8个短段共9.4min,不记连续30min) [fit](bike_inside/10周_03_07_2057_igps45215620.fit)
-- 2026-03-08: 92.4min 97W 135AHR (含暂停) [fit](bike_inside/10周_03_08_1521_igps45245952.fit)
+- 2026-03-03: 4×15min 133W 141AHR (累计60min) [fit](bike_inside/10周_03_03_133W.fit)
+- 2026-03-07: 20min 142W 139AHR (另8个短段共9.4min,不记连续30min) [fit](bike_inside/10周_03_07_142W.fit)
+- 2026-03-08: 92.4min 97W 135AHR (含暂停) [fit](bike_inside/10周_03_08_97W.fit)
 
 ## 周11（3月9–15日）
 
-- 2026-03-10: 3×10min 142W 141AHR [fit](bike_inside/11周_03_10_2210_igps45343194.fit)
-- 2026-03-12: 120min 102W 134AHR (含暂停) [fit](bike_inside/11周_03_12_2218_igps45437960.fit)
-- 2026-03-14: 3×8min 145–146W 143AHR [fit](bike_inside/11周_03_14_2120_igps45530268.fit)
-- 2026-03-15: 113.2min 102W 138AHR (含暂停) [fit](bike_inside/11周_03_15_1534_igps45566409.fit)
+- 2026-03-10: 3×10min 142W 141AHR [fit](bike_inside/11周_03_10_142W.fit)
+- 2026-03-12: 120min 102W 134AHR (含暂停) [fit](bike_inside/11周_03_12_102W.fit)
+- 2026-03-14: 3×8min 145–146W 143AHR [fit](bike_inside/11周_03_14_146W.fit)
+- 2026-03-15: 113.2min 102W 138AHR (含暂停) [fit](bike_inside/11周_03_15_102W.fit)
 
 ## 周12（3月16–22日）
 
-- 2026-03-17: 3×9min 146W 145AHR [fit](bike_inside/12周_03_17_2222_igps45649055.fit)
-- 2026-03-18: 120min 102W 132AHR (含暂停) [fit](bike_inside/12周_03_18_2205_igps45680638.fit)
-- 2026-03-21: 3×15min 142W 145AHR [fit](bike_inside/12周_03_21_2025_igps45824290.fit)
-- 2026-03-22: 82min 102W 133AHR [fit](bike_inside/12周_03_22_2203_igps45894864.fit)
+- 2026-03-17: 3×9min 146W 145AHR [fit](bike_inside/12周_03_17_146W.fit)
+- 2026-03-18: 120min 102W 132AHR (含暂停) [fit](bike_inside/12周_03_18_102W.fit)
+- 2026-03-21: 3×15min 142W 145AHR [fit](bike_inside/12周_03_21_142W.fit)
+- 2026-03-22: 82min 102W 133AHR [fit](bike_inside/12周_03_22_102W.fit)
 
 ## 周13（3月23–29日）
 
-- 2026-03-25: 15+5.8min 142–143W 134AHR [fit](bike_inside/13周_03_25_2246_igps46045039.fit)
-- 2026-03-28: 3×15min 142–143W 141AHR [fit](bike_inside/13周_03_28_2259_igps46217747.fit)
-- 2026-03-29: 120min 90W 125AHR (整堂暂停11.3min) [fit](bike_inside/13周_03_29_2052_igps46280394.fit)
+- 2026-03-25: 15+5.8min 142–143W 134AHR [fit](bike_inside/13周_03_25_142W.fit)
+- 2026-03-28: 3×15min 142–143W 141AHR [fit](bike_inside/13周_03_28_142W.fit)
+- 2026-03-29: 120min 90W 125AHR (整堂暂停11.3min) [fit](bike_inside/13周_03_29_90W.fit)
 
 ## 周15（4月6–12日）
 
-- 2026-04-08: 2×20min 142–143W 140AHR [fit](bike_inside/15周_04_08_2241_igps46783025.fit)
-- 2026-04-11: 10+3.4+6.6+10+10min 152W 142AHR (累计40min,整堂暂停17.4min,不记完整4×10) [fit](bike_inside/15周_04_11_2248_igps46942006.fit)
+- 2026-04-08: 2×20min 142–143W 140AHR [fit](bike_inside/15周_04_08_143W.fit)
+- 2026-04-11: 10+3.4+6.6+10+10min 152W 142AHR (累计40min,整堂暂停17.4min,不记完整4×10) [fit](bike_inside/15周_04_11_152W.fit)
 
 ## 周16（4月13–19日）
 
-- 2026-04-14: 2×25min 143W 138AHR [fit](bike_inside/16周_04_14_2226_igps47097000.fit)
-- 2026-04-17: 4×10min 151–152W 134AHR (整堂暂停7.3min) [fit](bike_inside/16周_04_17_2323_igps47262006.fit)
-- 2026-04-19: 102min 91W 124AHR (含暂停) [fit](bike_inside/16周_04_19_1528_igps47393756.fit)
+- 2026-04-14: 2×25min 143W 138AHR [fit](bike_inside/16周_04_14_143W.fit)
+- 2026-04-17: 4×10min 151–152W 134AHR (整堂暂停7.3min) [fit](bike_inside/16周_04_17_152W.fit)
+- 2026-04-19: 102min 91W 124AHR (含暂停) [fit](bike_inside/16周_04_19_91W.fit)
 
 ## 周17（4月20–26日）
 
-- 2026-04-22: 2×25min 143W 137AHR [fit](bike_inside/17周_04_22_2311_igps47548300.fit)
-- 2026-04-25: 4×10min 151–152W 135AHR (整堂暂停4.7min) [fit](bike_inside/17周_04_25_2217_igps47744560.fit)
+- 2026-04-22: 2×25min 143W 137AHR [fit](bike_inside/17周_04_22_143W.fit)
+- 2026-04-25: 4×10min 151–152W 135AHR (整堂暂停4.7min) [fit](bike_inside/17周_04_25_151W.fit)
 
 ## 周18（4月27日至5月3日）
 
-- 2026-04-28: 2×25min 142–143W 137AHR [fit](bike_inside/18周_04_28_2307_igps47918384.fit)
-- 2026-05-01: 11.8+3.2+15+15min 152W 144AHR (累计45min,首组分片,不记完整3×15) [fit](bike_inside/18周_05_01_2247_igps48106156.fit)
+- 2026-04-28: 2×25min 142–143W 137AHR [fit](bike_inside/18周_04_28_142W.fit)
+- 2026-05-01: 11.8+3.2+15+15min 152W 144AHR (累计45min,首组分片,不记完整3×15) [fit](bike_inside/18周_05_01_152W.fit)
 
 ## 周19（5月4–10日）
 
-- 2026-05-04: 2×25min 143W 134AHR [fit](bike_inside/19周_05_04_2223_igps48271273.fit)
+- 2026-05-04: 2×25min 143W 134AHR [fit](bike_inside/19周_05_04_143W.fit)
 
 ## 周20（5月11–17日）
 
-- 2026-05-13: 2×25min 148W 148AHR (整堂暂停39.4min,恢复偏长) [fit](bike_inside/20周_05_13_2206_igps48875481.fit)
-- 2026-05-16: 20+14.1+5.3min 162–163W 148AHR (累计39.4min,第二部分分片) [fit](bike_inside/20周_05_16_2341_igps49055636.fit)
-- 2026-05-17: 120min 105W 131AHR (整堂暂停10.2min) [fit](bike_inside/20周_05_17_2007_igps49111842.fit)
+- 2026-05-13: 2×25min 148W 148AHR (整堂暂停39.4min,恢复偏长) [fit](bike_inside/20周_05_13_148W.fit)
+- 2026-05-16: 20+14.1+5.3min 162–163W 148AHR (累计39.4min,第二部分分片) [fit](bike_inside/20周_05_16_162W.fit)
+- 2026-05-17: 120min 105W 131AHR (整堂暂停10.2min) [fit](bike_inside/20周_05_17_105W.fit)
 
 ## 周21（5月18–24日）
 
-- 2026-05-20: 25+14.1+10.9min 147–148W 145AHR (累计50min,第二部分中断) [fit](bike_inside/21周_05_20_2240_igps49254074.fit)
-- 2026-05-23: 20+9.7+5.7min 162W 147AHR (另3个短段,工作累计39.2min,整堂暂停12.2min) [fit](bike_inside/21周_05_23_2353_igps49445197.fit)
+- 2026-05-20: 25+14.1+10.9min 147–148W 145AHR (累计50min,第二部分中断) [fit](bike_inside/21周_05_20_147W.fit)
+- 2026-05-23: 20+9.7+5.7min 162W 147AHR (另3个短段,工作累计39.2min,整堂暂停12.2min) [fit](bike_inside/21周_05_23_162W.fit)
 
 ## 周22（5月25–31日）
 
-- 2026-05-27: 2×25min 147–148W 148AHR (整堂暂停45.9min,恢复偏长) [fit](bike_inside/22周_05_27_2306_igps49668624.fit)
+- 2026-05-27: 2×25min 147–148W 148AHR (整堂暂停45.9min,恢复偏长) [fit](bike_inside/22周_05_27_148W.fit)
 
 ## 23 - 26周 (FTP162W 2026-06-01至2026-06-28)
 
@@ -242,8 +242,8 @@
 - 2026-07-22: 通勤 65min KM19 122AHR 55RHR 86HRV Sleep6H55M
 - 2026-07-23: 通勤 68min KM19 122AHR 55RHR 11HRV4 Sleep5H36M
 - 2026-07-24: 通勤 64min KM19 122AHR 54RHR 96HRV Sleep7H4M
-- 2026-07-25: **ftp测试** 20min 175W(184.4*95%)  52RHR 78HRV Sleep8H44M [fit](bike_inside/30周_07-25_CP20.fit)
-- 2026-07-26: **2区** 4H 105W(60%FTP)  48RHR 94HRV Sleep8H53M [fit](bike_inside/30周_07-26_60%.fit)
+- 2026-07-25: **ftp测试** 20min 175W(184.4*95%)  52RHR 78HRV Sleep8H44M [fit](bike_inside/30周_07_25_CP20.fit)
+- 2026-07-26: **2区** 4H 105W(60%FTP)  48RHR 94HRV Sleep8H53M [fit](bike_inside/30周_07_26_60%.fit)
 
 ## 31 – 34周 (FTP175W 2026-07-27至2026-08-23)
 
@@ -266,7 +266,7 @@
 - 2026-08-06: **3区** 80min 141W(80%FTP) ｜ 通勤 33min KM9.4 117AHR 54RHR 72HRV Sleep5H21M [fit](bike_inside/32周_08_06_80%.fit)
 - 2026-08-07: 通勤 65min KM19 115AHR 55RHR 67HRV Sleep5H36M
 - 2026-08-08: 通勤 33min KM9.4 113AHR 56RHR 77HRV Sleep4H47M
-- 2026-08-09: **4区** 20.4+3.9min 168–169W 145AHR (累计24.3min,含暂停,不记完整2×20) 60RHR 57HRV Sleep8H12M [fit](bike_inside/32周_08_09_0202_igps54238634.fit)
+- 2026-08-09: **4区** 20.4+3.9min 168–169W 145AHR (累计24.3min,含暂停,不记完整2×20) 60RHR 57HRV Sleep8H12M [fit](bike_inside/32周_08_09_96%.fit)
 
 #### 周33: 峰值负荷(2026-08-10至2026-08-16)
 
@@ -286,7 +286,7 @@
 - 2026-08-20: 通勤 36min KM9 102AHR 46RHR 88HRV Sleep5H55M
 - 2026-08-21: 通勤 75min KM19 96 AHR 47RHR 94HRV Sleep5H32M
 - 2026-08-22: **CP5测试** 5min 214W 骑车 210min 45km 96 AHR 47RHR 95HRV Sleep6H55M  [fit](bike_inside/34周_08_23_CP5.fit)
-- 2026-08-23: **2区** 120min 114W 128AHR (无计时暂停) [fit](bike_inside/34周_08_23_2151_igps55083416.fit)
+- 2026-08-23: **2区** 120min 114W 128AHR (无计时暂停) [fit](bike_inside/34周_08_23_65%.fit)
 
 ## 35 – 38周(FTP175W CP5 214W 2026-08-24至2026-09-20)
 
@@ -318,11 +318,11 @@
 - 2026-09-10: 通勤 72min 19KM 100AHR 50RHR 85HRV Sleep5H24M
 - 2026-09-11: 通勤 72min 19KM 100AHR 49RHR 80HRV Sleep5H20M
 - 2026-09-12: **4区** 20+17min 175W(100%FTP) | 通勤 54min 12.7KM 102AHR 54RHR 87HRV Sleep5H42M [fit](bike_inside/37周_09_12_100%.fit)
-- 2026-09-13: 57RHR 66HRV Sleep8H33M
+- 2026-09-13: LSD顺延至周一 57RHR 66HRV Sleep8H33M
 
 ### 周38: 减量与CP20测试(2026-09-14至2026-09-20)
 
-- 2026-09-14: **3区** 200min 135W(77%FTP) | 通勤 29min 9KM 134AHR 53RHR 58HRV Sleep4H43M [fit](bike_inside/38周_09_14_77%.fit)
+- 2026-09-14: **3区** 200min 135W(77%FTP) 150AHR (周日长骑顺延，按实际强度记3区) | 通勤 29min 9KM 134AHR 53RHR 58HRV Sleep4H43M [fit](bike_inside/38周_09_14_77%.fit)
 - 2026-09-15: 通勤 min KM AHR RHR HRV SleepHM
 - 2026-09-16: 通勤 min KM AHR RHR HRV SleepHM
 - 2026-09-17: 通勤 min KM AHR RHR HRV SleepHM

@@ -1,0 +1,253 @@
+{
+  "schema_version": "legacy-1.0.0",
+  "activity_id": "30周_07_26_60%",
+  "source": {
+    "fit_path": "bike_inside/30周_07_26_60%.fit",
+    "sha256": "7fd19921172c2cf1cda29441469b402687d02802bff87eae38ead756fb62b448",
+    "size_bytes": 505412,
+    "mtime_ns": 1785089465664699300,
+    "sha256_semantics": "Current source identity verified during migration, not an original extraction fingerprint."
+  },
+  "context": {
+    "date_local": "2026-07-26",
+    "kind": "steady",
+    "mode": "indoor",
+    "zone": null,
+    "ftp_reference_w": 175
+  },
+  "session": {
+    "timer_s": 14402,
+    "elapsed_s": 14942,
+    "distance_km": 109.3,
+    "avg_power_w": 104,
+    "np_w": 103.0,
+    "max_power_w": 176,
+    "avg_hr_bpm_raw": 132,
+    "max_hr_bpm_raw": 166,
+    "avg_cadence_rpm": 81,
+    "max_cadence_rpm": 95,
+    "estimated_tss": 138.6
+  },
+  "analysis": {
+    "hr_valid_from_min": 20,
+    "valid_segment": {
+      "duration_s": 13202,
+      "avg_power_w": 104.6,
+      "np_w": 104.8,
+      "avg_hr_bpm": 132.4,
+      "max_hr_bpm": 147,
+      "avg_cadence_rpm": 81.5,
+      "max_cadence_rpm": 94
+    },
+    "first_half": {
+      "duration_s": 6601,
+      "avg_power_w": 104.7,
+      "np_w": 104.8,
+      "avg_hr_bpm": 129.3,
+      "max_hr_bpm": 139,
+      "avg_cadence_rpm": 81.1,
+      "max_cadence_rpm": 93
+    },
+    "second_half": {
+      "duration_s": 6601,
+      "avg_power_w": 104.4,
+      "np_w": 104.7,
+      "avg_hr_bpm": 135.5,
+      "max_hr_bpm": 147,
+      "avg_cadence_rpm": 81.9,
+      "max_cadence_rpm": 94
+    },
+    "power_hr_decoupling_pct": 5.1,
+    "artifact_suspect_seconds": 128,
+    "artifact_last_seen_min": 60.2,
+    "blocks_30m": [
+      {
+        "duration_s": 1800,
+        "avg_power_w": 104.4,
+        "np_w": 104.8,
+        "avg_hr_bpm": 131.4,
+        "max_hr_bpm": 166,
+        "avg_cadence_rpm": 81.5,
+        "max_cadence_rpm": 95,
+        "block_no": 1,
+        "start_min": 0.0,
+        "end_min": 30.0,
+        "seconds_hr_ge_150": 157
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 105.1,
+        "np_w": 105.1,
+        "avg_hr_bpm": 129.0,
+        "max_hr_bpm": 139,
+        "avg_cadence_rpm": 81.5,
+        "max_cadence_rpm": 91,
+        "block_no": 2,
+        "start_min": 30.0,
+        "end_min": 60.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 105.1,
+        "np_w": 105.1,
+        "avg_hr_bpm": 129.0,
+        "max_hr_bpm": 139,
+        "avg_cadence_rpm": 81.5,
+        "max_cadence_rpm": 91,
+        "block_no": 3,
+        "start_min": 60.0,
+        "end_min": 90.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 103.9,
+        "np_w": 104.2,
+        "avg_hr_bpm": 129.7,
+        "max_hr_bpm": 139,
+        "avg_cadence_rpm": 79.8,
+        "max_cadence_rpm": 93,
+        "block_no": 4,
+        "start_min": 90.0,
+        "end_min": 120.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 104.4,
+        "np_w": 104.6,
+        "avg_hr_bpm": 130.7,
+        "max_hr_bpm": 136,
+        "avg_cadence_rpm": 81.4,
+        "max_cadence_rpm": 90,
+        "block_no": 5,
+        "start_min": 120.0,
+        "end_min": 150.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 103.5,
+        "np_w": 104.3,
+        "avg_hr_bpm": 134.2,
+        "max_hr_bpm": 143,
+        "avg_cadence_rpm": 81.6,
+        "max_cadence_rpm": 93,
+        "block_no": 6,
+        "start_min": 150.0,
+        "end_min": 180.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 105.0,
+        "np_w": 104.9,
+        "avg_hr_bpm": 136.6,
+        "max_hr_bpm": 146,
+        "avg_cadence_rpm": 83.4,
+        "max_cadence_rpm": 94,
+        "block_no": 7,
+        "start_min": 180.0,
+        "end_min": 210.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 1800,
+        "avg_power_w": 105.0,
+        "np_w": 105.0,
+        "avg_hr_bpm": 138.8,
+        "max_hr_bpm": 147,
+        "avg_cadence_rpm": 81.3,
+        "max_cadence_rpm": 89,
+        "block_no": 8,
+        "start_min": 210.0,
+        "end_min": 240.0,
+        "seconds_hr_ge_150": 0
+      },
+      {
+        "duration_s": 2,
+        "avg_power_w": 102.5,
+        "np_w": null,
+        "avg_hr_bpm": 143.0,
+        "max_hr_bpm": 143,
+        "avg_cadence_rpm": 84.0,
+        "max_cadence_rpm": 85,
+        "block_no": 9,
+        "start_min": 240.0,
+        "end_min": 240.0,
+        "seconds_hr_ge_150": 0
+      }
+    ]
+  },
+  "legacy_record_fields": {
+    "file": "bike_inside/30周_07_26_60%.fit",
+    "filename": "30周_07_26_60%.fit",
+    "date": "2026-07-26",
+    "week": 30,
+    "activity_type": "lsd",
+    "ftp_reference_w": 175
+  },
+  "legacy_export": {
+    "activity": {
+      "date": "2026-07-26",
+      "week": "30",
+      "activity_type": "lsd",
+      "activity_name": "LSD",
+      "duration_min": "240",
+      "distance_km": "109.3",
+      "avg_power_w": "104",
+      "np_w": "103",
+      "avg_hr_bpm_raw": "132",
+      "max_hr_bpm_raw": "166",
+      "avg_cadence_rpm": "81",
+      "ftp_reference_w": "175",
+      "source_file": "bike_inside/30周_07_26_60%.fit",
+      "hr_data_quality": "前20min心率带异常；趋势分析从20min后开始",
+      "notes": "20min后有效均值 104.6W/132.4bpm/81.5rpm；前后半程HR 129.3/135.5；解耦 5.1%"
+    },
+    "intervals": [
+      {
+        "date": "2026-07-26",
+        "week": "30",
+        "activity_type": "lsd",
+        "segment": "20min后前半程",
+        "duration_min": "110.01666666666667",
+        "start_min": "",
+        "end_min": "",
+        "avg_power_w": "104.7",
+        "pct_ftp": "0.5982857142857143",
+        "avg_hr_bpm": "129.3",
+        "max_hr_bpm": "139",
+        "avg_cadence_rpm": "81.1",
+        "last_5m_power_w": "",
+        "last_5m_hr_bpm": "",
+        "last_5m_cadence_rpm": "",
+        "data_quality": "前20min心率异常已排除",
+        "source_file": "bike_inside/30周_07_26_60%.fit"
+      },
+      {
+        "date": "2026-07-26",
+        "week": "30",
+        "activity_type": "lsd",
+        "segment": "20min后后半程",
+        "duration_min": "110.01666666666667",
+        "start_min": "",
+        "end_min": "",
+        "avg_power_w": "104.4",
+        "pct_ftp": "0.5965714285714286",
+        "avg_hr_bpm": "135.5",
+        "max_hr_bpm": "147",
+        "avg_cadence_rpm": "81.9",
+        "last_5m_power_w": "",
+        "last_5m_hr_bpm": "",
+        "last_5m_cadence_rpm": "",
+        "data_quality": "前20min心率异常已排除",
+        "source_file": "bike_inside/30周_07_26_60%.fit"
+      }
+    ]
+  },
+  "quality": {
+    "flags": ["legacy_summary_not_reparsed", "legacy_metrics_not_directly_comparable_with_timestamp_aware_schema"]
+  }
+}

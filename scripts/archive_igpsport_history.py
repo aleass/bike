@@ -15,13 +15,18 @@ MANIFEST = OUT / 'metadata.json'
 
 def records():
     m = json.loads(MANIFEST.read_text(encoding='utf-8'))['sources']['igpsport_history']
-    return m, [dict(zip(m['columns'], r, strict=True)) for r in m['rows']]
+    rows=[dict(zip(m['columns'], r, strict=True)) for r in m['rows']]
+    for r in rows:
+        r['fit_path']=m['fit_paths_by_id'][r['id']]
+    return m, rows
 
 
 def fit_path(r):
-    day = date.fromisoformat(r['date'])
-    folder = 'bike_inside'  # Storage location is independent of the page's indoor/outdoor label.
-    return ROOT / folder / f"{day.isocalendar().week:02}周_{day:%m_%d}_{r['start'].replace(':', '')}_igps{r['id']}.fit"
+    # Source IDs identify website records, never determine local filenames.
+    path=ROOT/r['fit_path']
+    if path.resolve().parent!=(ROOT/'bike_inside').resolve():
+        raise ValueError('Historical FIT mapping is outside bike_inside')
+    return path
 
 
 def infer_context(r, f):

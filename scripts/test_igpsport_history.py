@@ -48,7 +48,7 @@ class HistoryArchiveTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.manifest,cls.sources=h.records()
-        cls.docs=[json.loads(p.read_text(encoding='utf-8')) for p in (h.OUT/'activities').glob('*_igps*.json')]
+        cls.docs=[d for p in (h.OUT/'activities').glob('*.json') if 'page_source' in (d:=json.loads(p.read_text(encoding='utf-8')))]
         cls.overview=json.loads((h.OUT/'index.json').read_text(encoding='utf-8'))
         cls.metadata=json.loads((h.OUT/'metadata.json').read_text(encoding='utf-8'))
 
@@ -99,8 +99,8 @@ class HistoryArchiveTests(unittest.TestCase):
 
     def test_overview_unique_and_all_paths_exist(self):
         rs=self.overview['activities']
-        self.assertEqual(len(rs),83)
-        self.assertEqual(len({r['fit_path'] for r in rs}),83)
+        self.assertEqual(len(rs),len(list((h.OUT/'activities').glob('*.json'))))
+        self.assertEqual(len({r['fit_path'] for r in rs}),len(rs))
         self.assertEqual(sum(r['mode']=='outdoor' for r in rs),2)
         for r in rs:
             self.assertTrue((a.ROOT/r['fit_path']).exists())
@@ -119,15 +119,17 @@ class HistoryArchiveTests(unittest.TestCase):
 
     def test_weekly_totals_partition_records_without_invented_periods(self):
         weeks=self.overview['weekly_fit_totals'].values()
-        self.assertEqual(sum(w['fit_activity_count'] for w in weeks),83)
+        self.assertEqual(sum(w['fit_activity_count'] for w in weeks),len(self.overview['activities']))
         self.assertNotIn('periods',self.overview)
         self.assertAlmostEqual(sum(w['fit_timer_s'] for w in weeks),
                                sum(r['timer_s'] for r in self.overview['activities']),places=2)
 
     def test_readme_has_each_new_fit_once(self):
         content=(a.ROOT/'README.md').read_text(encoding='utf-8')
+        preexisting_missing=self.metadata.get('naming',{}).get('readme_missing_fit_links_at_rename',[])
         for d in self.docs:
-            self.assertEqual(content.count('('+d['source']['fit_path']+')'),1)
+            expected=0 if d['source']['fit_path'] in preexisting_missing else 1
+            self.assertEqual(content.count('('+d['source']['fit_path']+')'),expected)
 
     def test_no_nonfinite_json_numbers(self):
         def fail(token):

@@ -87,7 +87,7 @@ class ArchiveRegressionTests(unittest.TestCase):
         cls.docs = {p.stem:json.loads(p.read_text(encoding='utf-8')) for p in (a.OUT/'activities').glob('*.json')}
 
     def test_all_19_initial_activities_present(self):
-        initial = [d for d in self.docs.values() if 31 <= int(d['activity_id'][:2]) <= 37 and '_igps' not in d['activity_id']]
+        initial = [d for d in self.docs.values() if 31 <= int(d['activity_id'][:2]) <= 37 and 'page_source' not in d and d['context']['date_local'] <= '2026-09-09']
         self.assertEqual(len(initial),19)
 
     def test_coverage_ranges_and_tail_lengths(self):

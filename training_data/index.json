@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
-  "activity_count": 83,
+  "activity_count": 85,
   "scope": "FIT-backed activities only; manual commutes and readiness are in metadata.json and excluded from FIT weekly totals. Missing TSS is not zero load.",
   "metadata_path": "metadata.json",
   "manual_activity_count": 11,
   "readiness_day_count": 28,
   "activities": [
     {
-      "activity_id": "07周_02_13_1444_igps44685791",
+      "activity_id": "07周_02_13_114W",
       "date": "2026-02-13",
       "week": 7,
-      "fit_path": "bike_inside/07周_02_13_1444_igps44685791.fit",
-      "detail_path": "activities/07周_02_13_1444_igps44685791.json",
+      "fit_path": "bike_inside/07周_02_13_114W.fit",
+      "detail_path": "activities/07周_02_13_114W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interrupted_test",
@@ -37,11 +37,11 @@
       "readiness": {}
     },
     {
-      "activity_id": "07周_02_14_2332_igps44730915",
+      "activity_id": "07周_02_14_95W",
       "date": "2026-02-14",
       "week": 7,
-      "fit_path": "bike_inside/07周_02_14_2332_igps44730915.fit",
-      "detail_path": "activities/07周_02_14_2332_igps44730915.json",
+      "fit_path": "bike_inside/07周_02_14_95W.fit",
+      "detail_path": "activities/07周_02_14_95W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -67,11 +67,11 @@
       "decoupling_after20_pct": 3.644
     },
     {
-      "activity_id": "08周_02_17_0113_igps44760412",
+      "activity_id": "08周_02_17_120W",
       "date": "2026-02-17",
       "week": 8,
-      "fit_path": "bike_inside/08周_02_17_0113_igps44760412.fit",
-      "detail_path": "activities/08周_02_17_0113_igps44760412.json",
+      "fit_path": "bike_inside/08周_02_17_120W.fit",
+      "detail_path": "activities/08周_02_17_120W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -98,11 +98,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "08周_02_17_2105_igps44774005",
+      "activity_id": "08周_02_17_94W",
       "date": "2026-02-17",
       "week": 8,
-      "fit_path": "bike_inside/08周_02_17_2105_igps44774005.fit",
-      "detail_path": "activities/08周_02_17_2105_igps44774005.json",
+      "fit_path": "bike_inside/08周_02_17_94W.fit",
+      "detail_path": "activities/08周_02_17_94W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -128,11 +128,11 @@
       "decoupling_after20_pct": 2.143
     },
     {
-      "activity_id": "08周_02_19_2135_igps44810305",
+      "activity_id": "08周_02_19_121W",
       "date": "2026-02-19",
       "week": 8,
-      "fit_path": "bike_inside/08周_02_19_2135_igps44810305.fit",
-      "detail_path": "activities/08周_02_19_2135_igps44810305.json",
+      "fit_path": "bike_inside/08周_02_19_121W.fit",
+      "detail_path": "activities/08周_02_19_121W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -160,11 +160,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "08周_02_21_2045_igps44865764",
+      "activity_id": "08周_02_21_94W",
       "date": "2026-02-21",
       "week": 8,
-      "fit_path": "bike_inside/08周_02_21_2045_igps44865764.fit",
-      "detail_path": "activities/08周_02_21_2045_igps44865764.json",
+      "fit_path": "bike_inside/08周_02_21_94W.fit",
+      "detail_path": "activities/08周_02_21_94W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -190,11 +190,11 @@
       "decoupling_after20_pct": 4.331
     },
     {
-      "activity_id": "09周_02_23_1010_igps44897159",
+      "activity_id": "09周_02_23_1010_133W",
       "date": "2026-02-23",
       "week": 9,
-      "fit_path": "bike_inside/09周_02_23_1010_igps44897159.fit",
-      "detail_path": "activities/09周_02_23_1010_igps44897159.json",
+      "fit_path": "bike_inside/09周_02_23_1010_133W.fit",
+      "detail_path": "activities/09周_02_23_1010_133W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -222,11 +222,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "09周_02_23_2101_igps44914934",
+      "activity_id": "09周_02_23_2101_133W",
       "date": "2026-02-23",
       "week": 9,
-      "fit_path": "bike_inside/09周_02_23_2101_igps44914934.fit",
-      "detail_path": "activities/09周_02_23_2101_igps44914934.json",
+      "fit_path": "bike_inside/09周_02_23_2101_133W.fit",
+      "detail_path": "activities/09周_02_23_2101_133W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -253,11 +253,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "09周_02_24_1633_igps44928320",
+      "activity_id": "09周_02_24_132W",
       "date": "2026-02-24",
       "week": 9,
-      "fit_path": "bike_inside/09周_02_24_1633_igps44928320.fit",
-      "detail_path": "activities/09周_02_24_1633_igps44928320.json",
+      "fit_path": "bike_inside/09周_02_24_132W.fit",
+      "detail_path": "activities/09周_02_24_132W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "mixed",
@@ -285,11 +285,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "09周_02_28_2145_igps45032518",
+      "activity_id": "09周_02_28_133W",
       "date": "2026-02-28",
       "week": 9,
-      "fit_path": "bike_inside/09周_02_28_2145_igps45032518.fit",
-      "detail_path": "activities/09周_02_28_2145_igps45032518.json",
+      "fit_path": "bike_inside/09周_02_28_133W.fit",
+      "detail_path": "activities/09周_02_28_133W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -316,11 +316,11 @@
       "candidate_set_count": 4
     },
     {
-      "activity_id": "09周_03_01_2103_igps45052689",
+      "activity_id": "09周_03_01_91W",
       "date": "2026-03-01",
       "week": 9,
-      "fit_path": "bike_inside/09周_03_01_2103_igps45052689.fit",
-      "detail_path": "activities/09周_03_01_2103_igps45052689.json",
+      "fit_path": "bike_inside/09周_03_01_91W.fit",
+      "detail_path": "activities/09周_03_01_91W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -346,11 +346,11 @@
       "decoupling_after20_pct": 0.812
     },
     {
-      "activity_id": "10周_03_03_2255_igps45094744",
+      "activity_id": "10周_03_03_133W",
       "date": "2026-03-03",
       "week": 10,
-      "fit_path": "bike_inside/10周_03_03_2255_igps45094744.fit",
-      "detail_path": "activities/10周_03_03_2255_igps45094744.json",
+      "fit_path": "bike_inside/10周_03_03_133W.fit",
+      "detail_path": "activities/10周_03_03_133W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -377,11 +377,11 @@
       "candidate_set_count": 4
     },
     {
-      "activity_id": "10周_03_07_2057_igps45215620",
+      "activity_id": "10周_03_07_142W",
       "date": "2026-03-07",
       "week": 10,
-      "fit_path": "bike_inside/10周_03_07_2057_igps45215620.fit",
-      "detail_path": "activities/10周_03_07_2057_igps45215620.json",
+      "fit_path": "bike_inside/10周_03_07_142W.fit",
+      "detail_path": "activities/10周_03_07_142W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -409,11 +409,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "10周_03_08_1521_igps45245952",
+      "activity_id": "10周_03_08_97W",
       "date": "2026-03-08",
       "week": 10,
-      "fit_path": "bike_inside/10周_03_08_1521_igps45245952.fit",
-      "detail_path": "activities/10周_03_08_1521_igps45245952.json",
+      "fit_path": "bike_inside/10周_03_08_97W.fit",
+      "detail_path": "activities/10周_03_08_97W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -439,11 +439,11 @@
       "decoupling_after20_pct": -2.754
     },
     {
-      "activity_id": "11周_03_10_2210_igps45343194",
+      "activity_id": "11周_03_10_142W",
       "date": "2026-03-10",
       "week": 11,
-      "fit_path": "bike_inside/11周_03_10_2210_igps45343194.fit",
-      "detail_path": "activities/11周_03_10_2210_igps45343194.json",
+      "fit_path": "bike_inside/11周_03_10_142W.fit",
+      "detail_path": "activities/11周_03_10_142W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -470,11 +470,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "11周_03_12_2218_igps45437960",
+      "activity_id": "11周_03_12_102W",
       "date": "2026-03-12",
       "week": 11,
-      "fit_path": "bike_inside/11周_03_12_2218_igps45437960.fit",
-      "detail_path": "activities/11周_03_12_2218_igps45437960.json",
+      "fit_path": "bike_inside/11周_03_12_102W.fit",
+      "detail_path": "activities/11周_03_12_102W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -500,11 +500,11 @@
       "decoupling_after20_pct": 2.246
     },
     {
-      "activity_id": "11周_03_14_2120_igps45530268",
+      "activity_id": "11周_03_14_146W",
       "date": "2026-03-14",
       "week": 11,
-      "fit_path": "bike_inside/11周_03_14_2120_igps45530268.fit",
-      "detail_path": "activities/11周_03_14_2120_igps45530268.json",
+      "fit_path": "bike_inside/11周_03_14_146W.fit",
+      "detail_path": "activities/11周_03_14_146W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -531,11 +531,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "11周_03_15_1534_igps45566409",
+      "activity_id": "11周_03_15_102W",
       "date": "2026-03-15",
       "week": 11,
-      "fit_path": "bike_inside/11周_03_15_1534_igps45566409.fit",
-      "detail_path": "activities/11周_03_15_1534_igps45566409.json",
+      "fit_path": "bike_inside/11周_03_15_102W.fit",
+      "detail_path": "activities/11周_03_15_102W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -561,11 +561,11 @@
       "decoupling_after20_pct": -1.612
     },
     {
-      "activity_id": "12周_03_17_2222_igps45649055",
+      "activity_id": "12周_03_17_146W",
       "date": "2026-03-17",
       "week": 12,
-      "fit_path": "bike_inside/12周_03_17_2222_igps45649055.fit",
-      "detail_path": "activities/12周_03_17_2222_igps45649055.json",
+      "fit_path": "bike_inside/12周_03_17_146W.fit",
+      "detail_path": "activities/12周_03_17_146W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -592,11 +592,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "12周_03_18_2205_igps45680638",
+      "activity_id": "12周_03_18_102W",
       "date": "2026-03-18",
       "week": 12,
-      "fit_path": "bike_inside/12周_03_18_2205_igps45680638.fit",
-      "detail_path": "activities/12周_03_18_2205_igps45680638.json",
+      "fit_path": "bike_inside/12周_03_18_102W.fit",
+      "detail_path": "activities/12周_03_18_102W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -622,11 +622,11 @@
       "decoupling_after20_pct": 1.525
     },
     {
-      "activity_id": "12周_03_21_2025_igps45824290",
+      "activity_id": "12周_03_21_142W",
       "date": "2026-03-21",
       "week": 12,
-      "fit_path": "bike_inside/12周_03_21_2025_igps45824290.fit",
-      "detail_path": "activities/12周_03_21_2025_igps45824290.json",
+      "fit_path": "bike_inside/12周_03_21_142W.fit",
+      "detail_path": "activities/12周_03_21_142W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -653,11 +653,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "12周_03_22_2203_igps45894864",
+      "activity_id": "12周_03_22_102W",
       "date": "2026-03-22",
       "week": 12,
-      "fit_path": "bike_inside/12周_03_22_2203_igps45894864.fit",
-      "detail_path": "activities/12周_03_22_2203_igps45894864.json",
+      "fit_path": "bike_inside/12周_03_22_102W.fit",
+      "detail_path": "activities/12周_03_22_102W.json",
       "schema_version": "1.0.0",
       "mode": "outdoor",
       "kind": "steady",
@@ -683,11 +683,11 @@
       "decoupling_after20_pct": 0.486
     },
     {
-      "activity_id": "13周_03_25_2246_igps46045039",
+      "activity_id": "13周_03_25_142W",
       "date": "2026-03-25",
       "week": 13,
-      "fit_path": "bike_inside/13周_03_25_2246_igps46045039.fit",
-      "detail_path": "activities/13周_03_25_2246_igps46045039.json",
+      "fit_path": "bike_inside/13周_03_25_142W.fit",
+      "detail_path": "activities/13周_03_25_142W.json",
       "schema_version": "1.0.0",
       "mode": "outdoor",
       "kind": "interval",
@@ -714,11 +714,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "13周_03_28_2259_igps46217747",
+      "activity_id": "13周_03_28_142W",
       "date": "2026-03-28",
       "week": 13,
-      "fit_path": "bike_inside/13周_03_28_2259_igps46217747.fit",
-      "detail_path": "activities/13周_03_28_2259_igps46217747.json",
+      "fit_path": "bike_inside/13周_03_28_142W.fit",
+      "detail_path": "activities/13周_03_28_142W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -745,11 +745,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "13周_03_29_2052_igps46280394",
+      "activity_id": "13周_03_29_90W",
       "date": "2026-03-29",
       "week": 13,
-      "fit_path": "bike_inside/13周_03_29_2052_igps46280394.fit",
-      "detail_path": "activities/13周_03_29_2052_igps46280394.json",
+      "fit_path": "bike_inside/13周_03_29_90W.fit",
+      "detail_path": "activities/13周_03_29_90W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -775,11 +775,11 @@
       "decoupling_after20_pct": 4.617
     },
     {
-      "activity_id": "15周_04_08_2241_igps46783025",
+      "activity_id": "15周_04_08_143W",
       "date": "2026-04-08",
       "week": 15,
-      "fit_path": "bike_inside/15周_04_08_2241_igps46783025.fit",
-      "detail_path": "activities/15周_04_08_2241_igps46783025.json",
+      "fit_path": "bike_inside/15周_04_08_143W.fit",
+      "detail_path": "activities/15周_04_08_143W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -806,11 +806,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "15周_04_11_2248_igps46942006",
+      "activity_id": "15周_04_11_152W",
       "date": "2026-04-11",
       "week": 15,
-      "fit_path": "bike_inside/15周_04_11_2248_igps46942006.fit",
-      "detail_path": "activities/15周_04_11_2248_igps46942006.json",
+      "fit_path": "bike_inside/15周_04_11_152W.fit",
+      "detail_path": "activities/15周_04_11_152W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -837,11 +837,11 @@
       "candidate_set_count": 5
     },
     {
-      "activity_id": "16周_04_14_2226_igps47097000",
+      "activity_id": "16周_04_14_143W",
       "date": "2026-04-14",
       "week": 16,
-      "fit_path": "bike_inside/16周_04_14_2226_igps47097000.fit",
-      "detail_path": "activities/16周_04_14_2226_igps47097000.json",
+      "fit_path": "bike_inside/16周_04_14_143W.fit",
+      "detail_path": "activities/16周_04_14_143W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -867,11 +867,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "16周_04_17_2323_igps47262006",
+      "activity_id": "16周_04_17_152W",
       "date": "2026-04-17",
       "week": 16,
-      "fit_path": "bike_inside/16周_04_17_2323_igps47262006.fit",
-      "detail_path": "activities/16周_04_17_2323_igps47262006.json",
+      "fit_path": "bike_inside/16周_04_17_152W.fit",
+      "detail_path": "activities/16周_04_17_152W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -898,11 +898,11 @@
       "candidate_set_count": 4
     },
     {
-      "activity_id": "16周_04_19_1528_igps47393756",
+      "activity_id": "16周_04_19_91W",
       "date": "2026-04-19",
       "week": 16,
-      "fit_path": "bike_inside/16周_04_19_1528_igps47393756.fit",
-      "detail_path": "activities/16周_04_19_1528_igps47393756.json",
+      "fit_path": "bike_inside/16周_04_19_91W.fit",
+      "detail_path": "activities/16周_04_19_91W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -928,11 +928,11 @@
       "decoupling_after20_pct": -3.705
     },
     {
-      "activity_id": "17周_04_22_2311_igps47548300",
+      "activity_id": "17周_04_22_143W",
       "date": "2026-04-22",
       "week": 17,
-      "fit_path": "bike_inside/17周_04_22_2311_igps47548300.fit",
-      "detail_path": "activities/17周_04_22_2311_igps47548300.json",
+      "fit_path": "bike_inside/17周_04_22_143W.fit",
+      "detail_path": "activities/17周_04_22_143W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -959,11 +959,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "17周_04_25_2217_igps47744560",
+      "activity_id": "17周_04_25_151W",
       "date": "2026-04-25",
       "week": 17,
-      "fit_path": "bike_inside/17周_04_25_2217_igps47744560.fit",
-      "detail_path": "activities/17周_04_25_2217_igps47744560.json",
+      "fit_path": "bike_inside/17周_04_25_151W.fit",
+      "detail_path": "activities/17周_04_25_151W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -990,11 +990,11 @@
       "candidate_set_count": 4
     },
     {
-      "activity_id": "18周_04_28_2307_igps47918384",
+      "activity_id": "18周_04_28_142W",
       "date": "2026-04-28",
       "week": 18,
-      "fit_path": "bike_inside/18周_04_28_2307_igps47918384.fit",
-      "detail_path": "activities/18周_04_28_2307_igps47918384.json",
+      "fit_path": "bike_inside/18周_04_28_142W.fit",
+      "detail_path": "activities/18周_04_28_142W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1021,11 +1021,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "18周_05_01_2247_igps48106156",
+      "activity_id": "18周_05_01_152W",
       "date": "2026-05-01",
       "week": 18,
-      "fit_path": "bike_inside/18周_05_01_2247_igps48106156.fit",
-      "detail_path": "activities/18周_05_01_2247_igps48106156.json",
+      "fit_path": "bike_inside/18周_05_01_152W.fit",
+      "detail_path": "activities/18周_05_01_152W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1053,11 +1053,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "19周_05_04_2223_igps48271273",
+      "activity_id": "19周_05_04_143W",
       "date": "2026-05-04",
       "week": 19,
-      "fit_path": "bike_inside/19周_05_04_2223_igps48271273.fit",
-      "detail_path": "activities/19周_05_04_2223_igps48271273.json",
+      "fit_path": "bike_inside/19周_05_04_143W.fit",
+      "detail_path": "activities/19周_05_04_143W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1083,11 +1083,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "20周_05_13_2206_igps48875481",
+      "activity_id": "20周_05_13_148W",
       "date": "2026-05-13",
       "week": 20,
-      "fit_path": "bike_inside/20周_05_13_2206_igps48875481.fit",
-      "detail_path": "activities/20周_05_13_2206_igps48875481.json",
+      "fit_path": "bike_inside/20周_05_13_148W.fit",
+      "detail_path": "activities/20周_05_13_148W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1114,11 +1114,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "20周_05_16_2341_igps49055636",
+      "activity_id": "20周_05_16_162W",
       "date": "2026-05-16",
       "week": 20,
-      "fit_path": "bike_inside/20周_05_16_2341_igps49055636.fit",
-      "detail_path": "activities/20周_05_16_2341_igps49055636.json",
+      "fit_path": "bike_inside/20周_05_16_162W.fit",
+      "detail_path": "activities/20周_05_16_162W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1146,11 +1146,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "20周_05_17_2007_igps49111842",
+      "activity_id": "20周_05_17_105W",
       "date": "2026-05-17",
       "week": 20,
-      "fit_path": "bike_inside/20周_05_17_2007_igps49111842.fit",
-      "detail_path": "activities/20周_05_17_2007_igps49111842.json",
+      "fit_path": "bike_inside/20周_05_17_105W.fit",
+      "detail_path": "activities/20周_05_17_105W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -1176,11 +1176,11 @@
       "decoupling_after20_pct": 1.129
     },
     {
-      "activity_id": "21周_05_20_2240_igps49254074",
+      "activity_id": "21周_05_20_147W",
       "date": "2026-05-20",
       "week": 21,
-      "fit_path": "bike_inside/21周_05_20_2240_igps49254074.fit",
-      "detail_path": "activities/21周_05_20_2240_igps49254074.json",
+      "fit_path": "bike_inside/21周_05_20_147W.fit",
+      "detail_path": "activities/21周_05_20_147W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1207,11 +1207,11 @@
       "candidate_set_count": 3
     },
     {
-      "activity_id": "21周_05_23_2353_igps49445197",
+      "activity_id": "21周_05_23_162W",
       "date": "2026-05-23",
       "week": 21,
-      "fit_path": "bike_inside/21周_05_23_2353_igps49445197.fit",
-      "detail_path": "activities/21周_05_23_2353_igps49445197.json",
+      "fit_path": "bike_inside/21周_05_23_162W.fit",
+      "detail_path": "activities/21周_05_23_162W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1239,11 +1239,11 @@
       "candidate_set_count": 2
     },
     {
-      "activity_id": "22周_05_27_2306_igps49668624",
+      "activity_id": "22周_05_27_148W",
       "date": "2026-05-27",
       "week": 22,
-      "fit_path": "bike_inside/22周_05_27_2306_igps49668624.fit",
-      "detail_path": "activities/22周_05_27_2306_igps49668624.json",
+      "fit_path": "bike_inside/22周_05_27_148W.fit",
+      "detail_path": "activities/22周_05_27_148W.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -1851,11 +1851,11 @@
       "work_s": 2397
     },
     {
-      "activity_id": "30周_07-25_CP20",
+      "activity_id": "30周_07_25_CP20",
       "date": "2026-07-25",
       "week": 30,
-      "fit_path": "bike_inside/30周_07-25_CP20.fit",
-      "detail_path": "activities/30周_07-25_CP20.json",
+      "fit_path": "bike_inside/30周_07_25_CP20.fit",
+      "detail_path": "activities/30周_07_25_CP20.json",
       "schema_version": "legacy-1.0.0",
       "mode": "indoor",
       "kind": "cp20_test",
@@ -1878,11 +1878,11 @@
       "readiness": {}
     },
     {
-      "activity_id": "30周_07-26_60%",
+      "activity_id": "30周_07_26_60%",
       "date": "2026-07-26",
       "week": 30,
-      "fit_path": "bike_inside/30周_07-26_60%.fit",
-      "detail_path": "activities/30周_07-26_60%.json",
+      "fit_path": "bike_inside/30周_07_26_60%.fit",
+      "detail_path": "activities/30周_07_26_60%.json",
       "schema_version": "legacy-1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -2105,11 +2105,11 @@
       "decoupling_after20_pct": 3.845
     },
     {
-      "activity_id": "32周_08_09_0202_igps54238634",
+      "activity_id": "32周_08_09_96%",
       "date": "2026-08-09",
       "week": 32,
-      "fit_path": "bike_inside/32周_08_09_0202_igps54238634.fit",
-      "detail_path": "activities/32周_08_09_0202_igps54238634.json",
+      "fit_path": "bike_inside/32周_08_09_96%.fit",
+      "detail_path": "activities/32周_08_09_96%.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "interval",
@@ -2328,11 +2328,11 @@
       }
     },
     {
-      "activity_id": "34周_08_23_2151_igps55083416",
+      "activity_id": "34周_08_23_65%",
       "date": "2026-08-23",
       "week": 34,
-      "fit_path": "bike_inside/34周_08_23_2151_igps55083416.fit",
-      "detail_path": "activities/34周_08_23_2151_igps55083416.json",
+      "fit_path": "bike_inside/34周_08_23_65%.fit",
+      "detail_path": "activities/34周_08_23_65%.json",
       "schema_version": "1.0.0",
       "mode": "indoor",
       "kind": "steady",
@@ -2575,6 +2575,71 @@
       "work_s": 1464,
       "work_bout_count": 4,
       "candidate_set_count": 4
+    },
+    {
+      "activity_id": "37周_09_12_100%",
+      "date": "2026-09-12",
+      "week": 37,
+      "fit_path": "bike_inside/37周_09_12_100%.fit",
+      "detail_path": "activities/37周_09_12_100%.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "interval",
+      "zone": 4,
+      "ftp_reference_w": 175.0,
+      "declared_target_w": 175.0,
+      "timer_s": 3136.0,
+      "avg_power_w": 144.482,
+      "np_w": 161.609,
+      "avg_hr_bpm": 157.96,
+      "max_hr_bpm": 185,
+      "avg_cadence_rpm": 91.492,
+      "estimated_tss": 74.29,
+      "quality_flags": [
+        "readme_date_differs_from_fit_utc_plus_8"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 54,
+        "hrv_ms": 87,
+        "sleep_minutes": 342
+      },
+      "work_s": 2250,
+      "work_bout_count": 2,
+      "candidate_set_count": 2
+    },
+    {
+      "activity_id": "38周_09_14_77%",
+      "date": "2026-09-14",
+      "week": 38,
+      "fit_path": "bike_inside/38周_09_14_77%.fit",
+      "detail_path": "activities/38周_09_14_77%.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "steady",
+      "zone": 3,
+      "ftp_reference_w": 175.0,
+      "declared_target_w": 135.0,
+      "timer_s": 12004.0,
+      "avg_power_w": 135.11,
+      "np_w": 135.146,
+      "avg_hr_bpm": 149.933,
+      "max_hr_bpm": 167.0,
+      "avg_cadence_rpm": 90.68,
+      "estimated_tss": 198.863,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "steady_main_envelope_contains_interruptions"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 53,
+        "hrv_ms": 58,
+        "sleep_minutes": 283
+      },
+      "decoupling_after20_pct": 7.261
     }
   ],
   "weekly_fit_totals": {
@@ -2782,9 +2847,16 @@
       "timer_missing_count": 0
     },
     "2026-W37": {
+      "fit_activity_count": 2,
+      "fit_timer_s": 5777.0,
+      "known_estimated_tss": 140.966,
+      "tss_missing_count": 0,
+      "timer_missing_count": 0
+    },
+    "2026-W38": {
       "fit_activity_count": 1,
-      "fit_timer_s": 2641.0,
-      "known_estimated_tss": 66.676,
+      "fit_timer_s": 12004.0,
+      "known_estimated_tss": 198.863,
       "tss_missing_count": 0,
       "timer_missing_count": 0
     }
