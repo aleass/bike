@@ -2,7 +2,7 @@
 
 - 身体信息: 男 31岁 中国人 体重53.5kg
 - 目标: 提高ftp
-- ftp: 175w(周30 07-25 20min ftp测试  功率175W(184.4*95%)
+- ftp: 175w 周30 07-25 20min ftp测试  功率175W(184.4*95%)
 - 心率: 阈值心率169(周30 07-25 20min ftp测试) 最大205
 - 设备: 骑行台 + 通勤共享单车
 
@@ -13,13 +13,13 @@
 | 2月13日首次测试 | **132 (143) W** (首测中断,FTP未验证) |
 | 5月10日 | **CP20 162(172) W** |
 | 7月25日 | **CP20 175(184) W** |
-| 9月19日 | **CP20 195W** |
-| 10月17日 | **CP5 W** |
+| 9月19日 | **CP20 184(193)W** |
 | 11月14日 | **CP20 W** |
-| 12月12日 | **CP5 W** |
 | 2027年1月9日 | **CP20 W** |
 
 | 8月22日 | **CP5 214.5(217–220 W) W** |
+| 10月17日 | **CP5 W** |
+| 12月12日 | **CP5 W** |
 
 
 # 训练
@@ -203,7 +203,7 @@
 - 2026-06-25: 页面未查到记录。
 - 2026-06-26: 页面未查到记录。
 - 2026-06-27: 页面未查到记录。
-- 2026-06-28: **4区** 10min 162W 124AHR (其余低功率,不记FTP测试) [fit](bike_inside/26周_06_28_161W.fit)
+- 2026-06-28: **4区** 10min 162W 124AHR [fit](bike_inside/26周_06_28_161W.fit)
 
 ## 27 - 30周 (FTP162W 2026-06-29至2026-07-26)
 
@@ -325,11 +325,22 @@
 ### 周38: 减量与CP20测试(2026-09-14至2026-09-20)
 
 - 2026-09-14: **3区** 200min 135W(77%FTP) 150AHR (周日长骑顺延，按实际强度记3区) | 通勤 29min 9KM 134AHR 53RHR 58HRV Sleep4H43M [fit](bike_inside/38周_09_14_135W.fit)
-- 2026-09-15: 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-16: 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-17: 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-18: 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-19: 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-20: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-15: 通勤 32min 10KM 125AHR 55RHR HRV Sleep4H49M
+- 2026-09-16: 通勤 60min 16KM 107AHR 51RHR HRV Sleep5H52M
+- 2026-09-17: 通勤 63min 17KM 113AHR 54RHR HRV Sleep5H0M
+- 2026-09-18: 通勤 77min 19KM 106AHR 54RHR HRV Sleep5H53M
+- 2026-09-19: 通勤 64min 18KM 112AHR 57RHR HRV Sleep7H45M
+- 2026-09-20: 通勤 54min 12KM 96AHR 52RHR HRV Sleep5H18M
 
 
+## 35 – 38周(FTPW CP5 2026-09-21至2026-10-)
+
+### 周39: (2026-09-21至2026-09-27)
+
+- 2026-09-21: 通勤 43min 10KM 103AHR 51RHR HRV Sleep5H39M
+- 2026-09-22: **ftp测试** 20min 183W(193*95%) | 通勤 43min 10KM 104AHR 49RHR HRV Sleep6H31M [fit](bike_inside/39周_09_22_193W.fit)
+- 2026-09-23: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-24: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-25: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-26: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-27: 通勤 min KM AHR RHR HRV SleepHM
