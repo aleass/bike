@@ -1,6 +1,72 @@
 {
   "schema_version": "1.0.0",
+  "holiday_context_2026_10_08": {
+    "source": "用户在北京时间2026-10-08凌晨确认",
+    "timezone": "Asia/Shanghai",
+    "as_of_semantics": "10月8日刚过零点，分析截至10月7日，不将10月8日睡眠、晨间RHR/HRV或恢复状态记为已知。",
+    "riding_mode": "主要单独骑；并非逐段确认绝无跟车",
+    "system_mass_kg_carried_forward": 66.7,
+    "system_mass_source": "2026-09-28用户确认，本次沿用而非重新称量",
+    "indoor_training_during_holidays": "用户确认中秋和国庆假期均无骑行台训练，只有路骑",
+    "manual_road_entries_without_fit": [
+      {"date": "2026-10-04", "duration_s": 3600, "distance_km": 10, "avg_hr_bpm_reported": 92, "source": "README实际日志", "ascent_m": null},
+      {"date": "2026-10-05", "duration_s": 6600, "distance_km": 26, "avg_hr_bpm_reported": 100, "source": "README实际日志", "ascent_m": null}
+    ],
+    "scope": "无FIT的两次路骑参与人工负荷复盘，但不混入索引FIT合计；风、跟车片段、胎压路面及补给仍未测定。"
+  },
   "annotations": {
+    "40周_10_01.fit": {
+      "source": "README及用户2026-10-08要求复盘假期路骑",
+      "activity_group_id": "2026-10-01-road",
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["质量评价以实际路骑为准；体重和人车总重沿用9月确认值，未在10月重新称量。心率169为历史参照，不等同于当前功率阈值。"]
+    },
+    "40周_10_03_01.fit": {
+      "source": "README及用户2026-10-08要求复盘假期路骑",
+      "activity_group_id": "2026-10-03-road",
+      "part": 1,
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["同日两文件合并复盘，文件间休息单列，不认定连续骑行；重量沿用9月确认值。"]
+    },
+    "40周_10_03_02.fit": {
+      "source": "README及用户2026-10-08要求复盘假期路骑",
+      "activity_group_id": "2026-10-03-road",
+      "part": 2,
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["同日两文件合并复盘，文件间休息单列；风、跟车及骑姿尚待确认，功率模型使用明示假设。"]
+    },
+    "41周_10_06.fit": {
+      "source": "README及用户2026-10-08要求复盘假期路骑",
+      "activity_group_id": "2026-10-06-road",
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["爬山路骑；重量沿用9月确认值，未实测的风和阻力参数不能反推成确定功率。"]
+    },
+    "41周_10_07_01.fit": {
+      "source": "README及用户2026-10-08要求复盘假期路骑",
+      "activity_group_id": "2026-10-07-road",
+      "part": 1,
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["README称2区路骑，仅为用户意图/标签，需结合实际心率、地形和时长评价，不自动确认为功率2区。两文件按同日合并复盘，重量沿用9月值。"]
+    },
+    "41周_10_07_02.fit": {
+      "source": "README及用户2026-10-08要求复盘假期路骑",
+      "activity_group_id": "2026-10-07-road",
+      "part": 2,
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["README第二个链接原重复指向01；按实际存在的同日02文件修正，不重复计算01。文件间停顿与重叠需核对，不将同日汇总视为连续骑行。"]
+    },
     "39周_2026-09-25-01.fit": {
       "source": "用户2026-09-28确认临时回老家路骑；README记录同次骑行中途保存",
       "activity_group_id": "2026-09-25-road",

@@ -85,7 +85,7 @@ class UnifiedArchiveTests(unittest.TestCase):
             d=t.read(t.OUT/'activities'/f'{p.stem}.json')
             if d['context']['kind']=='road_ride':
                 # Retain user-supplied road filenames; no fictional watt label.
-                self.assertRegex(p.name,r'^\d{2}周_\d{4}-\d{2}-\d{2}(?:-\d{2})?\.fit$')
+                self.assertRegex(p.name,r'^\d{2}周_(?:\d{4}-\d{2}-\d{2}(?:-\d{2})?|\d{2}_\d{2}(?:_\d{2})?)\.fit$')
             else:
                 self.assertRegex(p.name,r'^\d{2}周_\d{2}_\d{2}_(?:\d{4}_)?(?:\d+W|CP(?:5|20)_\d+W)\.fit$')
         text=(t.ROOT/'README.md').read_text(encoding='utf-8')
