@@ -61,7 +61,10 @@ def md_context(filename: str, readme: str) -> dict:
     ftp = float(headings[-1])
     watt = re.search(r'(\d+(?:\.\d+)?)\s*[Ww]', workout)
     target = float(watt.group(1)) if watt else None
-    if 'CP5激活' in workout:
+    if '路骑' in workout:
+        kind, zone = 'road_ride', None
+        target = None
+    elif 'CP5激活' in workout:
         kind, zone = 'activation', None
     elif 'CP5' in workout:
         kind, zone = 'cp5_test', None
@@ -86,7 +89,7 @@ def md_context(filename: str, readme: str) -> dict:
         declared = [int(reverse[1]) * 60] * int(reverse[2])
     elif single:
         declared = [int(single[1]) * (60 if single[2] == 'min' else 3600)]
-    if kind == 'activation':
+    if kind in ('activation', 'road_ride'):
         # A session-duration range (25–35 min) is not a work-bout duration.
         declared = []
     readiness = {}
@@ -105,11 +108,12 @@ def md_context(filename: str, readme: str) -> dict:
             'declaration_semantics': 'README activity claim, not independently verified completion or a prescribed plan'}
 
 
-def decode(path: Path) -> tuple[pd.DataFrame, dict]:
-    fit = FitFile(str(path))
+def decode(path: Path, fit=None, record_fields=None) -> tuple[pd.DataFrame, dict]:
+    fit = FitFile(str(path)) if fit is None else fit
     msg = lambda name: [{v.name: v.value for v in m} for m in fit.get_messages(name)]
     rows = msg('record')
-    raw = pd.DataFrame([{k: r.get(k) for k in ('timestamp',) + FIELDS} for r in rows])
+    fields = tuple(dict.fromkeys(FIELDS + tuple(record_fields or ())))
+    raw = pd.DataFrame([{k: r.get(k) for k in ('timestamp',) + fields} for r in rows])
     missing_timestamps = int(raw.timestamp.isna().sum())
     raw = raw.dropna(subset=['timestamp']).sort_values('timestamp', kind='stable')
     duplicate_count = int(raw.timestamp.duplicated().sum())

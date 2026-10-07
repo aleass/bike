@@ -1,6 +1,40 @@
 {
   "schema_version": "1.0.0",
   "annotations": {
+    "39周_2026-09-25-01.fit": {
+      "source": "用户2026-09-28确认临时回老家路骑；README记录同次骑行中途保存",
+      "activity_group_id": "2026-09-25-road",
+      "part": 1,
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["同日两份FIT属于一次骑行；合并复盘时检查重叠与文件间停顿。169 bpm沿用7月测试参照，不是此次实测阈值；质量评价不以骑行台计划完成率为依据。"]
+    },
+    "39周_2026-09-25-02.fit": {
+      "source": "用户2026-09-28确认临时回老家路骑；README记录同次骑行中途保存",
+      "activity_group_id": "2026-09-25-road",
+      "part": 2,
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["与01文件合并复盘，不当作独立训练日；169 bpm只是历史参照。"]
+    },
+    "39周_2026-09-26.fit": {
+      "source": "用户2026-09-28确认临时回老家路骑及人车总重",
+      "activity_group_id": "2026-09-26-road",
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["169 bpm沿用7月测试参照，不能直接换算功率；短时路骑不因时长短而自动归为恢复骑。"]
+    },
+    "39周_2026-09-27.fit": {
+      "source": "用户2026-09-28确认临时回老家路骑及人车总重",
+      "activity_group_id": "2026-09-27-road",
+      "system_mass_kg": 66.7,
+      "rider_mass_kg": 53.5,
+      "threshold_hr_reference_bpm": 169,
+      "notes": ["169 bpm只是历史参照。当天日志睡眠3h14、RHR67、HRV63；记录与骑行的先后不用于推断因果，不将疲劳或脱水写成已确诊结论。"]
+    },
     "37周_09_12_172W.fit": {
       "source": "README actual activity entry, 2026-09-15",
       "declared_work_durations_s": [1200, 1020],

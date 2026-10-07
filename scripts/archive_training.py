@@ -39,6 +39,12 @@ def index_row(d, metadata):
         r['work_s']=sum(x['duration_s'] for x in d['analysis']['work_intervals'])
     if 'steady' in d:
         r['decoupling_after20_pct']=d['steady']['decoupling_after_recording_20min']['result']['decoupling_pct']
+    if 'road' in d:
+        r.update(activity_group_id=d.get('user_annotations',{}).get('activity_group_id'),
+                 distance_m=d['device_session'].get('total_distance'),
+                 ascent_m=d['device_session'].get('total_ascent'),
+                 device_temperature_c=d['road']['device_temperature_active_c'],
+                 power_recorded=d['road']['power_recorded'])
     return r
 
 def refresh_index():
@@ -95,7 +101,12 @@ def update_file(filename, force=False):
             c['declared_work_durations_s']=ann['declared_work_durations_s']
             c['declaration_semantics']=ann.get('declaration_semantics','User declaration, not verified completion.')
         signature['context_sha256']=a.digest(json.dumps([c,ann],ensure_ascii=False,sort_keys=True).encode())
-        doc=a.extract(path,c,ann,signature)
+        if c['kind']=='road_ride':
+            import archive_road_fit as road
+            signature['road_extractor_sha256']=a.digest(Path(road.__file__).read_bytes())
+            doc=road.extract(path,c,ann,signature)
+        else:
+            doc=a.extract(path,c,ann,signature)
     a.write_json(dest,doc)
     return 'parsed'
 

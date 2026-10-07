@@ -101,7 +101,8 @@ class HistoryArchiveTests(unittest.TestCase):
         rs=self.overview['activities']
         self.assertEqual(len(rs),len(list((h.OUT/'activities').glob('*.json'))))
         self.assertEqual(len({r['fit_path'] for r in rs}),len(rs))
-        self.assertEqual(sum(r['mode']=='outdoor' for r in rs),2)
+        # The historical import has two outdoor files; later road rides are independent.
+        self.assertEqual(sum(r['mode']=='outdoor' for r in rs if r.get('page_id')),2)
         for r in rs:
             self.assertTrue((a.ROOT/r['fit_path']).exists())
             self.assertTrue((h.OUT/r['detail_path']).exists())

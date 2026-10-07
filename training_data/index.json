@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "activity_count": 85,
+  "activity_count": 90,
   "scope": "FIT-backed activities only; manual commutes and readiness are in metadata.json and excluded from FIT weekly totals. Missing TSS is not zero load.",
   "metadata_path": "metadata.json",
   "manual_activity_count": 11,
@@ -2640,6 +2640,208 @@
         "sleep_minutes": 283
       },
       "decoupling_after20_pct": 7.261
+    },
+    {
+      "activity_id": "39周_09_22_193W",
+      "date": "2026-09-22",
+      "week": 39,
+      "fit_path": "bike_inside/39周_09_22_193W.fit",
+      "detail_path": "activities/39周_09_22_193W.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "cp20_test",
+      "zone": null,
+      "ftp_reference_w": 175.0,
+      "declared_target_w": 183.0,
+      "timer_s": 1210.0,
+      "avg_power_w": 192.318,
+      "np_w": 192.697,
+      "avg_hr_bpm": 172.794,
+      "max_hr_bpm": 189.0,
+      "avg_cadence_rpm": 80.607,
+      "estimated_tss": 40.753,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "readme_date_differs_from_fit_utc_plus_8"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 49,
+        "hrv_ms": null,
+        "sleep_minutes": 391
+      }
+    },
+    {
+      "activity_id": "39周_2026-09-25-01",
+      "date": "2026-09-25",
+      "week": 39,
+      "fit_path": "bike_inside/39周_2026-09-25-01.fit",
+      "detail_path": "activities/39周_2026-09-25-01.json",
+      "schema_version": "1.0.0",
+      "mode": "outdoor",
+      "kind": "road_ride",
+      "zone": null,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": null,
+      "timer_s": 5222.0,
+      "avg_power_w": null,
+      "np_w": null,
+      "avg_hr_bpm": 156.836,
+      "max_hr_bpm": 186.0,
+      "avg_cadence_rpm": null,
+      "estimated_tss": null,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "no_recorded_power_cannot_validate_ftp_or_compute_power_tss",
+        "no_recorded_cadence",
+        "uninterpreted_fit_messages_in_inventory"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 52,
+        "hrv_ms": 122,
+        "sleep_minutes": 490
+      },
+      "activity_group_id": "2026-09-25-road",
+      "distance_m": 31448.63,
+      "ascent_m": 431,
+      "device_temperature_c": {
+        "valid_s": 5126,
+        "mean": 32.945,
+        "min": 30.0,
+        "max": 36.0
+      },
+      "power_recorded": false
+    },
+    {
+      "activity_id": "39周_2026-09-25-02",
+      "date": "2026-09-25",
+      "week": 39,
+      "fit_path": "bike_inside/39周_2026-09-25-02.fit",
+      "detail_path": "activities/39周_2026-09-25-02.json",
+      "schema_version": "1.0.0",
+      "mode": "outdoor",
+      "kind": "road_ride",
+      "zone": null,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": null,
+      "timer_s": 6968.0,
+      "avg_power_w": null,
+      "np_w": null,
+      "avg_hr_bpm": 156.652,
+      "max_hr_bpm": 184.0,
+      "avg_cadence_rpm": null,
+      "estimated_tss": null,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "no_recorded_power_cannot_validate_ftp_or_compute_power_tss",
+        "no_recorded_cadence",
+        "uninterpreted_fit_messages_in_inventory"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 52,
+        "hrv_ms": 122,
+        "sleep_minutes": 490
+      },
+      "activity_group_id": "2026-09-25-road",
+      "distance_m": 48192.89,
+      "ascent_m": 464,
+      "device_temperature_c": {
+        "valid_s": 6967,
+        "mean": 28.483,
+        "min": 26.0,
+        "max": 32.0
+      },
+      "power_recorded": false
+    },
+    {
+      "activity_id": "39周_2026-09-26",
+      "date": "2026-09-26",
+      "week": 39,
+      "fit_path": "bike_inside/39周_2026-09-26.fit",
+      "detail_path": "activities/39周_2026-09-26.json",
+      "schema_version": "1.0.0",
+      "mode": "outdoor",
+      "kind": "road_ride",
+      "zone": null,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": null,
+      "timer_s": 896.0,
+      "avg_power_w": null,
+      "np_w": null,
+      "avg_hr_bpm": 177.02,
+      "max_hr_bpm": 193.0,
+      "avg_cadence_rpm": null,
+      "estimated_tss": null,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "no_recorded_power_cannot_validate_ftp_or_compute_power_tss",
+        "no_recorded_cadence"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 59,
+        "hrv_ms": 85,
+        "sleep_minutes": 608
+      },
+      "activity_group_id": "2026-09-26-road",
+      "distance_m": 3318.1,
+      "ascent_m": 208,
+      "device_temperature_c": {
+        "valid_s": 895,
+        "mean": 25.234,
+        "min": 25.0,
+        "max": 26.0
+      },
+      "power_recorded": false
+    },
+    {
+      "activity_id": "39周_2026-09-27",
+      "date": "2026-09-27",
+      "week": 39,
+      "fit_path": "bike_inside/39周_2026-09-27.fit",
+      "detail_path": "activities/39周_2026-09-27.json",
+      "schema_version": "1.0.0",
+      "mode": "outdoor",
+      "kind": "road_ride",
+      "zone": null,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": null,
+      "timer_s": 15957.0,
+      "avg_power_w": null,
+      "np_w": null,
+      "avg_hr_bpm": 148.582,
+      "max_hr_bpm": 186.0,
+      "avg_cadence_rpm": null,
+      "estimated_tss": null,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "no_recorded_power_cannot_validate_ftp_or_compute_power_tss",
+        "no_recorded_cadence",
+        "uninterpreted_fit_messages_in_inventory"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 67,
+        "hrv_ms": 63,
+        "sleep_minutes": 194
+      },
+      "activity_group_id": "2026-09-27-road",
+      "distance_m": 102720.5,
+      "ascent_m": 815,
+      "device_temperature_c": {
+        "valid_s": 15951,
+        "mean": 33.585,
+        "min": 29.0,
+        "max": 38.0
+      },
+      "power_recorded": false
     }
   ],
   "weekly_fit_totals": {
@@ -2858,6 +3060,13 @@
       "fit_timer_s": 12004.0,
       "known_estimated_tss": 198.863,
       "tss_missing_count": 0,
+      "timer_missing_count": 0
+    },
+    "2026-W39": {
+      "fit_activity_count": 5,
+      "fit_timer_s": 30253.0,
+      "known_estimated_tss": 40.753,
+      "tss_missing_count": 4,
       "timer_missing_count": 0
     }
   }
