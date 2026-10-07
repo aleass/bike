@@ -363,7 +363,7 @@
 
 
 ## 39 – 42周(暂定FTP183W CP5 214.5W，2026-09-21至2026-10-18)
-- 标注【计划】的内容尚未完成，通勤、心率、HRV、睡眠空栏留待实填；训练后按实际完成情况更新，不将计划功率或时长记作实测。
+- 标注的内容尚未完成，通勤、心率、HRV、睡眠空栏留待实填；训练后按实际完成情况更新，不将计划功率或时长记作实测。
 - 间歇/阈值课所列时长为工作段；另热身15–20min、放松8–10min。组间35–55W轻松转腿，4min间歇恢复4min，3min间歇恢复3min，甜区/阈值恢复5min。
 - 所有百分比均按暂定FTP183W计算并取近似值。每档先选定能稳定完成的瓦数，再进阶时长/组数；不因FTP更新自动抬高所有课程。
 - 只有连续完成、未额外延长恢复、末组功率与踏频稳定且后续恢复正常才升级；未达标则重复上一档或减少训练。173–175W下未完成2×22min，不直接跳到2×25min。
@@ -384,90 +384,75 @@
 - 2026-09-26: 路骑 14:52 3.31KM 177AHR ｜ 59RHR 85HRV Sleep10H8M  [fit](bike_inside/39周_2026-09-26.fit)
 - 2026-09-27: 路骑 4:26:35 102.72KM	149AHR ｜ 67RHR 63HRV Sleep3H14M  [fit](bike_inside/39周_2026-09-27.fit)
 
-### 周39: 测试后衔接(2026-09-21至2026-09-27)
-
-- 2026-09-21: 通勤 43min 10KM 103AHR 51RHR HRV Sleep5H39M
-- 2026-09-22: **ftp测试** 20min 183W(193*95%) | 通勤 43min 10KM 104AHR 49RHR HRV Sleep6H31M [fit](bike_inside/39周_09_22_193W.fit)
-- 2026-09-23: 【计划】休息，不补5区（9/22测试已占本周一次高强度）｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-24: 【计划】**2区** 30–45min 110–125W(60–68%FTP)，仅本周CP20后衔接用短课，疲劳时休息 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-25: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-26: 【计划】**甜区/4区** 2×20min 166–170W(91–93%FTP)，组间恢复5min ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-27: 【计划】**2区** 90–120min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
-
 ### 周40: 建立4min间歇基准(2026-09-28至2026-10-04)
 
-- 2026-09-28: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-29: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-09-30: 【计划】**5区** 4×4min 200–205W(109–112%FTP)，组间恢复4min；先从200W尝试 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-01: 【计划】**2区** 90min 128–137W(70–75%FTP)，先128–132W，按周三后恢复情况调整，不追上限 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-02: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-03: 【计划】**4区** 2×20min 173–175W(95–96%FTP)，组间恢复5min ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-04: 【计划】**2区** 120–150min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-09-28: 通勤 81min 19KM 100AHR 49RHR 77HRV SleepHM
+- 2026-09-29: 通勤 74min 20KM 106AHR 54RHR 86HRV SleepHM
+- 2026-09-30: 通勤 40min 10KM 110AHR 51RHR 101HRV SleepHM
+- 2026-10-01: 回家路骑 [fit](bike_inside/40周_10_01.fit)  55RHR 58HRV 
+- 2026-10-02: 52RHR 86HRV 
+- 2026-10-03: 咖啡路骑  51RHR 82HRV [fit](bike_inside/40周_10_03_01.fit) [fit](bike_inside/40周_10_03_02.fit)
+- 2026-10-04: 路骑 60min 10KM 92AHR 49RHR 86HRV 
 
 ### 周41: 负荷递增(2026-10-05至2026-10-11)
 
-- 2026-10-05: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-06: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-07: 【计划】**5区** 5×4min，保持第40周实际达标功率（参考200–205W，109–112%FTP），组间恢复4min；未达标则重复4×4min ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-08: 【计划】**2区** 90min 128–137W(70–75%FTP)，保持上周轻松可控的功率，疲劳时进一步降功率或缩短 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-09: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-10: 【计划】**4区** 2×22min，保持第40周实际达标功率（参考173–175W，95–96%FTP），组间恢复5min；未达标则重复2×20min ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-11: 【计划】**2区** 120–150min 115–125W(63–68%FTP)，本周不额外加长 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-05: 路骑 110min 26KM 100AHR 52RHR 75HRV 
+- 2026-10-06: 爬山路骑 56RHR 87HRV [fit](bike_inside/41周_10_06.fit)
+- 2026-10-07: 2区路骑 59RHR 65HRV [fit](bike_inside/41周_10_07_01.fit) [fit](bike_inside/41周_10_07_01.fit)
+- 2026-10-08: **2区** 90min 128–137W(70–75%FTP)，保持上周轻松可控的功率，疲劳时进一步降功率或缩短 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-09: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-10: **4区** 2×22min，保持第40周实际达标功率（参考173–175W，95–96%FTP），组间恢复5min；未达标则重复2×20min ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-11: **2区** 120–150min 115–125W(63–68%FTP)，本周不额外加长 ｜ 通勤 min KM AHR RHR HRV SleepHM
 
 ### 周42: 减量与CP5测试(2026-10-12至2026-10-18)
 
-- 2026-10-12: 【计划】休息，不顺延补长骑 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-13: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-14: 【计划】**CP5激活** 全堂30–40min，以110–125W轻松骑为主；可选3×30s约200W(109%FTP)，组间恢复3min，疲劳时省略激活 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-15: 【计划】休息，或**2区** 20–30min 110–120W(60–66%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-16: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-17: 【计划】**CP5测试** 热身后连续5min最大可持续输出，均匀配速，记录实测均功率；替代阈值课，测试后不补长骑 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-18: 【计划】**2区** 45–60min 110–120W(60–66%FTP)，疲劳时休息 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-12: 休息，不顺延补长骑 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-13: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-14: **CP5激活** 全堂30–40min，以110–125W轻松骑为主；可选3×30s约200W(109%FTP)，组间恢复3min，疲劳时省略激活 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-15: 休息，或**2区** 20–30min 110–120W(60–66%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-16: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-17: **CP5测试** 热身后连续5min最大可持续输出，均匀配速，记录实测均功率；替代阈值课，测试后不补长骑 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-18: **2区** 45–60min 110–120W(60–66%FTP)，疲劳时休息 ｜ 通勤 min KM AHR RHR HRV SleepHM
 
 ## 43 – 46周(暂定FTP183W CP5待10月17日测试更新，2026-10-19至2026-11-15)
 
-目标：在恢复良好的前提下引入3min间歇，继续建立持续爬坡所需的阈值附近耐力。前3周训练，第46周减量并进行CP20测试。
-
-- 若CP5表现稳定或改善且第41周4min间歇可控，从208W尝试3min组；213W不是必须达到的目标。CP5下降且伴疲劳时重复已达标的4×4min或延长恢复，不强行进入下一档；CP5提高也不自动上调FTP。
-- 第43周周六166–170W为本周期一次甜区替换课；第44周争取完成2×25min，第45周仅在达标后加2–3W并回到2×20min。
-- 沿用前一周期的热身、恢复、降级与减量规则；执行后填写实际数据。
 
 ### 周43: 引入3min间歇(2026-10-19至2026-10-25)
 
-- 2026-10-19: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-20: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-21: 【计划】**5区** 5×3min 208–213W(114–116%FTP)，组间恢复3min；按CP5及恢复状态校准，先从208W尝试 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-22: 【计划】**2区** 90min 128–137W(70–75%FTP)，本周新引入3min间歇，以128–132W为主，不同时提高耐力功率 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-23: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-24: 【计划】**甜区/4区** 2×25min 166–170W(91–93%FTP)，组间恢复5min ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-25: 【计划】**2区** 120–150min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-19: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-20: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-21: **5区** 5×3min 208–213W(114–116%FTP)，组间恢复3min；按CP5及恢复状态校准，先从208W尝试 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-22: **2区** 90min 128–137W(70–75%FTP)，本周新引入3min间歇，以128–132W为主，不同时提高耐力功率 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-23: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-24: **甜区/4区** 2×25min 166–170W(91–93%FTP)，组间恢复5min ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-25: **2区** 120–150min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
 
 ### 周44: 负荷递增(2026-10-26至2026-11-01)
 
-- 2026-10-26: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-27: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-28: 【计划】**5区** 6×3min，保持第43周实际达标功率（参考208–213W，114–116%FTP），组间恢复3min；未达标则重复5×3min或上一档 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-29: 【计划】**2区** 90min 128–137W(70–75%FTP)，保持轻松可控的功率，疲劳时进一步降功率或缩短 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-30: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-31: 【计划】**4区** 2×25min 173–175W(95–96%FTP)，组间恢复5min；此前未完成2×22min则先重复2×20或2×22min ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-01: 【计划】**2区** 120–150min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-26: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-27: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-28: **5区** 6×3min，保持第43周实际达标功率（参考208–213W，114–116%FTP），组间恢复3min；未达标则重复5×3min或上一档 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-29: **2区** 90min 128–137W(70–75%FTP)，保持轻松可控的功率，疲劳时进一步降功率或缩短 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-30: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-31: **4区** 2×25min 173–175W(95–96%FTP)，组间恢复5min；此前未完成2×22min则先重复2×20或2×22min ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-01: **2区** 120–150min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
 
 ### 周45: 巩固与小幅加功率(2026-11-02至2026-11-08)
 
-- 2026-11-02: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-03: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-04: 【计划】**5区** 重复第44周已达标的6×3min与功率（参考208–213W，114–116%FTP），组间恢复3min；未达标则重复上一档，本周不再加间歇功率 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-05: 【计划】**2区** 90min 128–137W(70–75%FTP)，为周六阈值课保留恢复余地，不追上限；疲劳时进一步降功率或缩短 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-06: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-07: 【计划】**4区** 若第44周2×25min达标，在实际功率上加2–3W后做2×20min（175W达标时参考177–178W，约97%FTP），组间恢复5min；否则重复173–175W下最近可控的结构 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-08: 【计划】**2区** 120–150min 115–125W(63–68%FTP)，不额外加长或补课 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-02: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-03: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-04: **5区** 重复第44周已达标的6×3min与功率（参考208–213W，114–116%FTP），组间恢复3min；未达标则重复上一档，本周不再加间歇功率 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-05: **2区** 90min 128–137W(70–75%FTP)，为周六阈值课保留恢复余地，不追上限；疲劳时进一步降功率或缩短 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-06: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-07: **4区** 若第44周2×25min达标，在实际功率上加2–3W后做2×20min（175W达标时参考177–178W，约97%FTP），组间恢复5min；否则重复173–175W下最近可控的结构 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-08: **2区** 120–150min 115–125W(63–68%FTP)，不额外加长或补课 ｜ 通勤 min KM AHR RHR HRV SleepHM
 
 ### 周46: 减量与CP20测试(2026-11-09至2026-11-15)
 
-- 2026-11-09: 【计划】休息，不顺延补长骑 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-10: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-11: 【计划】**CP20激活** 全堂30–40min，以110–125W轻松骑为主；可选3×30s约200W(109%FTP)，组间恢复3min，疲劳时省略激活 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-12: 【计划】休息，或**2区** 20–30min 110–120W(60–66%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-13: 【计划】休息，必要通勤轻松 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-14: 【计划】**ftp测试/CP20** 热身后连续20min最大可持续输出，按近期训练校准起步功率，确认设置不限制末段输出；记录实测均功率及×95%的FTP估计，不预填测试结果 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-11-15: 【计划】**2区** 45–60min 110–120W(60–66%FTP)，疲劳时休息 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-09: 休息，不顺延补长骑 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-10: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-11: **CP20激活** 全堂30–40min，以110–125W轻松骑为主；可选3×30s约200W(109%FTP)，组间恢复3min，疲劳时省略激活 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-12: 休息，或**2区** 20–30min 110–120W(60–66%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-13: 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-14: **ftp测试/CP20** 热身后连续20min最大可持续输出，按近期训练校准起步功率，确认设置不限制末段输出；记录实测均功率及×95%的FTP估计，不预填测试结果 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-11-15: **2区** 45–60min 110–120W(60–66%FTP)，疲劳时休息 ｜ 通勤 min KM AHR RHR HRV SleepHM
