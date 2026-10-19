@@ -15,6 +15,30 @@
     "scope": "无FIT的两次路骑参与人工负荷复盘，但不混入索引FIT合计；风、跟车片段、胎压路面及补给仍未测定。"
   },
   "annotations": {
+    "41周_10_11_175W.fit": {
+      "source": "用户2026-10-19更新的README和FIT文件名优先于此前口述日期",
+      "declared_work_durations_s": [600, 300],
+      "declaration_semantics": "README实际记录10+5min，非连续15min；以FIT核对边界。",
+      "notes": ["此课此前口述为10月10日，最新日志明确改为10月11日，沿用最新日期；旧10_10摘要当前不存在，不生成重复活动。", "此前用户反馈175W约10分钟后累、脚有点酸、心率不高；不据此判定FTP下降。"]
+    },
+    "42周_10_13_194W.fit": {
+      "source": "用户2026-10-19更新的README",
+      "declared_work_durations_s": [360, 360],
+      "declaration_semantics": "README实际记录6+6min，非连续12min，亦不等同于此前4×6min完成。",
+      "notes": ["保留用户4区日志标签，194W约为183W参考值的106%；不由标签或百分比断言达到VO2max。"]
+    },
+    "42周_10_15_145W.fit": {
+      "source": "用户2026-10-19更新的README",
+      "declared_work_durations_s": [1680, 2100],
+      "declaration_semantics": "README实际记录28+35min节奏课，不直接当作连续63min；中断与低功率由FIT核对。",
+      "notes": ["145W为训练参考183W的约79%，按实际3区负荷计入，不作为轻松2区课。"]
+    },
+    "42周_10_18_167W.fit": {
+      "source": "用户2026-10-19更新的README",
+      "declared_work_durations_s": [2100, 900],
+      "declaration_semantics": "README实际记录35+15min甜区，累计50min不等同连续50min。",
+      "notes": ["此课用于校准新周期甜区起点，不从167W达标直接推定175W已恢复同等时长。"]
+    },
     "40周_10_01.fit": {
       "source": "README及用户2026-10-08要求复盘假期路骑",
       "activity_group_id": "2026-10-01-road",
