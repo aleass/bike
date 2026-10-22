@@ -370,9 +370,9 @@
 ### 周43: 引入3min间歇(2026-10-19至2026-10-25)
 
 - 2026-10-19: 通勤 49min 17KM 129AHR 57RHR 64HRV Sleep6H0M
-- 2026-10-20: 
-- 2026-10-21: **5区** 5×3min 208–213W(114–116%FTP)，组间恢复3min；按CP5及恢复状态校准，先从208W尝试 ｜ 通勤 min KM AHR RHR HRV SleepHM
-- 2026-10-22: **2区** 90min 128–137W(70–75%FTP)，本周新引入3min间歇，以128–132W为主，不同时提高耐力功率 ｜ 通勤 min KM AHR RHR HRV SleepHM
+- 2026-10-20: 通勤 52min 17KM 126AHR 56RHR 84HRV Sleep6H26M
+- 2026-10-21: 通勤 60min 17KM 114AHR 49RHR 84HRV Sleep6H35M
+- 2026-10-22: **5区** 4*6min 194W(106%FTP) ｜ 通勤 60min 17KM 112AHR 52RHR 81HRV Sleep6H7M [fit](bike_inside/43周_10_22_194W.fit)
 - 2026-10-23: 通勤 min KM AHR RHR HRV SleepHM
 - 2026-10-24: **甜区/4区** 2×25min 166–170W(91–93%FTP)，组间恢复5min ｜ 通勤 min KM AHR RHR HRV SleepHM
 - 2026-10-25: **2区** 120–150min 115–125W(63–68%FTP) ｜ 通勤 min KM AHR RHR HRV SleepHM
