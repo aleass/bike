@@ -65,6 +65,14 @@ class AlgorithmTests(unittest.TestCase):
         self.assertIsNone(c['readiness']['hrv_ms'])
         self.assertIn('ambiguous_HRV_token_not_repaired',c['readiness_flags'])
 
+    def test_decimal_readiness_preserves_full_value(self):
+        for token, expected in [('86.5', 86.5), ('78.8', 78.8), ('91', 91)]:
+            with self.subTest(token=token):
+                text = f'## 44周 (FTP183W)\n- 2026-10-28: **5区** 4x6min 197W 51RHR {token}HRV Sleep6H41M [fit](bike_inside/test.fit)'
+                c = a.md_context('test.fit', text)
+                self.assertEqual(c['readiness'], {'resting_hr_bpm': 51, 'hrv_ms': expected, 'sleep_minutes': 401})
+                self.assertEqual(c['readiness_flags'], [])
+
     def test_activation_session_range_not_work_duration(self):
         text = '## 34周 (FTP175W)\n- 2026-08-19: **CP5激活** 25–35min [fit](bike_inside/test.fit)'
         self.assertEqual(a.md_context('test.fit',text)['declared_work_durations_s'],[])

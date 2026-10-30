@@ -1,5 +1,36 @@
 {
   "schema_version": "1.0.0",
+  "recent_context_2026_10_29": {
+    "source": "用户更新的根README实际日志及10月25日、28日、29日FIT；2026-10-30补入29日恢复和通勤记录",
+    "last_updated_local": "2026-10-30",
+    "timezone": "Asia/Shanghai",
+    "scope": "以下为近期日志补充，不混入旧迁移的11条manual_activities和28天daily_readiness计数，也不计入FIT索引数量或FIT周负荷；未知值不按0处理。",
+    "daily_readiness": [
+      {"date": "2026-10-19", "resting_hr_bpm": 57, "hrv_ms": 64, "sleep_minutes": 360},
+      {"date": "2026-10-20", "resting_hr_bpm": 56, "hrv_ms": 84, "sleep_minutes": 386},
+      {"date": "2026-10-21", "resting_hr_bpm": 49, "hrv_ms": 84, "sleep_minutes": 395},
+      {"date": "2026-10-22", "resting_hr_bpm": 52, "hrv_ms": 81, "sleep_minutes": 367},
+      {"date": "2026-10-23", "resting_hr_bpm": 53, "hrv_ms": 89, "sleep_minutes": 326},
+      {"date": "2026-10-24", "resting_hr_bpm": 56, "hrv_ms": 75, "sleep_minutes": 352},
+      {"date": "2026-10-25", "resting_hr_bpm": 51, "hrv_ms": 91, "sleep_minutes": 527},
+      {"date": "2026-10-26", "resting_hr_bpm": 58, "hrv_ms": 78.8, "sleep_minutes": 314},
+      {"date": "2026-10-27", "resting_hr_bpm": 54, "hrv_ms": 85, "sleep_minutes": 383},
+      {"date": "2026-10-28", "resting_hr_bpm": 51, "hrv_ms": 86.5, "sleep_minutes": 401},
+      {"date": "2026-10-29", "resting_hr_bpm": 55, "hrv_ms": 59.3, "sleep_minutes": 400}
+    ],
+    "manual_activities_without_fit": [
+      {"date": "2026-10-19", "kind": "commute", "distance_km": 17, "duration_s": 2940, "avg_hr_bpm_reported": 129},
+      {"date": "2026-10-20", "kind": "commute", "distance_km": 17, "duration_s": 3120, "avg_hr_bpm_reported": 126},
+      {"date": "2026-10-21", "kind": "commute", "distance_km": 17, "duration_s": 3600, "avg_hr_bpm_reported": 114},
+      {"date": "2026-10-22", "kind": "commute", "distance_km": 17, "duration_s": 3600, "avg_hr_bpm_reported": 112},
+      {"date": "2026-10-23", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
+      {"date": "2026-10-24", "kind": "road_ride", "distance_km": 80, "duration_s": null, "avg_hr_bpm_reported": null, "ascent_m": null, "ascent_reported_text": "爬升200多", "intensity_reported_text": "难度为2区左右,中途有爬坡", "fit_available_reported": true, "fit_archived": false, "temperature_c": null, "power_w": null, "estimated_tss": null, "location": null},
+      {"date": "2026-10-27", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
+      {"date": "2026-10-28", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
+      {"date": "2026-10-29", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null}
+    ],
+    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10、29日132W一小时RPE6/10已确认；29日恢复指标已补，具体采集时间与HRV指标类型未确认，不归因为29日晚耐力课的结果。30日恢复数据及腿部疲劳、29日谈话舒适度、25日主观用力、28日具体余力、记录外热身放松、风扇和补给情况仍未知。"]
+  },
   "holiday_context_2026_10_08": {
     "source": "用户在北京时间2026-10-08凌晨确认",
     "timezone": "Asia/Shanghai",
@@ -15,6 +46,54 @@
     "scope": "无FIT的两次路骑参与人工负荷复盘，但不混入索引FIT合计；风、跟车片段、胎压路面及补给仍未测定。"
   },
   "annotations": {
+    "44周_10_29_132W.fit": {
+      "source": "用户2026-10-30更新的README与FIT；活动日期按日志2026-10-29",
+      "declared_work_durations_s": [3600],
+      "declaration_semantics": "用户记录2区60min 132W，为实际训练声明；主段连续时长、热身放松、缺失与暂停需以FIT核对。",
+      "user_feedback_2026_10_30": {
+        "quote": "6",
+        "question_scope": "29日132W这一小时的用力感大约几分（0–10）",
+        "rpe_0_10": 6,
+        "comfortable_full_sentence_speech": null,
+        "next_day_leg_fatigue": null,
+        "interpretation": "本堂体感偏吃力，不符合周四轻松耐力RPE约2–3的处方目标；低心率漂移不等同于低主观负荷。不把6解释为次日腿部疲劳评分，也不据此重定FTP或生理分区。"
+      },
+      "notes": ["29日日志为55RHR、59.3HRV、Sleep6H40M；HRV保留小数，不以单日数值独立判定恢复或加练。", "本课在28日4×6min 197W、末组RPE9/10之后；用户补充本堂RPE6/10，谈话舒适度、次日腿部疲劳及记录外热身、风扇、补给仍未知。"]
+    },
+    "43周_10_25_169W.fit": {
+      "source": "2026-10-29按用户新增FIT回填README实际结构；日期沿用原日志2026-10-25",
+      "declared_work_durations_s": [2100, 900],
+      "declaration_semantics": "35+15min为FIT回填的名义结构，并非用户另行声明的原计划；实测35:04+15:08，以工作段秒数为准，累计不等于连续50min。",
+      "notes": ["FIT首条记录为北京时间2026-10-26 00:07:19，沿用日志10月25日归属，不重复登记26日。", "睡眠及RHR/HRV保持README原日期，尚未确认跨夜记录的前后关系，不据此认定某一晚睡眠导致心率变化。", "主观用力、次日腿部恢复、记录外热身及风扇条件未知；设备温度不等同于精确室温。"]
+    },
+    "44周_10_28_197W.fit": {
+      "source": "2026-10-29按用户新增FIT回填README实际结构；日期沿用原日志2026-10-28",
+      "declared_work_durations_s": [360, 360, 360, 360],
+      "declaration_semantics": "4×6min为FIT回填的名义结构；实测约6:07、6:06、6:08、6:07，不以原194W计划覆盖实际197W。",
+      "user_feedback_2026_10_29": {
+        "quote": "9",
+        "question_scope": "28日197W最后一组主观用力几分（0–10）",
+        "last_bout_rpe_0_10": 9,
+        "remaining_capacity_reported": null,
+        "next_day_leg_recovery": null,
+        "interpretation": "末组很吃力；结合四组输出稳定，先重复该功率并观察恢复，不满足明显偏轻时加瓦的条件。未回答的25日体感和恢复不推断为正常。"
+      },
+      "notes": ["北京时间2026-10-28 23:43:13至10月29日00:31:57，沿用28日归档一次。", "README中的86.5HRV保留小数，不截取为5；29日晨间恢复数据尚未提供。", "用户反馈末组RPE9/10；是否尚有余力、次日腿部恢复以及记录外热身放松仍未知，不能仅由心率确定加瓦或达到VO2max。"]
+    },
+    "43周_10_22_194W.fit": {
+      "source": "用户2026-10-23更新的README与FIT；活动日期按日志2026-10-22",
+      "declared_work_durations_s": [360, 360, 360, 360],
+      "declaration_semantics": "用户记录4×6min 194W，为实际完成声明；连续工作、暂停和组间恢复需以FIT核对，不以原4×4min处方覆盖实骑。",
+      "user_feedback_2026_10_23": {
+        "quote": "今天的就是全部记录了.最后一组后感觉还有点余力,虽然心率略高,但是感觉还能再骑个2,30s",
+        "warmup_outside_recording_reported": false,
+        "last_bout_additional_seconds_estimate": [20, 30],
+        "rpe_0_10": null,
+        "next_day_leg_fatigue": null,
+        "interpretation": "完整完成并有少量余力，不等同于还能再完成一组；不把估计的额外20–30秒换算成RPE或可增加的瓦数。"
+      },
+      "notes": ["10月21日只有通勤日志；本周质量课实际为周四10月22日，后续恢复与甜区安排据此判断。", "北京时间10月22日23:45开始、23日00:30结束；沿用开始日期10月22日，不重复登记10月23日。", "用户确认记录已涵盖全部训练，首个工作段前约4分32秒就是本次热身；自动质量标记中的external_warmup_unknown已由本条人工反馈澄清。", "末组仍能多骑约20–30秒；具体RPE、次日腿部状态仍未知，不仅凭心率判定升级或达到VO2max。"]
+    },
     "41周_10_11_175W.fit": {
       "source": "用户2026-10-19更新的README和FIT文件名优先于此前口述日期",
       "declared_work_durations_s": [600, 300],

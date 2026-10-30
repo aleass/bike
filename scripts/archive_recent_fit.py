@@ -95,8 +95,9 @@ def md_context(filename: str, readme: str) -> dict:
     readiness = {}
     readiness_flags = []
     for token, key in [('RHR', 'resting_hr_bpm'), ('HRV', 'hrv_ms')]:
-        m = re.search(r'(\d+)\s*' + token + r'(?!\d)', line)
-        readiness[key] = int(m[1]) if m else None
+        m = re.search(r'(?<![\d.])(\d+(?:\.\d+)?)\s*' + token + r'(?![\d.])', line)
+        value = float(m[1]) if m else None
+        readiness[key] = int(value) if value is not None and value.is_integer() else value
         if re.search(r'\d+' + token + r'\d+', line):
             readiness_flags.append(f'ambiguous_{token}_token_not_repaired')
     sleep = re.search(r'Sleep(\d+)H(?:(\d+)M)?', line, re.I)
