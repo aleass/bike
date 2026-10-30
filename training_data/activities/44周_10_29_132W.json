@@ -7,7 +7,7 @@
     "size_bytes": 131917,
     "mtime_ns": 1793344976435296700,
     "extractor_sha256": "6359be20a51b317724e036907ea0b9a60caeda0efdb6065be231d1ef11acc888",
-    "context_sha256": "9e25fec22129fe150ffbc296ff16a9a34f21c92ed42d3dec30bb44886519fcdf"
+    "context_sha256": "23f1ffaf9e4f01a6629a8620fdb40573793bfcdb5762d8241c40179701222747"
   },
   "context": {
     "date_local": "2026-10-29",
@@ -17,7 +17,7 @@
     "ftp_source": "nearest preceding README cycle heading",
     "declared_target_w": 132.0,
     "declared_work_durations_s": [3600],
-    "readme_line": "- 2026-10-29: **2区** 60min 132W(72%FTP)，RPE6/10 | 通勤 17KM 55RHR 59.3HRV Sleep6H40M  [fit](bike_inside/44周_10_29_132W.fit)",
+    "readme_line": "- 2026-10-29: **2区** 60min 132W(72%FTP)，体感轻松、比通勤略吃力，骑后及次日无疲劳 | 通勤 17KM 55RHR 59.3HRV Sleep6H40M  [fit](bike_inside/44周_10_29_132W.fit)",
     "readiness": {
       "resting_hr_bpm": 55,
       "hrv_ms": 59.3,
@@ -31,16 +31,20 @@
     "declared_work_durations_s": [3600],
     "declaration_semantics": "用户记录2区60min 132W，为实际训练声明；主段连续时长、热身放松、缺失与暂停需以FIT核对。",
     "user_feedback_2026_10_30": {
-      "quote": "6",
+      "quote": "这里6是错误的,主观是轻松,比起通勤,略微吃力一点,骑完结束和第二天没有疲劳感",
       "question_scope": "29日132W这一小时的用力感大约几分（0–10）",
-      "rpe_0_10": 6,
+      "superseded_reply": "6",
+      "correction_semantics": "用户明确撤回原数字，不再用该值判断负荷或调整训练。",
+      "rpe_0_10": null,
+      "perceived_effort_reported": "轻松，比通勤略吃力",
+      "post_session_fatigue_reported": false,
       "comfortable_full_sentence_speech": null,
-      "next_day_leg_fatigue": null,
-      "interpretation": "本堂体感偏吃力，不符合周四轻松耐力RPE约2–3的处方目标；低心率漂移不等同于低主观负荷。不把6解释为次日腿部疲劳评分，也不据此重定FTP或生理分区。"
+      "next_day_leg_fatigue": false,
+      "interpretation": "更正后的轻松体感及骑后、次日无疲劳，与稳定功率和低心率漂移一致；撤销基于错误评分的强制降档。不推定新数字RPE、实测LT1或全部恢复指标正常。"
     },
     "notes": [
       "29日日志为55RHR、59.3HRV、Sleep6H40M；HRV保留小数，不以单日数值独立判定恢复或加练。",
-      "本课在28日4×6min 197W、末组RPE9/10之后；用户补充本堂RPE6/10，谈话舒适度、次日腿部疲劳及记录外热身、风扇、补给仍未知。"
+      "本课在28日4×6min 197W、末组RPE9/10之后；用户已纠正本堂体感为轻松、比通勤略吃力，骑后及次日无疲劳。谈话舒适度及记录外热身、风扇、补给仍未知。"
     ]
   },
   "recording": {
