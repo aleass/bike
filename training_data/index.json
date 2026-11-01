@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "activity_count": 104,
+  "activity_count": 106,
   "scope": "FIT-backed activities only; manual commutes and readiness are in metadata.json and excluded from FIT weekly totals. Missing TSS is not zero load.",
   "metadata_path": "metadata.json",
   "manual_activity_count": 11,
@@ -3354,6 +3354,69 @@
         "sleep_minutes": 400
       },
       "decoupling_after20_pct": 0.92
+    },
+    {
+      "activity_id": "44周_10_31_171W",
+      "date": "2026-10-31",
+      "week": 44,
+      "fit_path": "bike_inside/44周_10_31_171W.fit",
+      "detail_path": "activities/44周_10_31_171W.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "interval",
+      "zone": 4,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": 171.0,
+      "timer_s": 4254.0,
+      "avg_power_w": 138.975,
+      "np_w": 157.662,
+      "avg_hr_bpm": 153.491,
+      "max_hr_bpm": 176,
+      "avg_cadence_rpm": 91.927,
+      "estimated_tss": 87.71,
+      "quality_flags": [],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 46,
+        "hrv_ms": 103.9,
+        "sleep_minutes": 444
+      },
+      "work_s": 3030,
+      "work_bout_count": 2,
+      "candidate_set_count": 2
+    },
+    {
+      "activity_id": "44周_11_01_119W",
+      "date": "2026-11-01",
+      "week": 44,
+      "fit_path": "bike_inside/44周_11_01_119W.fit",
+      "detail_path": "activities/44周_11_01_119W.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "steady",
+      "zone": 2,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": 119.0,
+      "timer_s": 10971.0,
+      "avg_power_w": 119.152,
+      "np_w": 119.784,
+      "avg_hr_bpm": 134.17,
+      "max_hr_bpm": 155.0,
+      "avg_cadence_rpm": 88.081,
+      "estimated_tss": 130.569,
+      "quality_flags": [
+        "missing_record_seconds_not_interpolated",
+        "steady_main_envelope_contains_interruptions"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 53,
+        "hrv_ms": 128.8,
+        "sleep_minutes": 499
+      },
+      "decoupling_after20_pct": 8.362
     }
   ],
   "weekly_fit_totals": {
@@ -3610,9 +3673,9 @@
       "timer_missing_count": 0
     },
     "2026-W44": {
-      "fit_activity_count": 2,
-      "fit_timer_s": 6651.0,
-      "known_estimated_tss": 119.992,
+      "fit_activity_count": 4,
+      "fit_timer_s": 21876.0,
+      "known_estimated_tss": 338.271,
       "tss_missing_count": 0,
       "timer_missing_count": 0
     }
