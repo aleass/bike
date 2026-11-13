@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "activity_count": 108,
+  "activity_count": 111,
   "scope": "FIT-backed activities only; manual commutes and readiness are in metadata.json and excluded from FIT weekly totals. Missing TSS is not zero load.",
   "metadata_path": "metadata.json",
   "manual_activity_count": 11,
@@ -3482,6 +3482,99 @@
         "sleep_minutes": 349
       },
       "decoupling_after20_pct": 0.481
+    },
+    {
+      "activity_id": "45周_11_07_173W",
+      "date": "2026-11-07",
+      "week": 45,
+      "fit_path": "bike_inside/45周_11_07_173W.fit",
+      "detail_path": "activities/45周_11_07_173W.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "interval",
+      "zone": 4,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": 173.0,
+      "timer_s": 4289.0,
+      "avg_power_w": 139.342,
+      "np_w": 159.126,
+      "avg_hr_bpm": 151.202,
+      "max_hr_bpm": 176,
+      "avg_cadence_rpm": 91.083,
+      "estimated_tss": 90.081,
+      "quality_flags": [
+        "readme_date_differs_from_fit_utc_plus_8"
+      ],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 50,
+        "hrv_ms": 77.1,
+        "sleep_minutes": 379
+      },
+      "work_s": 3013,
+      "work_bout_count": 2,
+      "candidate_set_count": 2
+    },
+    {
+      "activity_id": "45周_11_08_119W",
+      "date": "2026-11-08",
+      "week": 45,
+      "fit_path": "bike_inside/45周_11_08_119W.fit",
+      "detail_path": "activities/45周_11_08_119W.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "steady",
+      "zone": 2,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": 119.0,
+      "timer_s": 4000.0,
+      "avg_power_w": 119.645,
+      "np_w": 119.877,
+      "avg_hr_bpm": 134.821,
+      "max_hr_bpm": 142,
+      "avg_cadence_rpm": 91.378,
+      "estimated_tss": 47.679,
+      "quality_flags": [],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 52,
+        "hrv_ms": 102.8,
+        "sleep_minutes": 487
+      },
+      "decoupling_after20_pct": 0.757
+    },
+    {
+      "activity_id": "46周_11_11_119W",
+      "date": "2026-11-11",
+      "week": 46,
+      "fit_path": "bike_inside/46周_11_11_119W.fit",
+      "detail_path": "activities/46周_11_11_119W.json",
+      "schema_version": "1.0.0",
+      "mode": "indoor",
+      "kind": "interval",
+      "zone": 5,
+      "ftp_reference_w": 183.0,
+      "declared_target_w": 199.0,
+      "timer_s": 1806.0,
+      "avg_power_w": 123.691,
+      "np_w": 160.662,
+      "avg_hr_bpm": 142.016,
+      "max_hr_bpm": 182,
+      "avg_cadence_rpm": 93.811,
+      "estimated_tss": 38.667,
+      "quality_flags": [],
+      "review_note": null,
+      "page_id": null,
+      "readiness": {
+        "resting_hr_bpm": 52,
+        "hrv_ms": 103.8,
+        "sleep_minutes": 292
+      },
+      "work_s": 736,
+      "work_bout_count": 2,
+      "candidate_set_count": 2
     }
   ],
   "weekly_fit_totals": {
@@ -3745,9 +3838,16 @@
       "timer_missing_count": 0
     },
     "2026-W45": {
-      "fit_activity_count": 2,
-      "fit_timer_s": 6488.0,
-      "known_estimated_tss": 120.581,
+      "fit_activity_count": 4,
+      "fit_timer_s": 14777.0,
+      "known_estimated_tss": 258.341,
+      "tss_missing_count": 0,
+      "timer_missing_count": 0
+    },
+    "2026-W46": {
+      "fit_activity_count": 1,
+      "fit_timer_s": 1806.0,
+      "known_estimated_tss": 38.667,
       "tss_missing_count": 0,
       "timer_missing_count": 0
     }
