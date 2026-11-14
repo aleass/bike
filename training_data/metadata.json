@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "recent_context_2026_10_29": {
-    "source": "用户更新的根README实际日志、近期FIT及骑后反馈，最新补入11月9–11日的恢复、通勤和11日间歇。",
-    "last_updated_local": "2026-11-12",
+    "source": "用户更新的根README实际日志、近期FIT及骑后反馈，最新补入11月12–14日恢复和14日CP5测试。",
+    "last_updated_local": "2026-11-15",
     "timezone": "Asia/Shanghai",
     "scope": "以下为近期日志补充，不混入旧迁移的11条manual_activities和28天daily_readiness计数，也不计入FIT索引数量或FIT周负荷；未知值不按0处理。",
     "daily_readiness": [
@@ -29,7 +29,10 @@
       {"date": "2026-11-08", "resting_hr_bpm": 52, "hrv_ms": 102.8, "sleep_minutes": 487},
       {"date": "2026-11-09", "resting_hr_bpm": 50, "hrv_ms": 87.4, "sleep_minutes": 325},
       {"date": "2026-11-10", "resting_hr_bpm": 52, "hrv_ms": 89.4, "sleep_minutes": 380},
-      {"date": "2026-11-11", "resting_hr_bpm": 52, "hrv_ms": 103.8, "sleep_minutes": 292}
+      {"date": "2026-11-11", "resting_hr_bpm": 52, "hrv_ms": 103.8, "sleep_minutes": 292},
+      {"date": "2026-11-12", "resting_hr_bpm": 56, "hrv_ms": 65.9, "sleep_minutes": 352},
+      {"date": "2026-11-13", "resting_hr_bpm": 58, "hrv_ms": 76.4, "sleep_minutes": 326},
+      {"date": "2026-11-14", "resting_hr_bpm": 47, "hrv_ms": 102, "sleep_minutes": 562}
     ],
     "manual_activities_without_fit": [
       {"date": "2026-10-19", "kind": "commute", "distance_km": 17, "duration_s": 2940, "avg_hr_bpm_reported": 129},
@@ -47,7 +50,7 @@
       {"date": "2026-11-10", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
       {"date": "2026-11-11", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null}
     ],
-    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。既有Sleep字段是否包含午睡未确认，不把漏报午睡当0，也不重复相加。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10仍有效；29日的数字评分已被用户明确纠正，当前体感为轻松、比通勤略吃力，骑后和次日无疲劳，不代填新的数字RPE。恢复指标已补至11月11日，具体采集时间与HRV指标类型未确认，不归因为同日晚训练的结果。31日甜区末段RPE7–8、1日补给和2日无疲劳已记录在对应annotations。4日间歇末组腿部及呼吸均吃力、结束无余力，5日腿部无明显疲劳；该反馈在5日晚耐力课之前，不回填为耐力课后体感。5日晚耐力的主观用力及6日腿部体感未知。29日谈话舒适度、25日主观用力、28日具体余力、未确认课程的记录外热身放松和风扇仍未知。"]
+    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。既有Sleep字段是否包含午睡未确认，不把漏报午睡当0，也不重复相加。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10仍有效；29日的数字评分已被用户明确纠正，当前体感为轻松、比通勤略吃力，骑后和次日无疲劳，不代填新的数字RPE。恢复指标已补至11月14日，具体采集时间与HRV指标类型未确认，不归因为同日晚训练的结果。31日甜区末段RPE7–8、1日补给和2日无疲劳已记录在对应annotations。4日间歇末组腿部及呼吸均吃力、结束无余力，5日腿部无明显疲劳；该反馈在5日晚耐力课之前，不回填为耐力课后体感。5日晚耐力的主观用力及6日腿部体感未知。29日谈话舒适度、25日主观用力、28日具体余力、未确认课程的记录外热身放松和风扇仍未知。"]
   },
   "holiday_context_2026_10_08": {
     "source": "用户在北京时间2026-10-08凌晨确认",
@@ -64,6 +67,32 @@
     "scope": "无FIT的两次路骑参与人工负荷复盘，但不混入索引FIT合计；风、跟车片段、胎压路面及补给仍未测定。"
   },
   "annotations": {
+    "46周_11_14_232W.fit": {
+      "source": "根README 11月14日实际日志和新FIT，11月15日复核",
+      "declared_work_durations_s": [300],
+      "declaration_semantics": "日志记录CP5 232W。完整连续300秒实测231.587W，取整为232W，窗口相对第一条记录为[525,825)。",
+      "comparison_with_2026_08_22": {
+        "previous_fit_filename": "34周_08_23_CP5_214W.fit",
+        "previous_best_300s_w": 214.517,
+        "current_best_300s_w": 231.587,
+        "increase_w": 17.07,
+        "increase_pct": 7.957,
+        "previous_device_temperature_c": 32,
+        "current_device_temperature_c": 21
+      },
+      "user_feedback_2026_11_15": {
+        "warmup_reported_minutes_approx": 10,
+        "test_mode_reported": "ERG",
+        "program_ranges_reported_w": [
+          {"start_min": 0, "end_min": 4, "low_w": 210, "high_w": 235},
+          {"start_min": 4, "end_min": 6, "low_w": 220, "high_w": 300}
+        ],
+        "first_four_minutes_effort_reported": "难度在6左右",
+        "finish_reported": "3分多有大于230W，末段缓慢加功率全力骑",
+        "analysis_window_requested": "取最大范围的5min"
+      },
+      "notes": ["沿用11月14日日志日期。北京时间实际记录为15日01:32:45–01:46:29，最佳300秒从01:41:30开始。", "测试段内功率、心率和踏频均完整，连续骑行，无暂停或零功率。文件中的31秒计时暂停和30秒缺失均发生在测试窗口之前。", "逐分钟均功率222.167、223.550、223.150、227.667、261.400W；均心率173.86，最高194，平均踏频101.223rpm。前4分钟平均224.133W，末分钟261.4W。", "参考体重53.5kg时5分钟功体比约4.33W/kg；当日体重未重新提供。设备温度、时段及配速与8月不同，各因素对增幅的贡献无法单独量化。", "本人确认开头为约10分钟热身；FIT最佳窗口前可见8:45墙钟时间。本人报告ERG模式，前4分钟体感约6，随后逐渐加功率全力骑，并指定取最佳完整5分钟。课程中4–6分钟范围属于用户设置描述。", "14日日志睡眠9小时22分，属于测试前日志；15日测试后睡眠、腿部恢复和记录外放松未知。"]
+    },
     "46周_11_11_119W.fit": {
       "source": "根README 11月11日实际日志及FIT",
       "declared_work_durations_s": [360, 360],
