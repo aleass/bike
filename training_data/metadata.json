@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "recent_context_2026_10_29": {
-    "source": "用户更新的根README实际日志、近期FIT及骑后反馈，最新补入11月12–14日恢复和14日CP5测试。",
-    "last_updated_local": "2026-11-15",
+    "source": "用户更新的根README实际日志、近期FIT及骑后反馈，最新补入11月15–18日日志、15日耐力与18日间歇FIT，以及19日确认的末组余力和腿部恢复。",
+    "last_updated_local": "2026-11-19",
     "timezone": "Asia/Shanghai",
     "scope": "以下为近期日志补充，不混入旧迁移的11条manual_activities和28天daily_readiness计数，也不计入FIT索引数量或FIT周负荷；未知值不按0处理。",
     "daily_readiness": [
@@ -32,7 +32,11 @@
       {"date": "2026-11-11", "resting_hr_bpm": 52, "hrv_ms": 103.8, "sleep_minutes": 292},
       {"date": "2026-11-12", "resting_hr_bpm": 56, "hrv_ms": 65.9, "sleep_minutes": 352},
       {"date": "2026-11-13", "resting_hr_bpm": 58, "hrv_ms": 76.4, "sleep_minutes": 326},
-      {"date": "2026-11-14", "resting_hr_bpm": 47, "hrv_ms": 102, "sleep_minutes": 562}
+      {"date": "2026-11-14", "resting_hr_bpm": 47, "hrv_ms": 102, "sleep_minutes": 562},
+      {"date": "2026-11-15", "resting_hr_bpm": 55, "hrv_ms": 77.5, "sleep_minutes": 420},
+      {"date": "2026-11-16", "resting_hr_bpm": 54, "hrv_ms": 68.6, "sleep_minutes": 347},
+      {"date": "2026-11-17", "resting_hr_bpm": 54, "hrv_ms": 82.7, "sleep_minutes": 361},
+      {"date": "2026-11-18", "resting_hr_bpm": 57, "hrv_ms": 81.4, "sleep_minutes": 384}
     ],
     "manual_activities_without_fit": [
       {"date": "2026-10-19", "kind": "commute", "distance_km": 17, "duration_s": 2940, "avg_hr_bpm_reported": 129},
@@ -48,9 +52,28 @@
       {"date": "2026-11-05", "kind": "commute", "distance_km": 19, "duration_s": null, "avg_hr_bpm_reported": null},
       {"date": "2026-11-09", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
       {"date": "2026-11-10", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
-      {"date": "2026-11-11", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null}
+      {"date": "2026-11-11", "kind": "commute", "distance_km": 17, "duration_s": null, "avg_hr_bpm_reported": null},
+      {"date": "2026-11-16", "kind": "commute", "distance_km": 19, "duration_s": null, "avg_hr_bpm_reported": null},
+      {"date": "2026-11-17", "kind": "commute", "distance_km": 19, "duration_s": null, "avg_hr_bpm_reported": null}
     ],
-    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。既有Sleep字段是否包含午睡未确认，不把漏报午睡当0，也不重复相加。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10仍有效；29日的数字评分已被用户明确纠正，当前体感为轻松、比通勤略吃力，骑后和次日无疲劳，不代填新的数字RPE。恢复指标已补至11月14日，具体采集时间与HRV指标类型未确认，不归因为同日晚训练的结果。31日甜区末段RPE7–8、1日补给和2日无疲劳已记录在对应annotations。4日间歇末组腿部及呼吸均吃力、结束无余力，5日腿部无明显疲劳；该反馈在5日晚耐力课之前，不回填为耐力课后体感。5日晚耐力的主观用力及6日腿部体感未知。29日谈话舒适度、25日主观用力、28日具体余力、未确认课程的记录外热身放松和风扇仍未知。"]
+    "review_2026_11_19": {
+      "source": "北京时间11月19日检查本地改动并执行git pull --ff-only，远端已是最新；保留用户README未提交修改。",
+      "activities": [
+        {"date": "2026-11-15", "fit_path": "bike_inside/46周_11_15_119W.fit", "log_description": "Zone2 60min 119W", "completion_status": "FIT实测60:03，整堂119.991W，无暂停或缺失", "fit_present": true, "fit_archived": true},
+        {"date": "2026-11-18", "fit_path": "bike_inside/47周_11_18_201W.fit", "log_description": "Zone5 4×6min 201W(110%FTP)", "completion_status": "FIT实测四组6:07/6:08/6:07/6:07、加权201.268W，组间3:59/3:58/4:00；工作段完整无暂停、缺失或零功率", "fit_present": true, "fit_archived": true}
+      ],
+      "scope": "两份新FIT于本次处理期间补入并归档，索引共114份。历史112份摘要未重算。日志恢复指标与通勤单独保留，不添加虚构通勤时长或负荷。",
+      "readiness_note": "11月16–18日日志睡眠分别5:47、6:01、6:24，平均6:04；18日RHR57、HRV81.4不等同19日骑后恢复。午睡是否计入仍未知。",
+      "feedback": "本人19日确认18日最后一组后没有余力，19日腿部没感觉到疲劳；不代填数字RPE，不由局部无疲劳认定全身恢复完成。",
+      "subsequent_plan_adjustment": {
+        "user_request": "今天休息，周六尝试175–176W，周日LSD恢复2–3小时。",
+        "status": "计划，尚未作为完成记录或FIT负荷计入",
+        "dates": {"2026-11-19": "休息，取消当日耐力", "2026-11-21": "优先175W，状态好可176W，目标35+15min累计50min，组间5min；首组20min检查体感，可灵活改25+25或30+20，吃力退173W、缩为2×20或结束", "2026-11-22": "115–120W先120min，按周六消耗、睡眠与骑行体感决定150–180min；疲劳则不延长或缩短"},
+        "workout_template_reported": "35+5+35+5min预设；工作段到20min后依据状态选择时长并手动跳转恢复，预设时长不等于实际完成或当次目标。",
+        "principle": "本人追问为何不保持35+15后，复核已完成173W的50min基础，保留50min结构进行小幅加瓦；2×20为状态欠佳时的缩短选项。周日第三小时为恢复良好时的可选上限，不补周四被取消的训练。"
+      }
+    },
+    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。既有Sleep字段是否包含午睡未确认，不把漏报午睡当0，也不重复相加。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10仍有效；29日的数字评分已被用户明确纠正，当前体感为轻松、比通勤略吃力，骑后和次日无疲劳，不代填新的数字RPE。恢复指标已补至11月18日，具体采集时间与HRV指标类型未确认，不归因为同日晚训练的结果。31日甜区末段RPE7–8、1日补给和2日无疲劳已记录在对应annotations。4日间歇末组腿部及呼吸均吃力、结束无余力，5日腿部无明显疲劳；该反馈在5日晚耐力课之前，不回填为耐力课后体感。5日晚耐力的主观用力及6日腿部体感未知。29日谈话舒适度、25日主观用力、28日具体余力、未确认课程的记录外热身放松和风扇仍未知。"]
   },
   "holiday_context_2026_10_08": {
     "source": "用户在北京时间2026-10-08凌晨确认",
@@ -67,6 +90,21 @@
     "scope": "无FIT的两次路骑参与人工负荷复盘，但不混入索引FIT合计；风、跟车片段、胎压路面及补给仍未测定。"
   },
   "annotations": {
+    "47周_11_18_201W.fit": {
+      "source": "根README实际日志、11月18日新FIT及本人11月19日反馈",
+      "declared_work_durations_s": [360, 360, 360, 360],
+      "declaration_semantics": "四组6分钟计划已由FIT确认完成；检测边界为601–968、1207–1575、1813–2180、2420–2787秒，采用半开区间。",
+      "user_feedback_2026_11_19": {"last_set_reserve_reported": "最后一组后没有余力", "next_day_legs_reported": "今天腿部没感觉到有疲劳感", "rpe_numeric": null},
+      "notes": ["北京时间18日23:12:03至19日00:01:21，设备计时49:19。记录内热身10:01、放松2:52，记录外热身放松未知。", "四组时长6:07、6:08、6:07、6:07；均功率201.163、200.938、201.199、201.774W，累计24:29，加权201.268W。三次恢复3:59、3:58、4:00，均功率36.556、33.248、29.788W；整堂无暂停或缺失，工作段无零功率或零踏频。", "末一分钟心率依次180.883、183.833、187.333、186.950，工作段最高189；平均踏频100.722、99.459、96.687、98.068rpm，没有末组功率或踏频崩落。", "与11月4日约199W相比，本次不再需要最后一次7:35恢复，完成质量改善。工作段设备温度均19℃，上次约26–28℃，不能把差异全部归因于训练适应，也不能由心率推算FTP或实测VO2max。", "下周仍以缩短为4分钟组尝试较高功率；充分恢复时按原计划尝试210W，前两组已近极限或踏频持续下降则退205W，疲劳持续则延期。220W仍须由210W四组质量、末组余力及后续恢复决定。"]
+    },
+    "46周_11_15_119W.fit": {
+      "source": "根README 11月15日实际日志与当日耐力FIT",
+      "original_uploaded_filename": "6周_11_15_119W.fit",
+      "filename_correction": "核对FIT北京时间11月15日23:11:27开始，依README日期和第46周修正上传文件周次缺位；保留119W标签，实测功率另存。",
+      "declared_work_durations_s": [3600],
+      "declaration_semantics": "日志声明Zone2 60min 119W；FIT设备计时60:03，整堂实测119.991W，主段约120.030W。",
+      "notes": ["北京时间15日23:11:27至16日00:11:29，整堂无暂停、缺失、零功率或零踏频。均心率138.242、最高147，踏频91.984rpm，设备温度约21.973℃。", "排除前20分钟后功率/心率解耦-1.531%，后半心率略回落，末5分钟心率138.340；不解释为负疲劳或能力增长百分比。", "同为记录首60分钟，11月1日约119.913W/129.740bpm、11月8日119.620W/134.703bpm、本次119.990W/138.241bpm；设备温度分别约29.541、28、21.973℃。本次心率较高但后段未持续上漂，不能用更热解释，也不足以单次认定疲劳、退步或FTP变化。", "本次为CP5实际发生当日的晚间耐力，距15日凌晨测试结束约21小时25分。15日日志睡眠7小时，但确切睡眠时段、骑行体感和风扇情况未知。"]
+    },
     "46周_11_14_232W.fit": {
       "source": "根README 11月14日实际日志和新FIT，11月15日复核",
       "declared_work_durations_s": [300],

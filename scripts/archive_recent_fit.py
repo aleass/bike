@@ -71,7 +71,8 @@ def md_context(filename: str, readme: str) -> dict:
     elif 'CP20' in workout or 'ftp测试' in workout:
         kind, zone = 'cp20_test', None
     else:
-        zone_match = re.search(r'([2345])区', workout)
+        zone_match = (re.search(r'([2345])区', workout)
+                      or re.search(r'\bzone\s*([2345])\b', workout, re.I))
         zone = int(zone_match.group(1)) if zone_match else (5 if 'x6min' in workout and target and target > ftp else None)
         if zone is None:
             raise ValueError(f'Cannot infer training type from README: {filename}')

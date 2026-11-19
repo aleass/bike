@@ -108,7 +108,9 @@ class HistoryArchiveTests(unittest.TestCase):
             self.assertTrue((h.OUT/r['detail_path']).exists())
 
     def test_cp5_still_present(self):
-        tests=[r for r in self.overview['activities'] if r['kind']=='cp5_test']
+        # Check the historical test survives; subsequent CP5 tests are valid additions.
+        tests=[r for r in self.overview['activities']
+               if r['kind']=='cp5_test' and r['activity_id']=='34周_08_23_CP5_214W']
         self.assertEqual(len(tests),1)
         self.assertEqual(tests[0]['timer_s'],310)
 

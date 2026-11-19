@@ -41,14 +41,14 @@
 
 | 训练 | 课后碳水建议 | 可以先采用 |
 |---|---:|---:|
-| 最大摄氧量间歇：4×6min，整堂约1小时 | 40–60g | **50g** |
-| 周四2区：60–90min | 30–50g | **40g** |
-| 甜区：35＋15min，整堂约70min | 40–60g | **50g** |
+| zone5：4×6min，整堂约1小时 | 40–60g | **50g** |
+| 周四Zone2：60–90min | 30–50g | **40g** |
+| Zone4：35＋15min，整堂约70min | 40–60g | **50g** |
 | 周日LSD：2小时／3–4小时 | 40–60g／50–70g | **50g／60g** |
 
 - **时间：**碳水在下车后约0–60min内补充即可；蛋白质可在0–2小时内，与碳水一起补。60分钟是方便执行的目标，不是硬截止时间，无须一下车先喝糖水。
 - **顺序：**下车缓一缓 → 简短轻柔拉伸 → 煮面、吃面并补现有蛋白质 → 洗澡 → 洗晾衣服。先洗澡再吃也可以；若家务会拖到1–2小时后才吃，尤其长骑后，可先吃少量香蕉、面包或麦片，并计入本次课后碳水，不重复追加。
-- **食物换算：**若标签均为每100g含量，30g金味燕麦（70g碳水/100g）＋50g麦片（55g碳水/100g）＝**48.5g碳水**，可用于甜区或间歇后；100g干面通常约70–75g碳水，以实际包装为准。
+- **食物换算：**若标签均为每100g含量，30g金味燕麦（70g碳水/100g）＋50g麦片（55g碳水/100g）＝**48.5g碳水**，可用于Zone4或间歇后；100g干面通常约70–75g碳水，以实际包装为准。
 - **口径：**表中已考虑训练中40g/h补糖，不再机械减去40g；这些数值不是实测糖原缺口或必须达到的门槛。课后先补一部分，随后饮食继续恢复，不需要短时间补回全部消耗。“60g/h”也不是训练后一餐的吸收上限。若数小时内还要再次进行大负荷训练，需另行安排快速恢复补给。
 
 参考：[糖原恢复](https://pubmed.ncbi.nlm.nih.gov/27789774/)、[恢复营养](https://www.sportsdietitians.com.au/wp-content/uploads/2020/07/Recovery-Nutrition.pdf)、[营养补充时间](https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/)。
@@ -56,28 +56,28 @@
 ## 各区训练量
 - 周一: 休息
 - 周二: 休息。
-- 周三: 5区训练。
-- 周四: 3区低端耐力骑
+- 周三: Zone5训练。
+- 周四: Zone2Zone3高低端耐力骑 / 休息
 - 周五: 休息。
-- 周六: 甜区/4区训练
-- 周日: 2区。
+- 周六: Zone4训练
+- 周日: Zone2。
 
-### 2区: 60%–75% FTP 
-推荐：65%
+### Zone2: 60%–75% FTP 
+推荐：60 - 65%
 
-### 3区: 75%–90% FTP 
+### Zone3: 75%–90% FTP 
 
 推荐：
 - 80% ~ 82% FTP       最适合长期执行
 - 83%       FTP       常规最高
 - 85%       FTP       状态非常好、作为独立质量课
 
-### 4区: 90%–105% FTP 
+### Zone4: 90%–105% FTP 
 
 推荐：95%-98% 
 进阶：2*(20~25) -> 30~35+15~10
 
-### 5区: 105%–120% FTP
+### Zone5: 105%–120% FTP
 
 推荐：
 - 103%～106% FTP    4×(6-8+3)分钟        FTP专项性最好，适合长间歇
@@ -174,37 +174,28 @@
 
 ## 23 - 26周 (FTP 162W 2026-06-01至2026-06-28)
 
-### 每周固定结构
-- 周一: 休息
-- 周二: 休息。
-- 周三: 5区训练。
-- 周四: 3区低端耐力骑
-- 周五: 休息。
-- 周六: 甜区/4区训练
-- 周日: 2区。
-
 #### 周23 (2026-06-01至2026-06-07)
 
-- 2026-06-03: **4区** 25min 147W 138AHR (工作累计,多次中断) [fit](bike_inside/23周_06_03_148W.fit)
-- 2026-06-04: **4区** 25min+分片 147W 150AHR (后半程中断,不记完整2×25) [fit](bike_inside/23周_06_04_148W.fit)
-- 2026-06-07: **4区** 20min+10min+10min 162W 149AHR (组间恢复/暂停较长) [fit](bike_inside/23周_06_07_162W.fit)
+- 2026-06-03: **Zone4** 25min 147W 138AHR (工作累计,多次中断) [fit](bike_inside/23周_06_03_148W.fit)
+- 2026-06-04: **Zone4** 25min+分片 147W 150AHR (后半程中断,不记完整2×25) [fit](bike_inside/23周_06_04_148W.fit)
+- 2026-06-07: **Zone4** 20min+10min+10min 162W 149AHR (组间恢复/暂停较长) [fit](bike_inside/23周_06_07_162W.fit)
 
 #### 周24 (2026-06-08至2026-06-14)
 
-- 2026-06-10: **4区** 25min+15min+10min 147W 137AHR (含中断,不记完整2×25) [fit](bike_inside/24周_06_10_148W.fit)
-- 2026-06-14: **4区** 20min+10min+10min 162W 147AHR (恢复中有暂停) [fit](bike_inside/24周_06_14_162W.fit)
-- 2026-06-14: **2区** 180min 105W 136AHR (含暂停) [fit](bike_inside/24周_06_14_105W.fit)
+- 2026-06-10: **Zone4** 25min+15min+10min 147W 137AHR (含中断,不记完整2×25) [fit](bike_inside/24周_06_10_148W.fit)
+- 2026-06-14: **Zone4** 20min+10min+10min 162W 147AHR (恢复中有暂停) [fit](bike_inside/24周_06_14_162W.fit)
+- 2026-06-14: **Zone2** 180min 105W 136AHR (含暂停) [fit](bike_inside/24周_06_14_105W.fit)
 
 #### 周25 (2026-06-15至2026-06-21)
 
-- 2026-06-17: **4区** 25min+20min 147W 145AHR (组间恢复5min) [fit](bike_inside/25周_06_17_147W.fit)
-- 2026-06-18: **2区** 90min 105W 129AHR (含暂停) [fit](bike_inside/25周_06_18_105W.fit)
-- 2026-06-21: **4区** 3×15min 162W 152AHR (第二组缺1s功率,不据此认定休息) [fit](bike_inside/25周_06_21_161W.fit)
-- 2026-06-21: **2区** 180min 105W 139AHR (含暂停) [fit](bike_inside/25周_06_21_104W.fit)
+- 2026-06-17: **Zone4** 25min+20min 147W 145AHR (组间恢复5min) [fit](bike_inside/25周_06_17_147W.fit)
+- 2026-06-18: **Zone2** 90min 105W 129AHR (含暂停) [fit](bike_inside/25周_06_18_105W.fit)
+- 2026-06-21: **Zone4** 3×15min 162W 152AHR (第二组缺1s功率,不据此认定休息) [fit](bike_inside/25周_06_21_161W.fit)
+- 2026-06-21: **Zone2** 180min 105W 139AHR (含暂停) [fit](bike_inside/25周_06_21_104W.fit)
 
 #### 周26 (2026-06-22至2026-06-28)
 
-- 2026-06-28: **4区** 10min 162W 124AHR [fit](bike_inside/26周_06_28_161W.fit)
+- 2026-06-28: **Zone4** 10min 162W 124AHR [fit](bike_inside/26周_06_28_161W.fit)
 
 ## 27 - 30周 (FTP 162W 2026-06-29至2026-07-26)
 
@@ -214,31 +205,31 @@
 
 - 2026-06-29: 60RHR 56HRV Sleep4H22M
 - 2026-06-30: 54RHR 65HRV Sleep5H44M
-- 2026-07-01: **4区** 2x25min 147W(91%FTP) 54RHR 76HRV Sleep5H4M [fit](bike_inside/27周_07_01_147W.fit)
+- 2026-07-01: **Zone4** 2x25min 147W(91%FTP) 54RHR 76HRV Sleep5H4M [fit](bike_inside/27周_07_01_147W.fit)
 - 2026-07-02: 55RHR 66HRV Sleep5H49M
 - 2026-07-03: 53RHR 63HRV Sleep5H25M
-- 2026-07-04: **4区** 2x20min 160W(99%FTP) 39HRV Sleep?? [fit](bike_inside/27周_07_04_162W.fit)
-- 2026-07-05: **2区** 180min 104W(64%FTP) 55RHR 74HRV Sleep6H8M [fit](bike_inside/27周_07_05_105W.fit)
+- 2026-07-04: **Zone4** 2x20min 160W(99%FTP) 39HRV Sleep?? [fit](bike_inside/27周_07_04_162W.fit)
+- 2026-07-05: **Zone2** 180min 104W(64%FTP) 55RHR 74HRV Sleep6H8M [fit](bike_inside/27周_07_05_105W.fit)
 
 #### 周28
 
 - 2026-07-06: 49RHR 95HRV Sleep5H12M
 - 2026-07-07: 50RHR 10HRV4 Sleep5H13M
-- 2026-07-08: **4区** 2x25min 153W(94%FTP) 50RHR 77HRV Sleep5H34M [fit](bike_inside/28周_07_08_154W.fit)
+- 2026-07-08: **Zone4** 2x25min 153W(94%FTP) 50RHR 77HRV Sleep5H34M [fit](bike_inside/28周_07_08_154W.fit)
 - 2026-07-09: 50RHR 87HRV Sleep5H45M
 - 2026-07-10: 通勤 66min KM16.5 107AHR 52RHR 76HRV Sleep4H21M
-- 2026-07-11: **4区** 2x20min，161W(99%FTP) | 通勤 56min KM13.6 122AHR 51RHR 83HRV Sleep4H51M [fit](bike_inside/28周_07_11_161W.fit)
+- 2026-07-11: **Zone4** 2x20min，161W(99%FTP) | 通勤 56min KM13.6 122AHR 51RHR 83HRV Sleep4H51M [fit](bike_inside/28周_07_11_161W.fit)
 - 2026-07-12: 54RHR 71HRV Sleep4H30M
 
 #### 周29
 
 - 2026-07-13: 通勤 65min KM19 125AHR 53RHR  92HRV Sleep5H42M
-- 2026-07-14: **4区** 2x25min 153W(94%FTP) 52RHR 65HRV Sleep6H17M [fit](bike_inside/29周_07_14_154W.fit)
-- 2026-07-15: **2区** 240min 104W(64%FTP) 57RHR 63HRV Sleep6H56M [fit](bike_inside/29周_07_15_105W.fit)
+- 2026-07-14: **Zone4** 2x25min 153W(94%FTP) 52RHR 65HRV Sleep6H17M [fit](bike_inside/29周_07_14_154W.fit)
+- 2026-07-15: **Zone2** 240min 104W(64%FTP) 57RHR 63HRV Sleep6H56M [fit](bike_inside/29周_07_15_105W.fit)
 - 2026-07-16: 通勤 79min KM21 130AHR 56RHR 49HRV Sleep6H5M
 - 2026-07-17: 通勤 73min KM21 130AHR 52RHR 88HRV Sleep5H51M
 - 2026-07-18: 户外骑 100min KM22.5 98 AHR48RHR 90HRV Sleep5H49M
-- 2026-07-19: **4区** 2x20min 161W(99%FTP) 50RHR 93HRV Sleep8H30M [fit](bike_inside/29周_07_20_161W.fit)
+- 2026-07-19: **Zone4** 2x20min 161W(99%FTP) 50RHR 93HRV Sleep8H30M [fit](bike_inside/29周_07_20_161W.fit)
 
 #### 周30
 
@@ -248,7 +239,7 @@
 - 2026-07-23: 通勤 68min KM19 122AHR 55RHR 11HRV4 Sleep5H36M
 - 2026-07-24: 通勤 64min KM19 122AHR 54RHR 96HRV Sleep7H4M
 - 2026-07-25: **ftp测试** 20min 175W(184.4*95%)  52RHR 78HRV Sleep8H44M [fit](bike_inside/30周_07_25_CP20_184W.fit)
-- 2026-07-26: **2区** 4H 105W(60%FTP)  48RHR 94HRV Sleep8H53M [fit](bike_inside/30周_07_26_105W.fit)
+- 2026-07-26: **Zone2** 4H 105W(60%FTP)  48RHR 94HRV Sleep8H53M [fit](bike_inside/30周_07_26_105W.fit)
 
 ## 31 – 34周 (FTP 175W 2026-07-27至2026-08-23)
 
@@ -256,32 +247,32 @@
 
 - 2026-07-27: 通勤 68min KM19 120AHR 52RHR 73HRV Sleep5H34M
 - 2026-07-28: 通勤 32min KM9 117AHR 51RHR 10HRV5 Sleep5H34M
-- 2026-07-29: **5区** 3x8min 184W(105%FTP) | 通勤 32min KM9.4 116AHR 53RHR 94HRV Sleep6H44M [fit](bike_inside/31周_07_29_185W.fit)
-- 2026-07-30: **3区** 90min 137W(78%FTP) | 通勤 30min KM9.4 121AHR 53RHR 68HRV Sleep5H54M [fit](bike_inside/31周_07_30_138W.fit)
+- 2026-07-29: **Zone5** 3x8min 184W(105%FTP) | 通勤 32min KM9.4 116AHR 53RHR 94HRV Sleep6H44M [fit](bike_inside/31周_07_29_185W.fit)
+- 2026-07-30: **Zone3** 90min 137W(78%FTP) | 通勤 30min KM9.4 121AHR 53RHR 68HRV Sleep5H54M [fit](bike_inside/31周_07_30_138W.fit)
 - 2026-07-31:AHR 117 55RHR 10HRV5 Sleep5H34M
-- 2026-08-01: **4区** 45min 168W(96%FTP) | 通勤 32min KM9.4 122AHR 47RHR 11HRV5 Sleep4H57M [fit](bike_inside/31周_08_01_168W.fit)
-- 2026-08-02: **2区** 4hour 112W(64%FTP) 52RHR 88HRV Sleep8H [fit](bike_inside/31周_08_02_113W.fit)
+- 2026-08-01: **Zone4** 45min 168W(96%FTP) | 通勤 32min KM9.4 122AHR 47RHR 11HRV5 Sleep4H57M [fit](bike_inside/31周_08_01_168W.fit)
+- 2026-08-02: **Zone2** 4hour 112W(64%FTP) 52RHR 88HRV Sleep8H [fit](bike_inside/31周_08_02_113W.fit)
 
 
 #### 周32: 负荷递增(2026-08-03至2026-08-09)
 
 - 2026-08-03: 通勤 61min KM18.5 120AHR 52RHR 47HRV Sleep4H44M
 - 2026-08-04: 通勤 70min KM19 109AHR 51RHR 11HRV9 Sleep6H6M
-- 2026-08-05: **5区** 4x6min 183W(104%FTP) | 通勤 32min KM9.4 124AHR 55RHR 91HRV Sleep6H32M [fit](bike_inside/32周_08_05_183W.fit)
-- 2026-08-06: **3区** 80min 141W(80%FTP) | 通勤 33min KM9.4 117AHR 54RHR 72HRV Sleep5H21M [fit](bike_inside/32周_08_06_141W.fit)
+- 2026-08-05: **Zone5** 4x6min 183W(104%FTP) | 通勤 32min KM9.4 124AHR 55RHR 91HRV Sleep6H32M [fit](bike_inside/32周_08_05_183W.fit)
+- 2026-08-06: **Zone3** 80min 141W(80%FTP) | 通勤 33min KM9.4 117AHR 54RHR 72HRV Sleep5H21M [fit](bike_inside/32周_08_06_141W.fit)
 - 2026-08-07: 通勤 65min KM19 115AHR 55RHR 67HRV Sleep5H36M
 - 2026-08-08: 通勤 33min KM9.4 113AHR 56RHR 77HRV Sleep4H47M
-- 2026-08-09: **4区** 20.4+3.9min 168–169W 145AHR (累计24.3min,含暂停,不记完整2×20) 60RHR 57HRV Sleep8H12M [fit](bike_inside/32周_08_09_168W.fit)
+- 2026-08-09: **Zone4** 20.4+3.9min 168–169W 145AHR (累计24.3min,含暂停,不记完整2×20) 60RHR 57HRV Sleep8H12M [fit](bike_inside/32周_08_09_168W.fit)
 
 #### 周33: 峰值负荷(2026-08-10至2026-08-16)
 
-- 2026-08-10: **4区** 2x20min 168W(96%FTP) | 通勤 65min KM19.2 122AHR 51RHR 79HRV Sleep4H44M [fit](bike_inside/33周_08_10_168W.fit)
+- 2026-08-10: **Zone4** 2x20min 168W(96%FTP) | 通勤 65min KM19.2 122AHR 51RHR 79HRV Sleep4H44M [fit](bike_inside/33周_08_10_168W.fit)
 - 2026-08-11: 通勤 68min KM19 112AHR 49RHR 65HRV Sleep5H52M
 - 2026-08-12: 通勤 37min KM11 118AHR 48RHR 78HRV Sleep5H36M
-- 2026-08-13: **5区** 4x6min 187W(106%FTP) | 通勤 44min KM11.5 114AHR 51RHR 66HRV Sleep6H58M [fit](bike_inside/33周_08_13_187W.fit)
+- 2026-08-13: **Zone5** 4x6min 187W(106%FTP) | 通勤 44min KM11.5 114AHR 51RHR 66HRV Sleep6H58M [fit](bike_inside/33周_08_13_187W.fit)
 - 2026-08-14: 53RHR 75HRV Sleep5H16M
-- 2026-08-15: **4区** 30min 172W(98%FTP) | 通勤 32min KM9.4 121AHR 52RHR 91HRV Sleep4H45M [fit](bike_inside/33周_08_15_172W.fit)
-- 2026-08-16: **2区** 4hour 113W(64%FTP) 54RHR 92HRV Sleep5H30M [fit](bike_inside/33周_08_16_114W.fit)
+- 2026-08-15: **Zone4** 30min 172W(98%FTP) | 通勤 32min KM9.4 121AHR 52RHR 91HRV Sleep4H45M [fit](bike_inside/33周_08_15_172W.fit)
+- 2026-08-16: **Zone2** 4hour 113W(64%FTP) 54RHR 92HRV Sleep5H30M [fit](bike_inside/33周_08_16_114W.fit)
 
 #### 周34: 减量周(2026-08-17至2026-08-23)
 
@@ -291,7 +282,7 @@
 - 2026-08-20: 通勤 36min KM9 102AHR 46RHR 88HRV Sleep5H55M
 - 2026-08-21: 通勤 75min KM19 96 AHR 47RHR 94HRV Sleep5H32M
 - 2026-08-22: **CP5测试** 5min 214W 骑车 210min 45km 96 AHR 47RHR 95HRV Sleep6H55M  [fit](bike_inside/34周_08_23_CP5_214W.fit)
-- 2026-08-23: **2区** 120min 114W 128AHR (无计时暂停) [fit](bike_inside/34周_08_23_114W.fit)
+- 2026-08-23: **Zone2** 120min 114W 128AHR (无计时暂停) [fit](bike_inside/34周_08_23_114W.fit)
 
 ## 35 – 38周(FTP 175W CP5 214W 2026-08-24至2026-09-20)
 
@@ -299,35 +290,35 @@
 
 - 2026-08-24: 48RHR 75HRV Sleep4H31M
 - 2026-08-25: 通勤 70min KM19 110AHR 48RHR 88HRV Sleep5H4M
-- 2026-08-26: **5区** 4x6min 190W(108%FTP) | 通勤 30min 9KM 122AHR 47RHR 82HRV Sleep5H21M  [fit](bike_inside/35周_08_27_190W.fit)
-- 2026-08-27: **3区** 通勤 31min 8.6KM 116AHR 49RHR 64HRV Sleep5H25M
+- 2026-08-26: **Zone5** 4x6min 190W(108%FTP) | 通勤 30min 9KM 122AHR 47RHR 82HRV Sleep5H21M  [fit](bike_inside/35周_08_27_190W.fit)
+- 2026-08-27: **Zone3** 通勤 31min 8.6KM 116AHR 49RHR 64HRV Sleep5H25M
 - 2026-08-28: 通勤 69min 19KM 107AHR 51RHR 91HRV Sleep5H40M
-- 2026-08-29: **4区** 20min + 10min 175W(100%FTP) | 通勤 30min 9KM 121AHR 49RHR 86HRV Sleep4H39M  [fit](bike_inside/35周_08_29_175W.fit)
+- 2026-08-29: **Zone4** 20min + 10min 175W(100%FTP) | 通勤 30min 9KM 121AHR 49RHR 86HRV Sleep4H39M  [fit](bike_inside/35周_08_29_175W.fit)
 - 2026-08-30: 51RHR 74HRV Sleep7H31M
 
 ### 周36: 负荷递增(2026-08-31至2026-09-06)
 
 - 2026-08-31: 51RHR 87HRV Sleep4H39M
-- 2026-09-01: **5区**  4x6min 191W(109%FTP) | 通勤 77min 19.3KM 94AHR 48RHR 88HRV Sleep6H6M  [fit](bike_inside/36周_09_01_191W.fit)
-- 2026-09-02: **3区**  90min 143W(81%FTP) | 通勤 65min 19.1KM 98AHR 52RHR 75HRV Sleep5H4M  [fit](bike_inside/36周_09_02_143W.fit)
+- 2026-09-01: **Zone5**  4x6min 191W(109%FTP) | 通勤 77min 19.3KM 94AHR 48RHR 88HRV Sleep6H6M  [fit](bike_inside/36周_09_01_191W.fit)
+- 2026-09-02: **Zone3**  90min 143W(81%FTP) | 通勤 65min 19.1KM 98AHR 52RHR 75HRV Sleep5H4M  [fit](bike_inside/36周_09_02_143W.fit)
 - 2026-09-03: 通勤 70min 19KM 107AHR 54RHR 66HRV Sleep6H0M
 - 2026-09-04: 通勤 70min 19KM 107AHR 54RHR 81HRV Sleep6H56M
-- 2026-09-05: **4区** 20*2 175W(100%FTP) | 140min 33KM 103AHR 53RHR 71HRV Sleep7H0M [fit](bike_inside/36周_09_05_175W.fit)
-- 2026-09-06: **2区** 240min 116W 50RHR 90HRV Sleep9H22M [fit](bike_inside/36周_09_06_117W.fit)
+- 2026-09-05: **Zone4** 20*2 175W(100%FTP) | 140min 33KM 103AHR 53RHR 71HRV Sleep7H0M [fit](bike_inside/36周_09_05_175W.fit)
+- 2026-09-06: **Zone2** 240min 116W 50RHR 90HRV Sleep9H22M [fit](bike_inside/36周_09_06_117W.fit)
 
 ### 周37: 峰值负荷(2026-09-07至2026-09-13)
 
 - 2026-09-07: 通勤 80min 19KM 97AHR 49RHR 74HRV Sleep5H33M
 - 2026-09-08: 通勤 80min 23KM 114AHR 48RHR 92HRV Sleep5H56M
-- 2026-09-09: **5区** 4x6min 194W(110%FTP) | 通勤 32min 9.53KM 119AHR 49RHR 80HRV Sleep6H10M [fit](bike_inside/37周_09_09_194W.fit)
+- 2026-09-09: **Zone5** 4x6min 194W(110%FTP) | 通勤 32min 9.53KM 119AHR 49RHR 80HRV Sleep6H10M [fit](bike_inside/37周_09_09_194W.fit)
 - 2026-09-10: 通勤 72min 19KM 100AHR 50RHR 85HRV Sleep5H24M
 - 2026-09-11: 通勤 72min 19KM 100AHR 49RHR 80HRV Sleep5H20M
-- 2026-09-12: **4区** 20+17min 175W(100%FTP) | 通勤 54min 12.7KM 102AHR 54RHR 87HRV Sleep5H42M [fit](bike_inside/37周_09_12_172W.fit)
+- 2026-09-12: **Zone4** 20+17min 175W(100%FTP) | 通勤 54min 12.7KM 102AHR 54RHR 87HRV Sleep5H42M [fit](bike_inside/37周_09_12_172W.fit)
 - 2026-09-13: 57RHR 66HRV Sleep8H33M
 
 ### 周38: 减量与CP20测试(2026-09-14至2026-09-20)
 
-- 2026-09-14: **3区** 200min 135W(77%FTP) 150AHR (周日长骑顺延，按实际强度记3区) | 通勤 29min 9KM 134AHR 53RHR 58HRV Sleep4H43M [fit](bike_inside/38周_09_14_135W.fit)
+- 2026-09-14: **Zone3** 200min 135W(77%FTP) 150AHR (周日长骑顺延，按实际强度记Zone3) | 通勤 29min 9KM 134AHR 53RHR 58HRV Sleep4H43M [fit](bike_inside/38周_09_14_135W.fit)
 - 2026-09-15: 通勤 32min 10KM 125AHR 55RHR 51HRV Sleep4H49M
 - 2026-09-16: 通勤 60min 16KM 107AHR 51RHR 77HRV Sleep5H52M
 - 2026-09-17: 通勤 63min 17KM 113AHR 54RHR 87HRV Sleep5H0M
@@ -362,22 +353,22 @@
 
 - 2026-10-05: 路骑 110min 26KM 100AHR 52RHR 75HRV 
 - 2026-10-06: 爬山路骑 56RHR 87HRV [fit](bike_inside/41周_10_06.fit)
-- 2026-10-07: 2区路骑 59RHR 65HRV [fit1](bike_inside/41周_10_07_01.fit) [fit2](bike_inside/41周_10_07_02.fit)
+- 2026-10-07: Zone2路骑 59RHR 65HRV [fit1](bike_inside/41周_10_07_01.fit) [fit2](bike_inside/41周_10_07_02.fit)
 - 2026-10-08: 通勤 46min 11KM 102AHR 49RHR 81HRV Sleep5H32M
 - 2026-10-09: 通勤 66min 17KM 103AHR 52RHR 98HRV Sleep5H24M
 - 2026-10-10: 通勤 62min 16KM 96AHR 51RHR 89HRV Sleep6H17M
-- 2026-10-11: **4区** 10+5min 175W(95%FTP) 53RHR 88HRV Sleep8HM [fit](bike_inside/41周_10_11_175W.fit)
+- 2026-10-11: **Zone4** 10+5min 175W(95%FTP) 53RHR 88HRV Sleep8HM [fit](bike_inside/41周_10_11_175W.fit)
 
 
 ### 周42: 恢复正常台子节奏，先巩固（2026-10-12至2026-10-18）
 
 - 2026-10-12: 通勤 70min 19KM 110AHR 53RHR 81HRV Sleep4H29M
-- 2026-10-13: **4区** 6+6min 194W(106%FTP) | 通勤 34min 18KM 118AHR 55RHR 86HRV Sleep5H45M [fit](bike_inside/42周_10_13_194W.fit)
+- 2026-10-13: **Zone4** 6+6min 194W(106%FTP) | 通勤 34min 18KM 118AHR 55RHR 86HRV Sleep5H45M [fit](bike_inside/42周_10_13_194W.fit)
 - 2026-10-14: 通勤 35min 10KM 117AHR 55RHR 65HRV Sleep5H20M
-- 2026-10-15: **3区** 28+35min 145W | 通勤 31min 10KM 126AHR 52RHR 73HRV Sleep6H0M [fit](bike_inside/42周_10_15_145W.fit)
+- 2026-10-15: **Zone3** 28+35min 145W | 通勤 31min 10KM 126AHR 52RHR 73HRV Sleep6H0M [fit](bike_inside/42周_10_15_145W.fit)
 - 2026-10-16: 通勤 65min 19KM 119AHR 56RHR 60HRV Sleep5H42M
 - 2026-10-17: 通勤 71min 18KM 124AHR 52RHR 83HRV Sleep6H26M
-- 2026-10-18: **4区** 35+15min 167W(91%FTP) 50RHR 87HRV Sleep9H0M [fit](bike_inside/42周_10_18_167W.fit)
+- 2026-10-18: **Zone4** 35+15min 167W(91%FTP) 50RHR 87HRV Sleep9H0M [fit](bike_inside/42周_10_18_167W.fit)
 
 ## 43 – 46周（周期A，2026-10-19至2026-11-15，训练参考FTP183W）
 
@@ -386,84 +377,80 @@
 - 2026-10-19: 通勤 49min 17KM 129AHR 57RHR 64HRV Sleep6H0M
 - 2026-10-20: 通勤 52min 17KM 126AHR 56RHR 84HRV Sleep6H26M
 - 2026-10-21: 通勤 60min 17KM 114AHR 49RHR 84HRV Sleep6H35M
-- 2026-10-22: **5区** 4*6min 194W(106%FTP) | 通勤 60min 17KM 112AHR 52RHR 81HRV Sleep6H7M [fit](bike_inside/43周_10_22_194W.fit)
+- 2026-10-22: **Zone5** 4*6min 194W(106%FTP) | 通勤 60min 17KM 112AHR 52RHR 81HRV Sleep6H7M [fit](bike_inside/43周_10_22_194W.fit)
 - 2026-10-23: 通勤 17KM 53RHR 89HRV Sleep5H26M
 - 2026-10-24: 户外骑行 80KM 56RHR 75HRV Sleep5H52M
-- 2026-10-25: **甜区/4区** 35+15min 169W(92%FTP) | 51RHR 91HRV Sleep8H47M [fit](bike_inside/43周_10_25_169W.fit)
+- 2026-10-25: **Zone4** 35+15min 169W(92%FTP) | 51RHR 91HRV Sleep8H47M [fit](bike_inside/43周_10_25_169W.fit)
 
 
 ### 周44(2026-10-26至2026-11-01)
 
 - 2026-10-26: 58RHR 78.8HRV Sleep5H14M
 - 2026-10-27: 通勤 17KM 54RHR 85HRV Sleep6H23M
-- 2026-10-28: **5区** 4*6min 197W(108%FTP) | 通勤 17KM 51RHR 86.5HRV Sleep6H41M [fit](bike_inside/44周_10_28_197W.fit)
-- 2026-10-29: **2区** 60min 132W(72%FTP) | 通勤 17KM 55RHR 59.3HRV Sleep6H40M  [fit](bike_inside/44周_10_29_132W.fit)
+- 2026-10-28: **Zone5** 4*6min 197W(108%FTP) | 通勤 17KM 51RHR 86.5HRV Sleep6H41M [fit](bike_inside/44周_10_28_197W.fit)
+- 2026-10-29: **Zone2** 60min 132W(72%FTP) | 通勤 17KM 55RHR 59.3HRV Sleep6H40M  [fit](bike_inside/44周_10_29_132W.fit)
 - 2026-10-30: 通勤 17KM 57RHR 69.5HRV Sleep5H53M
-- 2026-10-31: **甜区/4区** 35+15min 171W(93%FTP) | 46RHR 103.9HRV Sleep7H24M [fit](bike_inside/44周_10_31_171W.fit)
-- 2026-11-01: **2区** 180min 119W(65%FTP) | 53RHR 128.8HRV Sleep8H19M [fit](bike_inside/44周_11_01_119W.fit)
+- 2026-10-31: **Zone4** 35+15min 171W(93%FTP) | 46RHR 103.9HRV Sleep7H24M [fit](bike_inside/44周_10_31_171W.fit)
+- 2026-11-01: **Zone2** 180min 119W(65%FTP) | 53RHR 128.8HRV Sleep8H19M [fit](bike_inside/44周_11_01_119W.fit)
 
 ### 周45: 巩固，保持功率(2026-11-02至2026-11-08)
 
 - 2026-11-02: 55RHR 79.4HRV Sleep6H51M
 - 2026-11-03: 55RHR 74.7HRV Sleep7H14M
-- 2026-11-04: **5区** 4*6min 199W(109%FTP)，末组无余力；组间3:59/4:05/7:35（因吃力延长末次恢复，含暂停3:32） | 57RHR 70.5HRV Sleep6H0M [fit](bike_inside/45周_11_04_199W.fit)
-- 2026-11-05: **2区** 60min 132W(71FTP)| 通勤 19KM 55RHR 92HRV Sleep5H49M  [fit](bike_inside/45周_11_05_132W.fit)
+- 2026-11-04: **Zone5** 4*6min 199W(109%FTP)，末组无余力；组间3:59/4:05/7:35（因吃力延长末次恢复，含暂停3:32） | 57RHR 70.5HRV Sleep6H0M [fit](bike_inside/45周_11_04_199W.fit)
+- 2026-11-05: **Zone2** 60min 132W(71FTP)| 通勤 19KM 55RHR 92HRV Sleep5H49M  [fit](bike_inside/45周_11_05_132W.fit)
 - 2026-11-06: 54RHR 69.5HRV Sleep6H29M
-- 2026-11-07: **甜区/4区** 35+15min 173W(94%FTP) |50RHR 77.1HRV Sleep6H19M  [fit](bike_inside/45周_11_07_173W.fit)
-- 2026-11-08: **2区** 60min 119W(65%FTP)，约1小时主观感到疲劳，主动收车 | 52RHR 102.8HRV Sleep8H7M  [fit](bike_inside/45周_11_08_119W.fit)
+- 2026-11-07: **Zone4** 35+15min 173W(94%FTP) |50RHR 77.1HRV Sleep6H19M  [fit](bike_inside/45周_11_07_173W.fit)
+- 2026-11-08: **Zone2** 60min 119W(65%FTP)，约1小时主观感到疲劳，主动收车 | 52RHR 102.8HRV Sleep8H7M  [fit](bike_inside/45周_11_08_119W.fit)
 
 ### 周46: 减量与CP5测试(2026-11-09至2026-11-15)
 
 - 2026-11-09: 通勤 17KM 50RHR 87.4HRV Sleep5H25M
 - 2026-11-10: 通勤 17KM 52RHR 89.4HRV Sleep6H20M
-- 2026-11-11: **5区** 2*6min 199W(109%FTP) | 通勤 17KM 52RHR 103.8HRV Sleep4H52M [fit](bike_inside/46周_11_11_119W.fit)
+- 2026-11-11: **Zone5** 2*6min 199W(109%FTP) | 通勤 17KM 52RHR 103.8HRV Sleep4H52M [fit](bike_inside/46周_11_11_119W.fit)
 - 2026-11-12: 56RHR 65.9HRV Sleep5H52M
 - 2026-11-13: 58RHR 76.4HRV Sleep5H26M
 - 2026-11-14: **CP5** 5min 232W | 47RHR 102HRV Sleep9H22M [fit](bike_inside/46周_11_14_232W.fit)
-- 2026-11-15: 【计划】**2区** 110–120W，默认45–60min。周六测后睡眠正常、腿部轻快，骑到60min仍能轻松聊天才可延至90min。疲劳明显则休息，骑中疲劳加重可提前结束。若CP5延期至当天，以测试替代耐力 | 通勤 KM RHR HRV SleepHM
+- 2026-11-15: **Zone2** 60min 119W | 55RHR 77.5HRV Sleep7H [fit](bike_inside/46周_11_15_119W.fit)
 
 ## 47 – 50周（周期B，2026-11-16至2026-12-13，训练参考FTP183W）
 
-按11月15日讨论采用三周进阶：11月18日4×6min约201W（110%FTP），11月25日4×4min约210W（115%FTP），12月2日视完成质量尝试4×4min约220W（120%FTP）。以183W计算并四舍五入到整数瓦。三堂组间均4min约35–40W轻踩，热身15–20min、放松8–10min。第一周重点验证统一恢复下完整四组；第三周220W须以210W四组可控、末组有余力和24–48h恢复正常为前提。210W已经很吃力时先重复，220W前两组过难可退215W或210W。疲劳持续则延期。
-
-本轮甜区先按2×20min、171W执行，恢复欠佳则169W或167W。第2周引入4分钟组、第3周提高间歇功率时，甜区维持2×20min；若某周间歇重复且恢复充分，再考虑2×22min。周四主段先90min、128–132W，按疲劳缩短或休息。周日先120min、115–125W，间歇升级当周按此时长执行，疲劳则缩短。
-
 ### 周47: 验证4×6分钟完整完成(2026-11-16至2026-11-22)
 
-- 2026-11-16: 【计划】休息，不补测试后的长骑 | 通勤 KM RHR HRV SleepHM
-- 2026-11-17: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-11-18: 【计划】**5区/6分钟间歇** 4×6min 201W(110%FTP)，组间统一4min约35–40W；热身15–20min、放松8–10min。记录各组余力和实际恢复，末组功率踏频稳定、完整骑完作为本次验证重点。明显吃力可退199W，仍需额外恢复则据实记录；测试后仍疲劳则延期 | 通勤 KM RHR HRV SleepHM
-- 2026-11-19: 【计划】**2区** 主段90min 128–132W(70–72%FTP)，按恢复降级 | 通勤 KM RHR HRV SleepHM
+- 2026-11-16: 通勤 19KM 54RHR 68.6HRV Sleep5H47M
+- 2026-11-17: 通勤 19KM 54RHR 82.7HRV Sleep6H1M
+- 2026-11-18: **Zone5** 4×6min 201W(110%FTP)，组间3:59/3:58/4:00；末组无余力，19日腿部无明显疲劳 | 57RHR 81.4HRV Sleep6H24M [fit](bike_inside/47周_11_18_201W.fit)
+- 2026-11-19: 【计划】休息，按本人安排取消本次耐力；必要通勤轻松骑，不补课 | 通勤 KM RHR HRV SleepHM
 - 2026-11-20: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-11-21: 【计划】**甜区/4区** 2×20min 171W，恢复欠佳则169W或167W；组间5min 40–60W。配合本周4×6min验证，甜区先收回时长；未恢复则缩短或轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-11-22: 【计划】**2区** 120min 115–125W(63–68%FTP)，疲劳则60–90min或休息 | 通勤 KM RHR HRV SleepHM
+- 2026-11-21: 【计划】**Zone4** 尝试175–176W，目标35+15min、累计50min，组间5min 40–60W；优先175W，176W仅状态良好时可选。沿用35+5+35+5min课程模板，首组20min检查体感，可控再延至25/30/35min并手动切段；可改25+25或30+20，明显吃力则退173W、缩为2×20或结束，不强凑50min，也不增至35+35。尽量提前结束以保障当晚睡眠 | 通勤 KM RHR HRV SleepHM
+- 2026-11-22: 【计划】**Zone2/LSD** 115–120W，以120min为基础；周六完成可控、睡眠恢复正常且当天轻松，120min时再决定延至150min，150min仍轻松才可至180min。周六末组耗尽余力、睡眠不足或同功率越来越吃力时不延长，必要时60–90min或休息；不补周四训练量 | 通勤 KM RHR HRV SleepHM
 
 ### 周48: 尝试115%的4分钟组(2026-11-23至2026-11-29)
 
 - 2026-11-23: 【计划】休息 | 通勤 KM RHR HRV SleepHM
 - 2026-11-24: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-11-25: 【计划】**5区/4分钟间歇** 4×4min 210W(115%FTP)，组间4min约35–40W；热身15–20min、放松8–10min。按前周完成和恢复复核，201W四个长组明显困难时先以205W尝试；疲劳持续则延期。记录第四组余力，作为第三周加瓦依据 | 通勤 KM RHR HRV SleepHM
-- 2026-11-26: 【计划】**2区** 主段90min 128–132W，恢复好可至137W；疲劳按周期规则降级 | 通勤 KM RHR HRV SleepHM
+- 2026-11-25: 【计划】**Zone5/4分钟间歇** 4×4min 210W(115%FTP)，组间4min约35–40W；热身15–20min、放松8–10min。18日201W四组已完整完成但末组无余力；恢复正常时尝试210W，前两组已近极限或踏频持续下降则退205W，疲劳持续则延期。记录第四组余力，作为第三周加瓦依据 | 通勤 KM RHR HRV SleepHM
+- 2026-11-26: 【计划】**Zone2** 主段90min 128–132W，恢复好可至137W；疲劳按周期规则降级 | 通勤 KM RHR HRV SleepHM
 - 2026-11-27: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-11-28: 【计划】**甜区/4区** 2×20min，沿用上周可控功率（参考171W）；组间5min 40–60W，配合首次4分钟组保持甜区时长 | 通勤 KM RHR HRV SleepHM
-- 2026-11-29: 【计划】**2区** 120min 115–125W；恢复良好且间歇未升级可至150min，不追时长 | 通勤 KM RHR HRV SleepHM
+- 2026-11-28: 【计划】**Zone4** 2×20min，沿用上周可控功率（参考171W）；组间5min 40–60W，配合首次4分钟组保持Zone4时长 | 通勤 KM RHR HRV SleepHM
+- 2026-11-29: 【计划】**Zone2** 120min 115–125W；恢复良好且间歇未升级可至150min，不追时长 | 通勤 KM RHR HRV SleepHM
 
 ### 周49: 按完成质量尝试120%的4分钟组(2026-11-30至2026-12-06)
 
 - 2026-11-30: 【计划】休息 | 通勤 KM RHR HRV SleepHM
 - 2026-12-01: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-12-02: 【计划】**5区/4分钟间歇** 210W四组完整、统一4min恢复、末组仍有余力且24–48h恢复正常时，尝试4×4min 220W(120%FTP)；210W已很吃力则重复210W，此前降档则沿用实际可控功率。组间4min约35–40W。220W前两组明显过难可退215W或210W，持续疲劳则缩短或结束 | 通勤 KM RHR HRV SleepHM
-- 2026-12-03: 【计划】**2区** 主段90min 128–132W，按恢复降级，不追137W上沿 | 通勤 KM RHR HRV SleepHM
+- 2026-12-02: 【计划】**Zone5/4分钟间歇** 210W四组完整、统一4min恢复、末组仍有余力且24–48h恢复正常时，尝试4×4min 220W(120%FTP)；210W已很吃力则重复210W，此前降档则沿用实际可控功率。组间4min约35–40W。220W前两组明显过难可退215W或210W，持续疲劳则缩短或结束 | 通勤 KM RHR HRV SleepHM
+- 2026-12-03: 【计划】**Zone2** 主段90min 128–132W，按恢复降级，不追137W上沿 | 通勤 KM RHR HRV SleepHM
 - 2026-12-04: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
-- 2026-12-05: 【计划】**甜区/4区** 本周间歇加瓦时维持2×20min，沿用上周可控功率（参考171W）；间歇重复且2×20可控、恢复充分，才考虑2×22min；组间5min 40–60W | 通勤 KM RHR HRV SleepHM
-- 2026-12-06: 【计划】**2区** 120min 115–125W，疲劳则60–90min或休息；不顺延到减量周 | 通勤 KM RHR HRV SleepHM
+- 2026-12-05: 【计划】**Zone4** 本周间歇加瓦时维持2×20min，沿用上周可控功率（参考171W）；间歇重复且2×20可控、恢复充分，才考虑2×22min；组间5min 40–60W | 通勤 KM RHR HRV SleepHM
+- 2026-12-06: 【计划】**Zone2** 120min 115–125W，疲劳则60–90min或休息；不顺延到减量周 | 通勤 KM RHR HRV SleepHM
 
 ### 周50: 减量与CP20测试(2026-12-07至2026-12-13)
 
 - 2026-12-07: 【计划】休息，不补长骑 | 通勤 KM RHR HRV SleepHM
 - 2026-12-08: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
 - 2026-12-09: 【计划】**CP20激活** 全堂30–40min，以110–125W轻松骑为主，可选3×30s约200W、组间3min轻松骑；疲劳时省略激活，不做完整间歇课 | 通勤 KM RHR HRV SleepHM
-- 2026-12-10: 【计划】休息，或**2区** 20–30min 110–120W | 通勤 KM RHR HRV SleepHM
+- 2026-12-10: 【计划】休息，或**Zone2** 20–30min 110–120W | 通勤 KM RHR HRV SleepHM
 - 2026-12-11: 【计划】休息，必要通勤轻松骑 | 通勤 KM RHR HRV SleepHM
 - 2026-12-12: 【计划】**ftp测试/CP20** 按可比较的热身和设备设置，连续20min最大可持续输出；根据近期训练确定起步功率，确认设置不限制末段输出，记录实测均功率及×95%估计，不预填结果；恢复欠佳则延期 | 通勤 KM RHR HRV SleepHM
-- 2026-12-13: 【计划】**2区** 45–60min 110–120W，疲劳时休息，不补长骑 | 通勤 KM RHR HRV SleepHM
+- 2026-12-13: 【计划】**Zone2** 45–60min 110–120W，疲劳时休息，不补长骑 | 通勤 KM RHR HRV SleepHM

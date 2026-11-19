@@ -73,6 +73,15 @@ class AlgorithmTests(unittest.TestCase):
                 self.assertEqual(c['readiness'], {'resting_hr_bpm': 51, 'hrv_ms': expected, 'sleep_minutes': 401})
                 self.assertEqual(c['readiness_flags'], [])
 
+    def test_english_zone_labels_preserve_training_kind(self):
+        for zone, label in [(2, 'Zone2'), (3, 'zone 3'), (4, 'ZONE4'), (5, 'Zone5')]:
+            with self.subTest(label=label):
+                text = f'## 47周 (FTP183W)\n- 2026-11-18: **{label}** 4×6min 201W [fit](bike_inside/test.fit)'
+                c = a.md_context('test.fit', text)
+                self.assertEqual(c['zone'], zone)
+                self.assertEqual(c['kind'], 'steady' if zone in (2, 3) else 'interval')
+                self.assertEqual(c['declared_work_durations_s'], [360] * 4)
+
     def test_activation_session_range_not_work_duration(self):
         text = '## 34周 (FTP175W)\n- 2026-08-19: **CP5激活** 25–35min [fit](bike_inside/test.fit)'
         self.assertEqual(a.md_context('test.fit',text)['declared_work_durations_s'],[])
