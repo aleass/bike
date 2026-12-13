@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "recent_context_2026_10_29": {
-    "source": "用户更新的根README实际日志、近期FIT及骑后反馈，最新补入11月15–18日日志、15日耐力与18日间歇FIT，以及19日确认的末组余力和腿部恢复。",
-    "last_updated_local": "2026-11-19",
+    "source": "根README实际日志、近期FIT及本人反馈。最新补入12月9–12日恢复日志及12月12日CP20，比较采用9月22日已归档的完整20分钟。与日志日期分开保留设备时间。",
+    "last_updated_local": "2026-12-13",
     "timezone": "Asia/Shanghai",
     "scope": "以下为近期日志补充，不混入旧迁移的11条manual_activities和28天daily_readiness计数，也不计入FIT索引数量或FIT周负荷；未知值不按0处理。",
     "daily_readiness": [
@@ -36,7 +36,31 @@
       {"date": "2026-11-15", "resting_hr_bpm": 55, "hrv_ms": 77.5, "sleep_minutes": 420},
       {"date": "2026-11-16", "resting_hr_bpm": 54, "hrv_ms": 68.6, "sleep_minutes": 347},
       {"date": "2026-11-17", "resting_hr_bpm": 54, "hrv_ms": 82.7, "sleep_minutes": 361},
-      {"date": "2026-11-18", "resting_hr_bpm": 57, "hrv_ms": 81.4, "sleep_minutes": 384}
+      {"date": "2026-11-18", "resting_hr_bpm": 57, "hrv_ms": 81.4, "sleep_minutes": 384},
+      {"date": "2026-11-19", "resting_hr_bpm": 61, "hrv_ms": 54.6, "sleep_minutes": 362},
+      {"date": "2026-11-20", "resting_hr_bpm": 58, "hrv_ms": 68.3, "sleep_minutes": 326},
+      {"date": "2026-11-21", "resting_hr_bpm": 57, "hrv_ms": 60.7, "sleep_minutes": 465},
+      {"date": "2026-11-22", "resting_hr_bpm": 57, "hrv_ms": 44.9, "sleep_minutes": 456},
+      {"date": "2026-11-23", "resting_hr_bpm": 63, "hrv_ms": 60.1, "sleep_minutes": 382},
+      {"date": "2026-11-24", "resting_hr_bpm": 56, "hrv_ms": 82.5, "sleep_minutes": 278},
+      {"date": "2026-11-25", "resting_hr_bpm": 59, "hrv_ms": 77.2, "sleep_minutes": 381},
+      {"date": "2026-11-26", "resting_hr_bpm": 62, "hrv_ms": 64.2, "sleep_minutes": 361},
+      {"date": "2026-11-27", "resting_hr_bpm": 60, "hrv_ms": 74.9, "sleep_minutes": 386},
+      {"date": "2026-11-28", "resting_hr_bpm": 52, "hrv_ms": 102.2, "sleep_minutes": 604},
+      {"date": "2026-11-29", "resting_hr_bpm": 60, "hrv_ms": 75.3, "sleep_minutes": 475},
+      {"date": "2026-11-30", "resting_hr_bpm": 59, "hrv_ms": 64.8, "sleep_minutes": 257},
+      {"date": "2026-12-01", "resting_hr_bpm": 57, "hrv_ms": 84.4, "sleep_minutes": 340},
+      {"date": "2026-12-02", "resting_hr_bpm": 60, "hrv_ms": 73.6, "sleep_minutes": 361},
+      {"date": "2026-12-03", "resting_hr_bpm": 57, "hrv_ms": 55.7, "sleep_minutes": 341},
+      {"date": "2026-12-04", "resting_hr_bpm": 58, "hrv_ms": 77.1, "sleep_minutes": 425},
+      {"date": "2026-12-05", "resting_hr_bpm": 57, "hrv_ms": 96.1, "sleep_minutes": 337},
+      {"date": "2026-12-06", "resting_hr_bpm": 53, "hrv_ms": 67.7, "sleep_minutes": 487},
+      {"date": "2026-12-07", "resting_hr_bpm": 58, "hrv_ms": 70.9, "sleep_minutes": 310},
+      {"date": "2026-12-08", "resting_hr_bpm": 54, "hrv_ms": 79.8, "sleep_minutes": 432},
+      {"date": "2026-12-09", "resting_hr_bpm": 58, "hrv_ms": 84.5, "sleep_minutes": 396},
+      {"date": "2026-12-10", "resting_hr_bpm": 57, "hrv_ms": 85.8, "sleep_minutes": 361},
+      {"date": "2026-12-11", "resting_hr_bpm": 58, "hrv_ms": 92.3, "sleep_minutes": 397},
+      {"date": "2026-12-12", "resting_hr_bpm": 64, "hrv_ms": 74.9, "sleep_minutes": 485}
     ],
     "manual_activities_without_fit": [
       {"date": "2026-10-19", "kind": "commute", "distance_km": 17, "duration_s": 2940, "avg_hr_bpm_reported": 129},
@@ -56,6 +80,69 @@
       {"date": "2026-11-16", "kind": "commute", "distance_km": 19, "duration_s": null, "avg_hr_bpm_reported": null},
       {"date": "2026-11-17", "kind": "commute", "distance_km": 19, "duration_s": null, "avg_hr_bpm_reported": null}
     ],
+    "review_2026_12_13": {
+      "source": "根README、12月12日新增FIT与9月22日已归档测试。同步时远端无新增提交，本地新增1份FIT与9–12日恢复记录。",
+      "activity": "50周_12_12_198W",
+      "comparison": "按完整1200秒的记录做功复算。9月22日231.159kJ，本次238.156kJ，CP20由192.6325W升至198.4633W，增加5.8308W（3.03%）。按95%折算，估计FTP从183.00W升至188.54W。",
+      "interpretation": "本次前后10分钟分别194.40W、202.53W。第18分钟功率和踏频同步走低，末2分钟均功率202.94W。保留全部有效秒。9月曾记录末段可能受限，两次测试的时段、温度、配速与心率不同，实测差值不能完全归于训练适应。",
+      "readiness": "12月9–12日睡眠6:36、6:01、6:37、8:05。12日RHR64、HRV74.9属于当日日志。12月13日未填恢复数值，9日无激活课FIT，均不推断为零。",
+      "next_steps": "第50周归档保留当时183W参考，下一阶段暂用189W作为训练参考，以固定组间恢复下的输出和体感校准。13日按恢复选择休息或45–60min轻松骑。后续测试仍暂排2027年1月9日CP5及2月6日CP20。"
+    },
+    "review_2026_12_09": {
+      "source": "北京时间12月9日检查本地改动并git pull --ff-only，远端已是最新；只解析新增5日190W与6日115W两份FIT，原120份摘要保持；本人补充主动延长恢复、如厕暂停及当前腿部恢复。",
+      "scope": "索引共122份；补入12月3–8日恢复日志，不补造通勤或9日恢复数值。周49三堂FIT计时5:37:36、估计TSS288.479；周48计时4:58:45、292.717。周总估计负荷接近，周日单课时长和负荷增加。",
+      "intervals": "5日190W工作段8:00/7:59/8:00/8:00，累计31:59、加权190.142W，恢复3:02/4:00/4:00。本人确认后两次主动延长；无暂停、缺失、零功率或零踏频，末组输出稳定。第二组1秒为功率阈值边界差异，不当作主动提前结束；末组余力未知。暂不据此加瓦或预估CP20成绩。",
+      "endurance": "6日115W设备计时4:00:04，均心133.823、温度约25℃；四小时均心129.852/131.675/133.476/140.132，末5min144.937。3:33附近暂停113秒，本人确认如厕。首三小时排除前20min后解耦1.454%，整堂4.580%含暂停且需谨慎使用，不能以低于5%认定无疲劳。",
+      "user_feedback": "190W后两次恢复主动延长；四小时骑行最后半小时略微疲劳，暂停去上厕所；12月9日腿部恢复不错，没有疲劳。未单独报告精神状态、190W末组余力或实际补给。",
+      "load_interpretation": "115W四小时估计TSS158.163，较11月29日120W三小时129.198高约22.4%；瓦数降低不等于减量。四小时超出原计划两小时，保留实际而不补课或自动设为下周期固定目标。温度、功率和时长不同，不把心率差异单独归为训练适应或疲劳。",
+      "readiness": "12月3–8日睡眠5:41/7:05/5:37/8:07/5:10/7:12，平均6:29；9日睡眠、RHR和HRV未知，当前腿部无疲劳来自本人反馈。日志日期不自动等于同日晚训练后测量。",
+      "subsequent_plan": "维持第50周减量和12月12日CP20：9日精神、睡眠和热身正常时30–40min轻松骑，可选3×30s约200W、组间3min；轻松功率异常费力则省略短段、缩短或休息。10日休息或20–30min轻松骑，11日休息或必要轻松通勤，不补完整间歇、甜区或LSD。12日状态正常照常测，疲劳持续则延期；13日45–60min轻松骑或休息。测试段落格式保持。",
+      "pending_user_clarification": ["5日190W末组余力、主动延长恢复时具体腿部或呼吸感受。", "6日实际补糖、饮水及风扇；9日睡眠与精神状态未单独报告。", "11月28日179W第二组结束原因及11月22日日志300min与FIT180min差异仍未确认。"]
+    },
+    "review_2026_12_03": {
+      "source": "北京时间12月3日检查本地改动并git pull --ff-only，远端已是最新；仅解析新增12月2日短间歇FIT，保留原119份摘要和FIT内容。",
+      "scope": "FIT索引共120份；补入11月30日、12月1日和2日恢复日志，不补造通勤、12月3日睡眠或骑后体感。",
+      "filename_correction": "上传49周_11_29_220W.fit按README与FIT内北京时间更正为49周_12_02_220W.fit；仅改名与引用，原始内容哈希保持。",
+      "completion": "两大组各识别13次；逐次末完整30秒窗口均无暂停、缺失或零功率，分别平均221.564和226.290W。多数检测功率段约35秒，相邻起点多数约50秒；大组间恢复125秒，第二大组第7→8次间有40秒手动暂停，不能据此认定标准30/15无额外恢复完成。",
+      "interpretation": "本人确认实际36s/15s为ERG响应补偿、大组恢复误设2min、40秒暂停为因吃力主动休息；本课为额外恢复后完成26次输出，尚不支持加量。少1分钟恢复可能增加难度，但不能排除更长工作段、实际功率略高和近期睡眠的共同影响，不据此认定220W必然过高。",
+      "readiness": "11月30日–12月2日睡眠4:17、5:40、6:01，平均5:19；12月3日恢复未知，2日日志不是当晚训练后指标。",
+      "subsequent_plan": "3、4日休息或必要轻松通勤；5日恢复正常仍试190W的4×8min、组间3min，明显过难185W或3组，未恢复则轻松/休息；6日115–125W最多120min，疲劳缩短。下一次常规短间歇先保留36秒220W/15秒110W、13次×2大组，将大组恢复改回3分钟；仍需额外暂停或踏频难维持则210–215W或结束。暂不加瓦、加组或延时；12月7–13日减量和12日CP20保持。",
+      "pending_user_clarification": [
+        "2日结束余力与3日腿部及精神状态、睡眠。",
+        "是否手动切段、记录外热身、实际风扇与补给仍未知。",
+        "28日179W第二组提前结束原因及29日长骑体感仍未补充，不覆盖此前未知。"
+      ],
+      "user_feedback_2026_12_03": "实际36s/15s，为ERG响应预留时间；大组间2分钟是误设，40秒手动暂停是为了休息。本人认为恢复少1分钟可能是原因，未断言因果。"
+    },
+    "review_2026_11_30": {
+      "source": "北京时间11月30日先检查本地改动并git pull --ff-only，远端已是最新；新增本地28、29日FIT，仅归档这两份，原117份摘要不重算。",
+      "scope": "FIT索引共119份；周48三堂FIT设备计时合计4:58:45，估计功率TSS292.717，未报告通勤不按零处理。",
+      "completion": "28日179W实测35:06+6:05，累计41:11，组间4:59，工作段完整；未完成原50分钟结构，但不能在原因未知时认定体能失败。29日120W实测3:00:04，均心131.911，去掉前20分钟后功率/心率解耦3.511%，全程无暂停、缺失、零功率或零踏频。",
+      "comparison_limits": "28日第一段相较21日175W的35分钟功率与心率均提高，温度也由18℃升至21℃；第二段只有6分钟，不与此前15分钟的均心直接比较。29日相比22日同功率三小时均心降低，但时段、温度、补给和恢复不同，不能据此推算FTP或VO2max变化。",
+      "readiness": "26–29日已报睡眠为6:01、6:26、10:04、7:55；30日睡眠、RHR、HRV及腿部体感未知，日志日期不自动解释为当晚训练后的测量。",
+      "authorized_plan_change": "用户明确要求在本周即11月30日–12月6日执行30/15＋4×8＋LSD，不再等待12月12日测试后。本周只安排三堂台训；12月2日先2大组13×30/15，工作220W、短恢复110W、大组间3min；12月5日4×8min先190W、组间3min；12月6日120min 115–125W。原210W六组4min及35+15甜区被替代，周四休息，不叠加新跑量。",
+      "intensity_semantics": "220W约为183W参考的120.2%，190W为103.8%。固定190W且可控完成定位为阈值附近长间歇，不称为已验证的整课最高可持续强度；FTP百分比不证明实际生理强度域。两堂新课有降档/减组规则，减量周和12月12日CP20保持。",
+      "pending_user_clarification": ["28日第二组约6分钟结束的原因，以及29日三小时骑后和30日腿部体感。", "两次实际补给、风扇及记录外热身放松未知；22日300min与FIT180min的既有差异仍待确认。"]
+    },
+    "review_2026_11_26": {
+      "source": "北京时间11月26日检查本地改动并git pull --ff-only，远端已是最新；仅解析新增的25日210W FIT，保留原116份摘要。",
+      "scope": "FIT索引共117份；新增24、25日恢复日志，未提供的26日RHR、HRV、睡眠及通勤不补造。",
+      "completion": "25日23:01:00–23:58:18，设备计时57:19；六个工作段4:12、4:11、4:12、4:11、4:10、4:11，累计25:07、加权210.714W；五次组间恢复3:59、3:58、3:59、4:00、3:59。工作内无缺失、暂停、零功率或零踏频，后两组输出未衰减。",
+      "user_feedback": "本人26日确认末组结束没有余力，今天腿部、精神状态与平常区别不大；未分别报告第5、6组腿部和心肺用力，不代填数字RPE。",
+      "interpretation": "210W六组在固定恢复下完整完成，已经是本人目前有挑战的有效处方；末组无余力支持先重复，不自动加瓦。次日体感正常支持按恢复继续安排，不等同24–48小时恢复已全部验证。",
+      "comparison_limits": "相对18日201W四组6分钟，本次工作均功率高约9.4W，但单组缩短、总组间恢复从11:57增加到19:55、恢复功率更低、温度由19降至17–18℃。不能由较低心率推断VO2max或FTP提高，也不能把累计高功率时间当作实测最大摄氧时间。",
+      "sleep_context": "23–25日已报睡眠6:22、4:38、6:21，平均5:47；25日日志59RHR、77.2HRV不当作26日骑后指标。26日睡眠及午睡是否计入未知。",
+      "subsequent_plan": "26日先60min 128–132W，睡眠和热身正常且仍轻松才至90min，疲劳则降为110–120W、缩短或休息；28日恢复正常巩固175W的35+15；29日以120min 115–125W为基础。12月2日优先重复210W每组4min、目标6组，组间4min；恢复欠佳先4–5组或取消，不加瓦不加第7组。12月12日CP20不变。",
+      "pending_user_clarification": ["记录外热身、放松及26日实际睡眠未知。", "22日日志300min与FIT180min的差异、实际补给及风扇仍未确认。"]
+    },
+    "review_2026_11_24": {
+      "source": "北京时间11月24日先检查本地改动并git pull --ff-only，远端已是最新；解析本地新增的21日175W与22日120W两份FIT，保留原114份摘要。",
+      "scope": "FIT索引共116份。周47三堂台训设备计时合计5:00:12、估计功率TSS290.733；不含16、17日各19km通勤，也不把其余无通勤记录的日期当作零通勤。",
+      "readiness_interpretation": "19–23日RHR为61、58、57、57、63；23日高于9–18日已记录10天的中位数54、均值53.5。22日HRV44.9属于22日日志，不能归为当晚23:05才开始的LSD所导致；具体测量和睡眠时段未知，24日未提供数值。不能仅凭HRV或RHR诊断过度训练。",
+      "user_feedback_2026_11_24": "175W第一组腿部6成、心肺8成，第二组心肺6成、腿部7成；120W总体还可以，比起之前1小时舒服多了。保留本人用语，不自动换算为标准RPE或最大心率百分比。",
+      "pending_user_clarification": ["README的22日300min与FIT180min不符：是笔误还是另有未记录骑行。", "24日腿部与精神恢复，以及22日实际补给和风扇情况。"],
+      "provisional_plan": "24日休息；25日只有睡眠、体感和热身恢复正常才尝试4×4min 210W，前两组明显过难退205W；仍疲劳则延期或取消，不靠降低几瓦硬完成。周四按恢复缩短耐力；周六先巩固175W，不继续加瓦。"
+    },
     "review_2026_11_19": {
       "source": "北京时间11月19日检查本地改动并执行git pull --ff-only，远端已是最新；保留用户README未提交修改。",
       "activities": [
@@ -73,7 +160,7 @@
         "principle": "本人追问为何不保持35+15后，复核已完成173W的50min基础，保留50min结构进行小幅加瓦；2×20为状态欠佳时的缩短选项。周日第三小时为恢复良好时的可选上限，不补周四被取消的训练。"
       }
     },
-    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。既有Sleep字段是否包含午睡未确认，不把漏报午睡当0，也不重复相加。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10仍有效；29日的数字评分已被用户明确纠正，当前体感为轻松、比通勤略吃力，骑后和次日无疲劳，不代填新的数字RPE。恢复指标已补至11月18日，具体采集时间与HRV指标类型未确认，不归因为同日晚训练的结果。31日甜区末段RPE7–8、1日补给和2日无疲劳已记录在对应annotations。4日间歇末组腿部及呼吸均吃力、结束无余力，5日腿部无明显疲劳；该反馈在5日晚耐力课之前，不回填为耐力课后体感。5日晚耐力的主观用力及6日腿部体感未知。29日谈话舒适度、25日主观用力、28日具体余力、未确认课程的记录外热身放松和风扇仍未知。"]
+    "limitations": ["25日FIT实际从26日00:07开始，保留日志归属；睡眠日期与跨夜课程的前后关系尚未确认。既有Sleep字段是否包含午睡未确认，不把漏报午睡当0，也不重复相加。", "用户确认24日路骑有FIT，但本地尚未提供；体感约2区、爬升200多米为用户描述，不等同实测功率分区或精确爬升。暂不估算时长与TSS，按路骑周规则复盘实际负荷，不补原台子课。", "28日末组RPE9/10仍有效；29日的数字评分已被用户明确纠正，当前体感为轻松、比通勤略吃力，骑后和次日无疲劳，不代填新的数字RPE。恢复指标已补至12月12日，12月13日数值未知，具体采集时间与HRV指标类型未确认，不归因为同日晚训练的结果。31日甜区末段RPE7–8、1日补给和2日无疲劳已记录在对应annotations。4日间歇末组腿部及呼吸均吃力、结束无余力，5日腿部无明显疲劳；该反馈在5日晚耐力课之前，不回填为耐力课后体感。5日晚耐力的主观用力及6日腿部体感未知。29日谈话舒适度、25日主观用力、28日具体余力、未确认课程的记录外热身放松和风扇仍未知。"]
   },
   "holiday_context_2026_10_08": {
     "source": "用户在北京时间2026-10-08凌晨确认",
@@ -90,6 +177,1183 @@
     "scope": "无FIT的两次路骑参与人工负荷复盘，但不混入索引FIT合计；风、跟车片段、胎压路面及补给仍未测定。"
   },
   "annotations": {
+    "50周_12_12_198W.fit": {
+      "source": "根README第50周12月12日ftp测试和同日室内FIT，按北京时间记录。",
+      "declared_work_durations_s": [1200],
+      "declaration_semantics": "日志20分钟198W为本人记录的CP20取整值。FTP按未取整20分钟均功率乘0.95后取整。历史训练参考沿用所属周期183W。",
+      "cp20_review_2026_12_13": {
+        "best_window_s": [6, 1206],
+        "window_definition": "从首条记录起的左闭右开秒区间，按功率完整且无计时暂停的连续1200秒取最高平均值。分段按测试起点对齐，均值包含全部有效功率。",
+        "current_work_j": 238156,
+        "previous_activity_id": "39周_09_22_193W",
+        "previous_work_j": 231159,
+        "cp20_change_w": 5.831,
+        "cp20_change_pct": 3.027,
+        "ftp_estimation_factor": 0.95,
+        "estimated_ftp_w": 188.54,
+        "suggested_ftp_w": 189,
+        "reference_body_mass_kg": 53.5,
+        "body_mass_source": "沿用README体重，未获得测试日称重。",
+        "pacing_columns": ["test_start_s", "test_end_s_exclusive", "avg_power_w", "avg_hr_bpm", "avg_cadence_rpm"],
+        "pacing": [[0, 600, 194.402, 175.292, 96.868], [600, 1020, 205.650, 191.419, 96.671], [1020, 1080, 179.817, 193.883, 69.667], [1080, 1200, 202.942, 194.142, 76.125]],
+        "hr_ge_190_s": 475,
+        "hr_at_200_s": 4
+      },
+      "notes": [
+        "北京时间18:38:25–18:58:24共1200个1Hz样本。开头计时暂停[0,5)与缺失[1,6)均在测试之前。测试段功率、心率及踏频完整，无暂停、零功率或零踏频。",
+        "第18分钟最后20秒均功率147.65W、踏频58.95rpm、心率193.6。末一分钟206.38W。降功率时记录连续，不能据此判断主观原因，未剔除或替换低功率。",
+        "均心183.751、记录峰值200、均踏频93.365rpm、设备温度17℃。心率峰值为本次记录，未据此改动心率分区。文件仅覆盖测试附近，未包含完整热身和放松。"
+      ]
+    },
+    "49周_12_05_190W.fit": {
+      "source": "2026-12-09更新的根README实际日志、12月5日FIT及本人反馈：后两次组间恢复主动延长。",
+      "declared_work_durations_s": [
+        480,
+        480,
+        480,
+        480
+      ],
+      "declaration_semantics": "README 4*(8+3min)表示四组8分钟工作及名义3分钟恢复，明确工作声明为480秒×4，避免基础解析将3min误当工作时长；实测恢复3:02/4:00/4:00，声明不替代实测。",
+      "user_feedback_2026_12_09": {
+        "recovery_extension_reported": "主动延长",
+        "recovery_extension_details": "本人确认后两次恢复主动延长；未分别说明腿部或呼吸限制。",
+        "last_set_reserve": null,
+        "rpe_numeric": null
+      },
+      "notes": [
+        "北京时间12月5日23:49:51至6日00:48:45，设备计时58:55，无计时暂停、缺失、零功率或零踏频。按5日日志归档。",
+        "工作边界[601,1081)、[1263,1742)、[1982,2462)、[2702,3182)，时长8:00、7:59、8:00、8:00，合计31:59、加权190.142W；第二组阈值检测边界少1秒，前接1秒77W、完整480秒窗口189.817W，无记录丢失，不当作主动提前停止。",
+        "四组均功率190.283/190.052/190.117/190.115W，均心159.110/165.526/167.819/170.396，末1min心率168.817/175.883/177.817/181.217，均踏频95.119/93.340/91.685/89.675rpm。末组末1min仍190.833W、89.583rpm，未见末段掉功率。",
+        "三次恢复182/240/240秒、约49.973/49.888/49.946W；本人确认后两次主动延长。记录为延长恢复后完成约四组8分钟，不认定已在统一3min恢复下完成，也不据此直接加瓦或推算新FTP。",
+        "工作段设备温度25℃；记录内热身10:01、83.438W，放松5:53。记录外热身、末组余力及实际补给未知。次次力竭不是进阶必要条件，下一周期先固定恢复与完成质量。"
+      ]
+    },
+    "49周_12_06_115W.fit": {
+      "source": "2026-12-09更新的根README实际日志、12月6日FIT及本人反馈：末半小时略疲劳，暂停为如厕，9日腿部恢复不错、无疲劳。",
+      "declared_work_durations_s": [
+        14400
+      ],
+      "declaration_semantics": "README 240min声明四小时，FIT设备计时14404秒；保留实际4:00:04，不把多出4秒当作主动延时。与原计划最多120min的差异在复盘说明。",
+      "user_feedback_2026_12_09": {
+        "last_half_hour_reported": "略微疲劳",
+        "pause_reason_reported": "去上厕所了",
+        "current_legs_reported": "腿部恢复不错，没有疲劳",
+        "mental_state_separately_reported": null,
+        "fueling": null,
+        "fluid_intake": null,
+        "fan": null,
+        "rpe_numeric": null
+      },
+      "review_2026_12_09": {
+        "method": "Use original 1-second wall-clock grid, no interpolation. Full-hour blocks anchored at recording start. Additional decoupling windows exclude first1200 seconds and use equal wall-clock halves; full-recording result retains the toilet pause and is caution flagged. Partial final117-second block is not a fifth hour.",
+        "fit_sha256": "d559040e039c40fe2d14ab8766ba07cd66c59148e60681f854038c7819b65200",
+        "first3h_metrics": {
+          "span_s": 10800,
+          "recorded_s": 10800,
+          "missing_record_s": 0,
+          "valid_power_s": 10800,
+          "valid_hr_s": 10800,
+          "valid_cadence_s": 10800,
+          "timer_paused_s": 0,
+          "avg_power_w": 115.051,
+          "np_w": 115.09,
+          "np_valid_30s_windows": 10771,
+          "vi": 1.0,
+          "power_p05_w": 107.0,
+          "power_p95_w": 123.0,
+          "max_power_w": 153.0,
+          "avg_hr_bpm": 131.668,
+          "max_hr_bpm": 144.0,
+          "raw_avg_hr_bpm": 131.668,
+          "raw_max_hr_bpm": 144.0,
+          "avg_cadence_rpm": 84.596,
+          "cadence_p05_rpm": 81.0,
+          "avg_nonzero_cadence_rpm": 84.596,
+          "zero_power_s": 0,
+          "zero_cadence_s": 0,
+          "observed_work_kj": 1242.548,
+          "avg_device_temperature_c": 24.979,
+          "avg_power_pct_ftp": 62.869
+        },
+        "first3h_after20": {
+          "start_s": 1200,
+          "end_s_exclusive": 10800,
+          "result": {
+            "first": {
+              "span_s": 4800,
+              "recorded_s": 4800,
+              "valid_power_s": 4800,
+              "valid_hr_s": 4800,
+              "avg_power_w": 115.056,
+              "avg_hr_bpm": 131.021,
+              "max_hr_bpm": 139.0,
+              "avg_cadence_rpm": 85.0,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "second": {
+              "span_s": 4800,
+              "recorded_s": 4800,
+              "valid_power_s": 4800,
+              "valid_hr_s": 4800,
+              "avg_power_w": 115.133,
+              "avg_hr_bpm": 133.016,
+              "max_hr_bpm": 144.0,
+              "avg_cadence_rpm": 83.83,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "middle_sample_omitted": 0,
+            "paired_power_hr_coverage_pct": 100.0,
+            "has_timer_pause": false,
+            "quality_caution": false,
+            "decoupling_pct": 1.454,
+            "hr_change_bpm": 1.995,
+            "power_change_pct": 0.067
+          }
+        },
+        "before_pause_after20": {
+          "start_s": 1200,
+          "end_s_exclusive": 12779,
+          "result": {
+            "first": {
+              "span_s": 5789,
+              "recorded_s": 5789,
+              "valid_power_s": 5789,
+              "valid_hr_s": 5789,
+              "avg_power_w": 115.064,
+              "avg_hr_bpm": 131.079,
+              "max_hr_bpm": 141.0,
+              "avg_cadence_rpm": 85.074,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "second": {
+              "span_s": 5789,
+              "recorded_s": 5789,
+              "valid_power_s": 5789,
+              "valid_hr_s": 5789,
+              "avg_power_w": 115.087,
+              "avg_hr_bpm": 135.443,
+              "max_hr_bpm": 148.0,
+              "avg_cadence_rpm": 83.216,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "middle_sample_omitted": 1,
+            "paired_power_hr_coverage_pct": 100.0,
+            "has_timer_pause": false,
+            "quality_caution": false,
+            "decoupling_pct": 3.308,
+            "hr_change_bpm": 4.364,
+            "power_change_pct": 0.02
+          }
+        },
+        "full_recording_after20": {
+          "start_s": 1200,
+          "end_s_exclusive": 14517,
+          "result": {
+            "first": {
+              "span_s": 6658,
+              "recorded_s": 6658,
+              "valid_power_s": 6658,
+              "valid_hr_s": 6658,
+              "avg_power_w": 115.07,
+              "avg_hr_bpm": 131.321,
+              "max_hr_bpm": 141.0,
+              "avg_cadence_rpm": 85.108,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "second": {
+              "span_s": 6658,
+              "recorded_s": 6545,
+              "valid_power_s": 6545,
+              "valid_hr_s": 6545,
+              "avg_power_w": 115.022,
+              "avg_hr_bpm": 137.278,
+              "max_hr_bpm": 150.0,
+              "avg_cadence_rpm": 82.982,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "middle_sample_omitted": 1,
+            "paired_power_hr_coverage_pct": 99.151,
+            "has_timer_pause": true,
+            "quality_caution": true,
+            "decoupling_pct": 4.58,
+            "hr_change_bpm": 5.957,
+            "power_change_pct": -0.042
+          }
+        }
+      },
+      "notes": [
+        "北京时间12月6日19:55:17–23:57:13，设备计时4:00:04，墙钟首末间隔4:01:56；时间轴样本跨度14517秒。距前堂190W结束约19小时6分32秒。",
+        "整堂115.018W、NP115.057W、均心133.823、最高150、踏频84.220rpm、设备温度24.984℃。记录到的样本无零功率或零踏频；有113秒计时暂停及113秒缺失，不将缺失当作零或重复累加。",
+        "暂停事件[12779,12892)秒，记录缺失[12780,12893)，北京时间23:28:16–23:30:09；本人确认如厕，不误判为因体力不足停车。暂停仍会影响前后生理响应，不因如厕就忽略数据口径。",
+        "四个整墙钟小时均功率114.988/115.024/115.139/114.912W，均心129.852/131.675/133.476/140.132，踏频85.176/85.337/83.274/83.062rpm；第四小时含113秒缺失，指标按有效记录计算，末尾117秒另列部分块。末5min114.927W、心率144.937。",
+        "排除前20min后，首三小时解耦1.454%（无暂停），暂停前约3:33的解耦3.308%，整堂解耦4.580%（含暂停，quality_caution=true）。不同窗口不直接混比，不以小于5%判断完全恢复或训练无代价。",
+        "相比11月29日120W三小时，本次功率低5W但多一小时；同一183W参考下估计功率TSS158.163，对129.198约高22.4%。设备温度约25℃对22.1℃、时长和功率不同，不由心率直接推断能力变化；实际补给与风扇未知。",
+        "本人确认最后半小时略疲劳，12月9日腿部恢复不错且无疲劳，为继续减量与暂定CP20提供正面反馈，不倒填6日刚下车或7日的恢复状态。4小时超出原计划2小时，不作为下周期固定时长或本周补课依据。"
+      ]
+    },
+    "49周_12_02_220W.fit": {
+      "original_uploaded_filename": "49周_11_29_220W.fit",
+      "filename_correction": "README日期与FIT UTC+8均为2026-12-02，改名为49周_12_02_220W.fit；仅改名，保留原始FIT内容和220W目标标签，实测功率另存。",
+      "source": "2026-12-03根README、FIT及本人补充；已确认36s/15s为ERG延迟补偿，大组恢复误设2min，40秒暂停为因吃力主动休息。结束余力与次日体感未知。",
+      "declared_work_durations_s": [
+        468,
+        468
+      ],
+      "declaration_semantics": "本人确认实际设置13×36s/15s、两大组，每组设定累计工作468秒，非连续468秒；原计划30/15另存于prescribed_structure。设置时长、FIT检测时长和固定末30秒分析窗口分别保存。",
+      "prescribed_structure": {
+        "set_count": 2,
+        "repeats_per_set": 13,
+        "work_s": 30,
+        "short_recovery_s": 15,
+        "work_w": 220,
+        "short_recovery_w": 110,
+        "between_sets_s": 180,
+        "between_sets_w_range": [
+          40,
+          60
+        ],
+        "source": "11月30日既定计划；并非FIT证实的实际课程设置"
+      },
+      "user_feedback": {
+        "actual_course_settings": {
+          "mode": "ERG",
+          "work_s": 36,
+          "short_recovery_s": 15,
+          "between_sets_s": 120,
+          "work_duration_reason_reported": "ERG启动需要时间，为保证30秒以上有效输出，主动将工作段设为36秒。",
+          "between_sets_reason_reported": "恢复2分钟设置错了，原计划3分钟。",
+          "reported_date_local": "2026-12-03"
+        },
+        "manual_step_switching": null,
+        "pause_reason": "因吃力主动休息",
+        "last_set_reserve": null,
+        "next_day_legs_and_mental_state": null,
+        "external_warmup": null,
+        "fan": null,
+        "fueling": null,
+        "pause_cause_hypothesis_reported": "本人认为大组间恢复误设2分钟可能导致第二大组需要额外休息；保留为可能解释，未证实因果。"
+      },
+      "microinterval_review": {
+        "review_date_local": "2026-12-03",
+        "fit_sha256": "e989693083c4cb87e16af1a6b1ef836e1680522ad122f9678e44941265ddb79a",
+        "method": "Use unchanged archive_recent_fit.detect_work at 0.78×220W with 9-second median and ≤5-second bridging. Group chronological bouts 1–13 and 14–26. Compare the final complete 30 seconds of each detected bout, not its best 30 seconds. Preserve both variable detected boundaries and fixed windows. No concatenated NP, interpolation or missing-value replacement. These are analysis boundaries, not exact programmed steps.",
+        "extractor_sha256": "78a59827f2eb6554594b7bdabf1fd8c4f4af969eb14598ae342495c7509abb5a",
+        "sets": [
+          {
+            "set": 1,
+            "start_s": 601,
+            "end_s_exclusive": 1236,
+            "envelope_metrics": {
+              "span_s": 635,
+              "recorded_s": 635,
+              "missing_record_s": 0,
+              "valid_power_s": 635,
+              "valid_hr_s": 635,
+              "valid_cadence_s": 635,
+              "timer_paused_s": 0,
+              "avg_power_w": 188.627,
+              "np_w": 191.418,
+              "np_valid_30s_windows": 606,
+              "vi": 1.015,
+              "power_p05_w": 49.7,
+              "power_p95_w": 245.0,
+              "max_power_w": 335.0,
+              "avg_hr_bpm": 169.831,
+              "max_hr_bpm": 184.0,
+              "raw_avg_hr_bpm": 169.831,
+              "raw_max_hr_bpm": 184.0,
+              "avg_cadence_rpm": 99.301,
+              "cadence_p05_rpm": 63.7,
+              "avg_nonzero_cadence_rpm": 99.301,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0,
+              "observed_work_kj": 119.778,
+              "avg_device_temperature_c": 24.0,
+              "avg_power_pct_ftp": 103.075
+            },
+            "observed_bout_metrics": {
+              "work_span_s": 470,
+              "observed_work_kj": 104.763,
+              "valid_power_s": 470,
+              "avg_power_w": 222.9,
+              "valid_hr_s": 470,
+              "avg_hr_bpm": 169.543,
+              "valid_cadence_s": 470,
+              "avg_cadence_rpm": 104.047,
+              "max_hr_bpm": 184.0
+            },
+            "fixed30_metrics": {
+              "work_span_s": 390,
+              "observed_work_kj": 86.41,
+              "valid_power_s": 390,
+              "avg_power_w": 221.564,
+              "valid_hr_s": 390,
+              "avg_hr_bpm": 169.987,
+              "valid_cadence_s": 390,
+              "avg_cadence_rpm": 106.256,
+              "max_hr_bpm": 184.0
+            },
+            "recovery_window_metrics": {
+              "work_span_s": 165,
+              "observed_work_kj": 15.015,
+              "valid_power_s": 165,
+              "avg_power_w": 91.0,
+              "valid_hr_s": 165,
+              "avg_hr_bpm": 170.655,
+              "valid_cadence_s": 165,
+              "avg_cadence_rpm": 85.782,
+              "max_hr_bpm": 182.0
+            },
+            "median_start_to_start_s": 50.0,
+            "fixed30_windows": [
+              {
+                "repeat": 1,
+                "detected_start_s": 601,
+                "detected_end_s_exclusive": 635,
+                "detected_span_s": 34,
+                "comparison_start_s": 605,
+                "comparison_end_s_exclusive": 635,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 219.533,
+                  "avg_hr_bpm": 140.7,
+                  "max_hr_bpm": 150.0,
+                  "avg_cadence_rpm": 113.233,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 146.8
+              },
+              {
+                "repeat": 2,
+                "detected_start_s": 651,
+                "detected_end_s_exclusive": 686,
+                "detected_span_s": 35,
+                "comparison_start_s": 656,
+                "comparison_end_s_exclusive": 686,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 222.433,
+                  "avg_hr_bpm": 161.067,
+                  "max_hr_bpm": 166.0,
+                  "avg_cadence_rpm": 109.0,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 165.2
+              },
+              {
+                "repeat": 3,
+                "detected_start_s": 701,
+                "detected_end_s_exclusive": 736,
+                "detected_span_s": 35,
+                "comparison_start_s": 706,
+                "comparison_end_s_exclusive": 736,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 222.433,
+                  "avg_hr_bpm": 163.2,
+                  "max_hr_bpm": 165.0,
+                  "avg_cadence_rpm": 110.9,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 164.0
+              },
+              {
+                "repeat": 4,
+                "detected_start_s": 751,
+                "detected_end_s_exclusive": 786,
+                "detected_span_s": 35,
+                "comparison_start_s": 756,
+                "comparison_end_s_exclusive": 786,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 220.5,
+                  "avg_hr_bpm": 164.667,
+                  "max_hr_bpm": 167.0,
+                  "avg_cadence_rpm": 109.467,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 166.9
+              },
+              {
+                "repeat": 5,
+                "detected_start_s": 801,
+                "detected_end_s_exclusive": 836,
+                "detected_span_s": 35,
+                "comparison_start_s": 806,
+                "comparison_end_s_exclusive": 836,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 223.1,
+                  "avg_hr_bpm": 168.133,
+                  "max_hr_bpm": 171.0,
+                  "avg_cadence_rpm": 106.167,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 170.7
+              },
+              {
+                "repeat": 6,
+                "detected_start_s": 851,
+                "detected_end_s_exclusive": 887,
+                "detected_span_s": 36,
+                "comparison_start_s": 857,
+                "comparison_end_s_exclusive": 887,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 219.167,
+                  "avg_hr_bpm": 171.7,
+                  "max_hr_bpm": 175.0,
+                  "avg_cadence_rpm": 107.467,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 172.8
+              },
+              {
+                "repeat": 7,
+                "detected_start_s": 901,
+                "detected_end_s_exclusive": 936,
+                "detected_span_s": 35,
+                "comparison_start_s": 906,
+                "comparison_end_s_exclusive": 936,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 220.933,
+                  "avg_hr_bpm": 172.9,
+                  "max_hr_bpm": 176.0,
+                  "avg_cadence_rpm": 106.567,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 175.7
+              },
+              {
+                "repeat": 8,
+                "detected_start_s": 951,
+                "detected_end_s_exclusive": 987,
+                "detected_span_s": 36,
+                "comparison_start_s": 957,
+                "comparison_end_s_exclusive": 987,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 222.2,
+                  "avg_hr_bpm": 174.5,
+                  "max_hr_bpm": 179.0,
+                  "avg_cadence_rpm": 104.5,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 177.1
+              },
+              {
+                "repeat": 9,
+                "detected_start_s": 994,
+                "detected_end_s_exclusive": 1036,
+                "detected_span_s": 42,
+                "comparison_start_s": 1006,
+                "comparison_end_s_exclusive": 1036,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 215.767,
+                  "avg_hr_bpm": 175.733,
+                  "max_hr_bpm": 179.0,
+                  "avg_cadence_rpm": 104.4,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 176.8
+              },
+              {
+                "repeat": 10,
+                "detected_start_s": 1049,
+                "detected_end_s_exclusive": 1086,
+                "detected_span_s": 37,
+                "comparison_start_s": 1056,
+                "comparison_end_s_exclusive": 1086,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 218.9,
+                  "avg_hr_bpm": 178.733,
+                  "max_hr_bpm": 182.0,
+                  "avg_cadence_rpm": 105.733,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 181.0
+              },
+              {
+                "repeat": 11,
+                "detected_start_s": 1098,
+                "detected_end_s_exclusive": 1136,
+                "detected_span_s": 38,
+                "comparison_start_s": 1106,
+                "comparison_end_s_exclusive": 1136,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 222.633,
+                  "avg_hr_bpm": 178.7,
+                  "max_hr_bpm": 183.0,
+                  "avg_cadence_rpm": 101.967,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 181.4
+              },
+              {
+                "repeat": 12,
+                "detected_start_s": 1150,
+                "detected_end_s_exclusive": 1186,
+                "detected_span_s": 36,
+                "comparison_start_s": 1156,
+                "comparison_end_s_exclusive": 1186,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 225.4,
+                  "avg_hr_bpm": 178.733,
+                  "max_hr_bpm": 182.0,
+                  "avg_cadence_rpm": 101.3,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 181.1
+              },
+              {
+                "repeat": 13,
+                "detected_start_s": 1200,
+                "detected_end_s_exclusive": 1236,
+                "detected_span_s": 36,
+                "comparison_start_s": 1206,
+                "comparison_end_s_exclusive": 1236,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 227.333,
+                  "avg_hr_bpm": 181.067,
+                  "max_hr_bpm": 184.0,
+                  "avg_cadence_rpm": 100.633,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 182.4
+              }
+            ]
+          },
+          {
+            "set": 2,
+            "start_s": 1361,
+            "end_s_exclusive": 2031,
+            "envelope_metrics": {
+              "span_s": 670,
+              "recorded_s": 630,
+              "missing_record_s": 40,
+              "valid_power_s": 630,
+              "valid_hr_s": 630,
+              "valid_cadence_s": 630,
+              "timer_paused_s": 40,
+              "avg_power_w": 185.054,
+              "np_w": 191.399,
+              "np_valid_30s_windows": 571,
+              "vi": 1.034,
+              "power_p05_w": 23.45,
+              "power_p95_w": 248.0,
+              "max_power_w": 314.0,
+              "avg_hr_bpm": 175.26,
+              "max_hr_bpm": 188.0,
+              "raw_avg_hr_bpm": 175.26,
+              "raw_max_hr_bpm": 188.0,
+              "avg_cadence_rpm": 87.357,
+              "cadence_p05_rpm": 45.0,
+              "avg_nonzero_cadence_rpm": 87.357,
+              "zero_power_s": 3,
+              "zero_cadence_s": 0,
+              "observed_work_kj": 116.584,
+              "avg_device_temperature_c": 24.0,
+              "avg_power_pct_ftp": 101.122
+            },
+            "observed_bout_metrics": {
+              "work_span_s": 470,
+              "observed_work_kj": 106.521,
+              "valid_power_s": 470,
+              "avg_power_w": 226.64,
+              "valid_hr_s": 470,
+              "avg_hr_bpm": 174.304,
+              "valid_cadence_s": 470,
+              "avg_cadence_rpm": 92.551,
+              "max_hr_bpm": 187.0
+            },
+            "fixed30_metrics": {
+              "work_span_s": 390,
+              "observed_work_kj": 88.253,
+              "valid_power_s": 390,
+              "avg_power_w": 226.29,
+              "valid_hr_s": 390,
+              "avg_hr_bpm": 174.641,
+              "valid_cadence_s": 390,
+              "avg_cadence_rpm": 96.451,
+              "max_hr_bpm": 187.0
+            },
+            "recovery_window_metrics": {
+              "work_span_s": 200,
+              "observed_work_kj": 10.063,
+              "valid_power_s": 160,
+              "avg_power_w": 62.894,
+              "valid_hr_s": 160,
+              "avg_hr_bpm": 178.069,
+              "valid_cadence_s": 160,
+              "avg_cadence_rpm": 72.1,
+              "max_hr_bpm": 188.0
+            },
+            "median_start_to_start_s": 51.0,
+            "fixed30_windows": [
+              {
+                "repeat": 1,
+                "detected_start_s": 1361,
+                "detected_end_s_exclusive": 1396,
+                "detected_span_s": 35,
+                "comparison_start_s": 1366,
+                "comparison_end_s_exclusive": 1396,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 217.967,
+                  "avg_hr_bpm": 149.8,
+                  "max_hr_bpm": 157.0,
+                  "avg_cadence_rpm": 104.033,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 154.6
+              },
+              {
+                "repeat": 2,
+                "detected_start_s": 1408,
+                "detected_end_s_exclusive": 1446,
+                "detected_span_s": 38,
+                "comparison_start_s": 1416,
+                "comparison_end_s_exclusive": 1446,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 225.933,
+                  "avg_hr_bpm": 164.033,
+                  "max_hr_bpm": 170.0,
+                  "avg_cadence_rpm": 101.8,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 168.9
+              },
+              {
+                "repeat": 3,
+                "detected_start_s": 1461,
+                "detected_end_s_exclusive": 1497,
+                "detected_span_s": 36,
+                "comparison_start_s": 1467,
+                "comparison_end_s_exclusive": 1497,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 227.067,
+                  "avg_hr_bpm": 173.2,
+                  "max_hr_bpm": 178.0,
+                  "avg_cadence_rpm": 100.767,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 176.4
+              },
+              {
+                "repeat": 4,
+                "detected_start_s": 1508,
+                "detected_end_s_exclusive": 1546,
+                "detected_span_s": 38,
+                "comparison_start_s": 1516,
+                "comparison_end_s_exclusive": 1546,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 226.967,
+                  "avg_hr_bpm": 176.867,
+                  "max_hr_bpm": 182.0,
+                  "avg_cadence_rpm": 98.267,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 179.7
+              },
+              {
+                "repeat": 5,
+                "detected_start_s": 1558,
+                "detected_end_s_exclusive": 1596,
+                "detected_span_s": 38,
+                "comparison_start_s": 1566,
+                "comparison_end_s_exclusive": 1596,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 224.567,
+                  "avg_hr_bpm": 178.967,
+                  "max_hr_bpm": 181.0,
+                  "avg_cadence_rpm": 96.5,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 180.9
+              },
+              {
+                "repeat": 6,
+                "detected_start_s": 1609,
+                "detected_end_s_exclusive": 1645,
+                "detected_span_s": 36,
+                "comparison_start_s": 1615,
+                "comparison_end_s_exclusive": 1645,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 227.8,
+                  "avg_hr_bpm": 180.5,
+                  "max_hr_bpm": 182.0,
+                  "avg_cadence_rpm": 96.1,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 181.5
+              },
+              {
+                "repeat": 7,
+                "detected_start_s": 1662,
+                "detected_end_s_exclusive": 1696,
+                "detected_span_s": 34,
+                "comparison_start_s": 1666,
+                "comparison_end_s_exclusive": 1696,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 228.567,
+                  "avg_hr_bpm": 181.467,
+                  "max_hr_bpm": 182.0,
+                  "avg_cadence_rpm": 97.6,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 181.9
+              },
+              {
+                "repeat": 8,
+                "detected_start_s": 1750,
+                "detected_end_s_exclusive": 1780,
+                "detected_span_s": 30,
+                "comparison_start_s": 1750,
+                "comparison_end_s_exclusive": 1780,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 224.333,
+                  "avg_hr_bpm": 165.133,
+                  "max_hr_bpm": 169.0,
+                  "avg_cadence_rpm": 100.0,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 167.1
+              },
+              {
+                "repeat": 9,
+                "detected_start_s": 1792,
+                "detected_end_s_exclusive": 1831,
+                "detected_span_s": 39,
+                "comparison_start_s": 1801,
+                "comparison_end_s_exclusive": 1831,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 219.567,
+                  "avg_hr_bpm": 173.667,
+                  "max_hr_bpm": 179.0,
+                  "avg_cadence_rpm": 96.667,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 177.1
+              },
+              {
+                "repeat": 10,
+                "detected_start_s": 1844,
+                "detected_end_s_exclusive": 1881,
+                "detected_span_s": 37,
+                "comparison_start_s": 1851,
+                "comparison_end_s_exclusive": 1881,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 229.967,
+                  "avg_hr_bpm": 178.8,
+                  "max_hr_bpm": 184.0,
+                  "avg_cadence_rpm": 94.9,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 182.0
+              },
+              {
+                "repeat": 11,
+                "detected_start_s": 1893,
+                "detected_end_s_exclusive": 1930,
+                "detected_span_s": 37,
+                "comparison_start_s": 1900,
+                "comparison_end_s_exclusive": 1930,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 229.467,
+                  "avg_hr_bpm": 181.1,
+                  "max_hr_bpm": 182.0,
+                  "avg_cadence_rpm": 91.0,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 181.3
+              },
+              {
+                "repeat": 12,
+                "detected_start_s": 1944,
+                "detected_end_s_exclusive": 1981,
+                "detected_span_s": 37,
+                "comparison_start_s": 1951,
+                "comparison_end_s_exclusive": 1981,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 227.3,
+                  "avg_hr_bpm": 181.867,
+                  "max_hr_bpm": 186.0,
+                  "avg_cadence_rpm": 91.333,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 183.3
+              },
+              {
+                "repeat": 13,
+                "detected_start_s": 1996,
+                "detected_end_s_exclusive": 2031,
+                "detected_span_s": 35,
+                "comparison_start_s": 2001,
+                "comparison_end_s_exclusive": 2031,
+                "metrics": {
+                  "span_s": 30,
+                  "recorded_s": 30,
+                  "valid_power_s": 30,
+                  "valid_hr_s": 30,
+                  "avg_power_w": 232.267,
+                  "avg_hr_bpm": 184.933,
+                  "max_hr_bpm": 187.0,
+                  "avg_cadence_rpm": 84.9,
+                  "zero_power_s": 0,
+                  "zero_cadence_s": 0
+                },
+                "last10_hr_bpm": 186.7
+              }
+            ]
+          }
+        ],
+        "between_sets": {
+          "id": "between_sets",
+          "start_s": 1236,
+          "end_s_exclusive": 1361,
+          "metrics": {
+            "span_s": 125,
+            "recorded_s": 125,
+            "missing_record_s": 0,
+            "valid_power_s": 125,
+            "valid_hr_s": 125,
+            "valid_cadence_s": 125,
+            "timer_paused_s": 0,
+            "avg_power_w": 29.816,
+            "np_w": 25.968,
+            "np_valid_30s_windows": 96,
+            "vi": 0.871,
+            "power_p05_w": 13.0,
+            "power_p95_w": 66.8,
+            "max_power_w": 132.0,
+            "avg_hr_bpm": 156.944,
+            "max_hr_bpm": 185.0,
+            "raw_avg_hr_bpm": 156.944,
+            "raw_max_hr_bpm": 185.0,
+            "avg_cadence_rpm": 79.944,
+            "cadence_p05_rpm": 68.0,
+            "avg_nonzero_cadence_rpm": 79.944,
+            "zero_power_s": 0,
+            "zero_cadence_s": 0,
+            "observed_work_kj": 3.727,
+            "avg_device_temperature_c": 24.0,
+            "avg_power_pct_ftp": 16.293
+          },
+          "halves": {
+            "first": {
+              "span_s": 62,
+              "recorded_s": 62,
+              "valid_power_s": 62,
+              "valid_hr_s": 62,
+              "avg_power_w": 29.613,
+              "avg_hr_bpm": 172.371,
+              "max_hr_bpm": 185.0,
+              "avg_cadence_rpm": 80.532,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "second": {
+              "span_s": 62,
+              "recorded_s": 62,
+              "valid_power_s": 62,
+              "valid_hr_s": 62,
+              "avg_power_w": 30.339,
+              "avg_hr_bpm": 141.532,
+              "max_hr_bpm": 155.0,
+              "avg_cadence_rpm": 79.339,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "middle_sample_omitted": 1,
+            "paired_power_hr_coverage_pct": 100.0,
+            "has_timer_pause": false,
+            "quality_caution": false,
+            "decoupling_pct": -19.855,
+            "hr_change_bpm": -30.839,
+            "power_change_pct": 2.451
+          },
+          "tail_windows_s": {
+            "60": {
+              "span_s": 60,
+              "recorded_s": 60,
+              "valid_power_s": 60,
+              "valid_hr_s": 60,
+              "avg_power_w": 30.717,
+              "avg_hr_bpm": 141.117,
+              "max_hr_bpm": 153.0,
+              "avg_cadence_rpm": 79.05,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "180": null,
+            "300": null,
+            "600": null,
+            "900": null,
+            "1200": null,
+            "1800": null,
+            "3600": null
+          }
+        },
+        "second_set_gap_after_repeat7": {
+          "id": "set2_recovery7",
+          "start_s": 1696,
+          "end_s_exclusive": 1750,
+          "metrics": {
+            "span_s": 54,
+            "recorded_s": 14,
+            "missing_record_s": 40,
+            "valid_power_s": 14,
+            "valid_hr_s": 14,
+            "valid_cadence_s": 14,
+            "timer_paused_s": 40,
+            "avg_power_w": 49.714,
+            "np_w": null,
+            "np_valid_30s_windows": 0,
+            "vi": null,
+            "power_p05_w": 6.5,
+            "power_p95_w": 160.45,
+            "max_power_w": 217.0,
+            "avg_hr_bpm": 182.643,
+            "max_hr_bpm": 185.0,
+            "raw_avg_hr_bpm": 182.643,
+            "raw_max_hr_bpm": 185.0,
+            "avg_cadence_rpm": 79.214,
+            "cadence_p05_rpm": 53.1,
+            "avg_nonzero_cadence_rpm": 79.214,
+            "zero_power_s": 1,
+            "zero_cadence_s": 0,
+            "observed_work_kj": 0.696,
+            "avg_device_temperature_c": 24.0,
+            "avg_power_pct_ftp": 27.166
+          },
+          "halves": {
+            "first": {
+              "span_s": 27,
+              "recorded_s": 14,
+              "valid_power_s": 14,
+              "valid_hr_s": 14,
+              "avg_power_w": 49.714,
+              "avg_hr_bpm": 182.643,
+              "max_hr_bpm": 185.0,
+              "avg_cadence_rpm": 79.214,
+              "zero_power_s": 1,
+              "zero_cadence_s": 0
+            },
+            "second": {
+              "span_s": 27,
+              "recorded_s": 0,
+              "valid_power_s": 0,
+              "valid_hr_s": 0,
+              "avg_power_w": null,
+              "avg_hr_bpm": null,
+              "max_hr_bpm": null,
+              "avg_cadence_rpm": null,
+              "zero_power_s": 0,
+              "zero_cadence_s": 0
+            },
+            "middle_sample_omitted": 0,
+            "paired_power_hr_coverage_pct": 25.926,
+            "has_timer_pause": true,
+            "quality_caution": true,
+            "decoupling_pct": null,
+            "hr_change_bpm": null,
+            "power_change_pct": null
+          },
+          "tail_windows_s": {
+            "60": null,
+            "180": null,
+            "300": null,
+            "600": null,
+            "900": null,
+            "1200": null,
+            "1800": null,
+            "3600": null
+          }
+        },
+        "missing_record_windows_s": [
+          [
+            1710,
+            1750
+          ]
+        ],
+        "timer_pause_windows_s": [
+          [
+            1709,
+            1749
+          ]
+        ],
+        "interpretation": "User confirmed36s work/15s recovery to allow for ERG response, an accidental120-second inter-set setting, and a40-second pause for additional rest due to difficulty.26 outputs observed in two sets; completed with extra recovery, not uninterrupted prescribed recovery. Fixed final30-second windows remain comparison samples rather than complete work duration. Shorter inter-set recovery may contribute, but its effect cannot be isolated from longer work bouts, actual power and recovery status. Generic fragmentation reflects intended short recoveries; the additional pause is separately confirmed."
+      },
+      "notes": [
+        "北京时间12月2日23:14:47–23:54:03，设备计时2317秒（38:37）、时间轴2357秒；40秒暂停与40秒缺失相互重叠，不重复加总。设备温度全程24℃。",
+        "自动检测26个工作包络、两候选大组，各组包络工作累计470秒，合计940秒、约224.770W；含过渡，不能当作课程精确工作秒数。标准化26个末30秒窗口合计780秒、平均223.927W；两大组均功率221.564/226.290W，均心169.987/174.641，均踏频106.256/96.451rpm。",
+        "第一大组[601,1236)秒，第二大组[1361,2031)秒；大组间[1236,1361)125秒、29.816W。第二大组第7→8次间[1696,1750)54秒，包括事件暂停[1709,1749)，记录缺失[1710,1750)；暂停触发为manual；本人确认因吃力主动休息，误设2分钟的大组恢复可能增加难度但不能确立单一原因。",
+        "固定末30秒踏频第一大组首末113.233→100.633rpm、第二大组104.033→84.900rpm；后段短恢复明显降踏频再启动，最后一次内部踏频仍在回升，不单独诊断腿部力竭。",
+        "26个固定窗口无缺失、暂停、零功率或零踏频；3秒零功率均在组内短恢复。全堂最高心率188位于恢复/放松，检测工作内最高187。较高心率不等于实测VO2max，短恢复是课程结构的一部分。",
+        "记录内热身601秒、73.532W，放松326秒；记录外未知。11月30日–12月2日日志睡眠257/340/361分钟，平均319.333分钟；3日睡眠及体感未知，不能把2日恢复日志当作骑后测量。",
+        "下一次常规课恢复正常时先保留36秒220W/15秒110W、13次×2大组，将大组恢复改回3分钟40–60W；不加瓦、不加组或再加时长。若仍需额外暂停或踏频难以维持，降210–215W或结束；课前疲劳则缩短/取消。减量周不补完整间歇。",
+        "36秒设置下26次工作合计936秒（15:36），较26×30秒780秒多156秒、20%；是设置时长比较，不是生理负荷增幅。检测包络940秒与之接近，但含过渡；不能把前6秒全部当作无效或认定设备恒定延迟6秒。"
+      ]
+    },
+    "48周_11_28_179W.fit": {
+      "original_uploaded_filename": "48周_11_28_179.fit",
+      "filename_correction": "仅补齐功率标签的W后缀；原始FIT内容及SHA256不变，179W标签不替代实测179.527W。",
+      "source": "11月30日更新的根README及新增FIT；原日志仅给出文件和恢复数据，训练结构由FIT复核补入；上传名缺W后缀，本次补齐，保留179W标签，实测均功率另存。",
+      "declared_work_durations_s": [2106, 365],
+      "declaration_semantics": "此处为FIT复核后写入README的实测工作段35:06与6:05，不代表本人原定目标或已完成35+15；原始日志未声明时长。",
+      "user_feedback": {"second_set_end_reason": null, "last_set_rpe": null, "next_day_legs": null},
+      "notes": ["北京时间28日23:32:44至29日00:35:16；设备计时61:22，时间轴62:33。三处计时暂停合计71秒、记录缺失70秒，均在热身或放松；工作段内无暂停、缺失、零功率或零踏频。", "两段边界[667,2773)、[3072,3437)，时长35:06、6:05；均功率179.618、179.005W，累计41:11、加权179.527W；组间4:59、51.057W。第一段连续完成，不将第二段短结束自动判为体能失败。", "两段均心174.198、167.425，末1min181.867、175.650，末5min181.553、171.457；均踏频93.566、89.208rpm；工作段设备温度均21℃。第一段末5分钟约180.020W，输出未衰减。", "记录内热身时间轴11:07、有效记录10:02，放松时间轴5:16、有效记录5:11；记录外部分未知。第二段只有6分钟，不能用较低平均心率证明比此前15分钟更轻松。", "相较21日175W第一组35分钟，本次功率约高4.4W、平均心率高3.1、末5min心率高4.5，温度由18升至21℃；功率、热环境、状态的贡献无法分离。原175W累计50分钟与本次179W累计41分钟不是等时长比较。"]
+    },
+    "48周_11_29_120W.fit": {
+      "source": "11月30日更新的根README及新增FIT；三小时时长由FIT复核补入原日志。",
+      "declared_work_durations_s": [10800],
+      "declaration_semantics": "README按分钟记录180min，FIT设备计时3:00:04；不把多出4秒当作主动延时。",
+      "user_feedback": {"last_hour_rpe": null, "next_day_legs": null, "fueling": null, "fan": null},
+      "notes": ["北京时间29日20:14:53–23:14:56，设备计时3:00:04；整堂120.048W、均心131.911、最高145、踏频86.546rpm、设备温度22.109℃。无暂停、缺失、零功率或零踏频。", "按记录起点三个完整小时：功率119.981/120.065/120.100W，心率130.413/129.663/135.649，踏频88.771/86.267/84.601rpm，温度22.040/22.286/22.000℃；末5分钟心率139.720。末尾4秒为部分块，不算第四个小时。", "排除前20分钟后等墙钟对半，功率/心率解耦3.511%，均心129.846→134.480；第三小时心率上行、功率仍稳定，不能仅凭漂移判定恢复完成。", "相比22日约120W三小时，本次平均心率约低5.9，但设备温度22.1℃对19.9℃，开骑时间20:14对23:05；本次补给、风扇、睡眠时段和主观反应未知，不把均心变化解释为FTP提高。距28日质量课实际结束约19小时40分钟。"]
+    },
+    "48周_11_25_210W.fit": {
+      "source": "根README 11月25日实际日志、新增FIT及本人11月26日骑后反馈",
+      "declared_work_durations_s": [240, 240, 240, 240, 240, 240],
+      "declaration_semantics": "本人日志4min * 6指六组各4分钟，声明与FIT检测边界分别保存；通过注释明确反向写法，避免基础解析仅识别单个4min而误报组数差异。",
+      "user_feedback_2026_11_26": {"last_set_reserve_reported": "没有余力", "next_day_legs_and_mental_state_reported": "今天腿部、精神状态和平常区别不大", "rpe_numeric": null, "interpretation_note": "未分别量化第5、6组腿部和心肺用力，不能由输出稳定倒推轻松；次日体感正常不等同随后48小时恢复已被验证。"},
+      "notes": ["北京时间25日23:01:00–23:58:18，设备计时57:19。记录内热身9:14、约77.7W，放松3:03；记录外部分未知。下次沿用15–20min逐步热身及8–10min轻松放松。", "六个检测工作段4:12、4:11、4:12、4:11、4:10、4:11，累计25:07、加权210.714W。每组末完整240秒均功率210.742、210.779、210.512、211.096、211.579、210.871W；六个4分钟连续输出均得到确认。检测边界多出的秒数照实保存，不将其设为下次额外加时目标。", "六组均心162.937、166.574、167.448、170.291、170.440、171.566；末1min心率173.683、178.633、181.083、182.500、182.733、185.467；均踏频97.254、95.195、94.758、94.430、95.140、95.665rpm。第6组末1min踏频96.233，未见输出或踏频崩落。全堂最高心率188位于恢复段，工作段最高187。", "五次组间恢复3:59、3:58、3:59、4:00、3:59，均功率32.059、30.013、27.665、23.196、23.226W，无额外延长休息。工作段无缺失、暂停、零功率或零踏频；全堂3秒零功率均在恢复/放松，3秒零踏频在放松，不误记为主课中断。", "工作段设备温度前五组18℃、第六组17℃；18日四组6分钟均19℃。本次单组缩短、总组间恢复增加且恢复功率降低，不能把心率低于上次直接归因于适应，也不能由心率估算实际VO2max时间。", "本人确认末组没有余力、次日腿部精神与平常区别不大。先巩固210W每组4min共6组，组间4min轻松骑；恢复欠佳少做或取消。暂不加到220W，不同时加组数。"]
+    },
+    "47周_11_21_175W.fit": {
+      "source": "根README 11月21日实际日志、新FIT及本人11月24日体感反馈",
+      "declared_work_durations_s": [2100, 900],
+      "declaration_semantics": "日志35+15min采用共享分钟单位，明确为2100+900秒；覆盖基础解析的末项15min，避免误报组数不符。声明与检测边界分别保存。",
+      "user_feedback_2026_11_24": {"first_set": {"legs_reported": "6成", "cardiorespiratory_reported": "8成"}, "second_set": {"legs_reported": "7成", "cardiorespiratory_reported": "6成"}, "rpe_numeric": null, "interpretation_note": "本人按腿部与心肺分别描述用力感；几成不自动换算为标准RPE或最大心率百分比，也不据此推算剩余可骑时长。"},
+      "notes": ["沿用11月21日日志归属。北京时间实际为22日00:19:44–01:30:34，整堂计时70:51，记录内热身10:02、放松5:34。", "两工作段35:04与15:10，均功率175.243、175.537W，累计50:14，加权175.332W；组间5:01、49.661W。工作段无缺失、暂停、零功率或零踏频，末段保持输出。", "两段平均心率171.102、169.029，末5分钟177.030、171.563；平均踏频93.194、92.344rpm；工作段设备温度均18℃。11月7日约173.4W相同结构，两段均心164.629、165.597，末5分钟171.330、171.697，温度26/25℃。较高心率不能归因于本次更热，也不足以单独判断疲劳或FTP变化。", "课程模板可手动提前切段，按实测35+15归档，不因原模板有两个35分钟而认定为未完成。本人已补充两组腿部与心肺用力感，第一组心肺更吃力、第二组腿部更吃力；结合第一组更长、组间5分钟恢复及累计做功理解，不据此诊断心肺或肌肉短板。支持下一次巩固175W的35+15，不自动加瓦。"]
+    },
+    "47周_11_22_120W.fit": {
+      "source": "根README 11月22日日志、新FIT及本人11月24日体感反馈",
+      "duration_discrepancy": {"readme_declared_minutes_at_review": 300, "fit_device_timer_s": 10802, "confirmation_status": "待本人确认笔误或另有未记录骑行；不补造缺少的两小时"},
+      "user_feedback_2026_11_24": {"overall_reported": "总体还可以,比起之前1小时舒服多了", "comparison_activity_date_confirmed": null, "rpe_numeric": null, "interpretation_note": "整体体感改善与本次三小时FIT后段稳定相符；未明确指定对比的一小时课程日期，也未报告24日恢复，不据此推算新FTP或认定已经恢复。"},
+      "notes": ["北京时间22日23:05:19至23日02:05:20，设备计时3:00:02，当前FIT不支持300分钟。日志归属仍为22日；距离前一堂Zone4结束21:34:45。", "整堂120.025W、均心137.851、最高150、踏频87.650rpm、设备温度19.926℃；无暂停、缺失或零功率，第三小时有2秒零踏频而仍有功率，照实保留，不据此推断离台。", "按记录起点分三段完整60分钟：功率119.931/120.086/120.055W，心率137.621/136.195/139.734，踏频90.510/86.685/85.754，温度20.267/19.844/19.669℃；末5分钟心率141.257。", "排除前20分钟后等墙钟对半，功率/心率解耦2.597%，两半均心135.794→139.373；后段表现稳定。11月1日固定三小时复核为6.753%，但本次首小时心率更高、温度更低、时段更晚，不能把漂移下降直接当作能力提升百分比。", "本人已反馈整体还可以、比此前一小时舒服多了；本次实际补给、风扇与确切睡眠时段仍未知，不自动沿用先前每小时40g葡萄糖/600mL为本次实测摄入。"]
+    },
     "47周_11_18_201W.fit": {
       "source": "根README实际日志、11月18日新FIT及本人11月19日反馈",
       "declared_work_durations_s": [360, 360, 360, 360],
@@ -390,6 +1654,30 @@
       "threshold_hr_reference_bpm": 169,
       "notes": ["169 bpm只是历史参照。当天日志睡眠3h14、RHR67、HRV63；记录与骑行的先后不用于推断因果，不将疲劳或脱水写成已确诊结论。"]
     },
+    "39周_09_22_193W.fit": {
+      "source": "本人在9月22日重测后补充的体感和两次测试对照",
+      "notes": [
+        "重测时和骑后的呼吸都没有周日那么急促，骑完也没有周日那种劳累感。",
+        "最后2分钟设置的功率范围偏窄，自觉还有一点余力。控制模式和具体范围未确认，保留原测试功率。"
+      ],
+      "test_effort_context": {
+        "continuous_20min_observed": true,
+        "unrestricted_maximal_effort_verified": false,
+        "reported_reserve_last_s": 120,
+        "reported_power_range_too_narrow": true,
+        "trainer_control_mode": null,
+        "configured_power_range_w": null
+      },
+      "previous_attempt_reported": {
+        "date_local": "2026-09-20",
+        "source": "本人回忆，未提供该次FIT",
+        "completed_20min": false,
+        "duration_min_approx": 18,
+        "power_w_approx": 193,
+        "first_15min_avg_power_w_approx": 194,
+        "notes": ["前15分钟后开始觉得累，腹胀停骑。次日感觉疲倦，呼吸时有轻微异样感。"]
+      }
+    },
     "37周_09_12_172W.fit": {
       "source": "README actual activity entry, 2026-09-15",
       "declared_work_durations_s": [1200, 1020],
@@ -399,12 +1687,18 @@
       "source": "User statement and README, 2026-09-15",
       "original_planned_date": "2026-09-13",
       "actual_date": "2026-09-14",
-      "notes": ["用户说明周日未做LSD，改到周一完成；按9月14日实际日期计入第38周，不重复计入周日。README实际记录为200min 135W（77%FTP），课程类型保留3区，不因原计划叫LSD而改成2区。"]
+      "notes": [
+        "用户说明周日未做LSD，改到周一完成；按9月14日实际日期计入第38周，不重复计入周日。README实际记录为200min 135W（77%FTP），课程类型保留3区，不因原计划叫LSD而改成2区。",
+        "本人反馈最后1个多小时膝盖轻微疼。此前4小时LSD后段也有过，尝试新功率的Zone4、Zone5末组末段偶尔出现，近期强度课已没有这种感觉。未逐次指明日期。"
+      ]
     },
     "31周_07_29_185W.fit": {
       "source": "User statements in this task",
       "exclude_first_work_bout_hr": true,
-      "notes": ["用户确认第一组心率带异常，忽略其心率；后两组有中断。原始心率保留，不用于有效心率比较。"]
+      "notes": [
+        "用户确认第一组心率带异常，忽略其心率；后两组有中断。原始心率保留，不用于有效心率比较。",
+        "本人反馈第二组中途腹胀明显，第二、三组均暂停休息过。骑前喝了半杯水，与腹胀的关系未确认。"
+      ]
     },
     "33周_08_10_168W.fit": {
       "source": "User statements in this task",
@@ -412,11 +1706,23 @@
     },
     "31周_08_01_168W.fit": {
       "source": "User statement contrasted with FIT timer events",
-      "notes": ["用户描述为直接骑45分钟；FIT工作段中有两次自动暂停事件和约20秒缺失记录。累计工作约45分钟，但不能仅凭自动暂停确定用户真的休息；分别保留用户描述、累计时间和可验证记录连续性。"]
+      "notes": [
+        "用户描述为直接骑45分钟；FIT工作段中有两次自动暂停事件和约20秒缺失记录。累计工作约45分钟，但不能仅凭自动暂停确定用户真的休息；分别保留用户描述、累计时间和可验证记录连续性。",
+        "本人原定3×15分钟，第一组感觉不错，继续骑到45分钟。"
+      ]
+    },
+    "31周_08_02_113W.fit": {
+      "source": "本人在第31周LSD后反馈",
+      "nutrition": {"water_ml_per_hour": 600},
+      "notes": ["每小时喝水约600mL，风扇从背后吹。前段出汗较多，后段头部和手部出汗减少。"]
     },
     "32周_08_06_141W.fit": {
       "source": "User statements in this task",
       "notes": ["用户说明开头暂停属于热身；中途约55秒暂停是去开风扇。不据此判定体能不足。"]
+    },
+    "33周_08_15_172W.fit": {
+      "source": "本人在第33周甜区课后更正踏频体感，并在CP5后补充训练环境",
+      "notes": ["广州夏天在阳台训练。原定2×20分钟，状态不错改为1×30分钟。提高踏频后感觉比80多转时省力。"]
     },
     "33周_08_16_114W.fit": {
       "source": "User statements in this task",
