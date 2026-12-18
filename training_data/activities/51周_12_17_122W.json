@@ -1,0 +1,284 @@
+{
+ "schema_version": "1.1.0",
+ "activity_id": "51周_12_17_122W",
+ "source": {
+  "fit_path": "bike_inside/51周_12_17_122W.fit",
+  "original_filename": "sweet_1217.fit",
+  "export_name": "sweet_1217.fit",
+  "sha256": "e13b8b409d83ab90cecaef0f5a37499de6dceb2be917f68a62b8be81e716f96c",
+  "size_bytes": 90033
+ },
+ "context": {
+  "date_local": "2026-12-17",
+  "week": 51,
+  "kind": "interval",
+  "zone": "Zone4",
+  "ftp_reference_w": 130.0,
+  "declared_target_w": 122,
+  "declared_work_durations_s": [
+   1800,
+   1800
+  ],
+  "notes": "甜区 2×30min @122W，ERG 锁定",
+  "segment_method": "reviewed",
+  "date_authority": "FIT 记录时间按北京时间（UTC+8）归属训练日期"
+ },
+ "recording": {
+  "first_record_utc": "2026-12-17T12:50:09+00:00",
+  "last_record_utc": "2026-12-17T14:14:07+00:00",
+  "first_record_utc_plus_8": "2026-12-17T20:50:09+08:00",
+  "last_record_utc_plus_8": "2026-12-17T22:14:07+08:00"
+ },
+ "session": {
+  "span_s": 5038.0,
+  "recorded_s": 4965,
+  "device_timer_s": 4964.0,
+  "gap_s": 74.0,
+  "missing_hr_s": 75,
+  "avg_power_w": 107.9,
+  "np_w": 114.9,
+  "intensity_factor": 0.884,
+  "estimated_tss": 107.8,
+  "device_tss": 106.0,
+  "power_sd_w": 24.86,
+  "max_power_w": 126,
+  "best_continuous_w": {
+   "5min": 122.69,
+   "20min": 122.34,
+   "30min": 122.18,
+   "60min": null
+  },
+  "avg_hr_bpm": 143.0,
+  "max_hr_bpm": 161,
+  "avg_cadence_rpm": 92.7,
+  "distance_km": 45.54,
+  "avg_speed_kmh": 32.5,
+  "observed_work_kj": 535.7,
+  "avg_temperature_c": 17.3,
+  "power_first_half_w": 109.42,
+  "hr_first_half_bpm": 139.47,
+  "cadence_first_half_rpm": 93.4,
+  "power_second_half_w": 106.39,
+  "hr_second_half_bpm": 146.42,
+  "cadence_second_half_rpm": 92.0,
+  "hr_drift_pct": 4.98,
+  "decoupling_pct_full_session": 8.91
+ },
+ "work_segments": [
+  {
+   "index": 1,
+   "start_s": 763.0,
+   "end_s": 2563.0,
+   "duration_s": 1800.0,
+   "recorded_s": 1800,
+   "gap_s": 0.0,
+   "avg_power_w": 122.2,
+   "median_power_w": 122.0,
+   "power_sd_w": 1.31,
+   "avg_hr_bpm": 147.5,
+   "max_hr_bpm": 154,
+   "avg_cadence_rpm": 94.6,
+   "zero_cadence_s": 4,
+   "minute_5_to_15": {
+    "avg_power_w": 122.3,
+    "avg_hr_bpm": 148.4,
+    "avg_cadence_rpm": 95.6
+   },
+   "last_5min_hr_bpm": 149.7,
+   "last_5min_cadence_rpm": 94.2,
+   "power_first_half_w": 122.38,
+   "hr_first_half_bpm": 146.07,
+   "cadence_first_half_rpm": 95.5,
+   "power_second_half_w": 121.98,
+   "hr_second_half_bpm": 148.91,
+   "cadence_second_half_rpm": 93.7,
+   "hr_drift_pct": 1.95,
+   "decoupling_pct": 2.23
+  },
+  {
+   "index": 2,
+   "start_s": 2900.0,
+   "end_s": 4700.0,
+   "duration_s": 1800.0,
+   "recorded_s": 1800,
+   "gap_s": 0.0,
+   "avg_power_w": 122.1,
+   "median_power_w": 122.0,
+   "power_sd_w": 1.15,
+   "avg_hr_bpm": 151.9,
+   "max_hr_bpm": 161,
+   "avg_cadence_rpm": 94.2,
+   "zero_cadence_s": 10,
+   "minute_5_to_15": {
+    "avg_power_w": 122.0,
+    "avg_hr_bpm": 152.1,
+    "avg_cadence_rpm": 95.9
+   },
+   "last_5min_hr_bpm": 154.8,
+   "last_5min_cadence_rpm": 91.6,
+   "power_first_half_w": 122.02,
+   "hr_first_half_bpm": 149.95,
+   "cadence_first_half_rpm": 95.2,
+   "power_second_half_w": 122.12,
+   "hr_second_half_bpm": 153.91,
+   "cadence_second_half_rpm": 93.1,
+   "hr_drift_pct": 2.64,
+   "decoupling_pct": 2.49
+  }
+ ],
+ "endurance_segment": null,
+ "recovery_segments": [
+  {
+   "after_segment": 1,
+   "start_s": 2563.0,
+   "end_s": 2900.0,
+   "duration_s": 337.0,
+   "recorded_s": 304,
+   "gap_s": 33.0,
+   "avg_power_w": 62.4,
+   "start_hr_bpm": 147,
+   "end_hr_bpm": 128,
+   "avg_cadence_rpm": 93.2
+  }
+ ],
+ "work_segments_weighted_avg_power_w": 122.1,
+ "five_minute_trend": [
+  {
+   "start_min": 0,
+   "recorded_s": 261,
+   "avg_power_w": 64.7,
+   "avg_hr_bpm": 106.0,
+   "avg_cadence_rpm": 81.6
+  },
+  {
+   "start_min": 5,
+   "recorded_s": 298,
+   "avg_power_w": 77.6,
+   "avg_hr_bpm": 117.7,
+   "avg_cadence_rpm": 94.0
+  },
+  {
+   "start_min": 10,
+   "recorded_s": 300,
+   "avg_power_w": 110.9,
+   "avg_hr_bpm": 135.2,
+   "avg_cadence_rpm": 94.7
+  },
+  {
+   "start_min": 15,
+   "recorded_s": 300,
+   "avg_power_w": 122.5,
+   "avg_hr_bpm": 145.0,
+   "avg_cadence_rpm": 96.6
+  },
+  {
+   "start_min": 20,
+   "recorded_s": 300,
+   "avg_power_w": 122.4,
+   "avg_hr_bpm": 149.0,
+   "avg_cadence_rpm": 95.5
+  },
+  {
+   "start_min": 25,
+   "recorded_s": 300,
+   "avg_power_w": 122.1,
+   "avg_hr_bpm": 148.0,
+   "avg_cadence_rpm": 94.1
+  },
+  {
+   "start_min": 30,
+   "recorded_s": 300,
+   "avg_power_w": 122.2,
+   "avg_hr_bpm": 148.8,
+   "avg_cadence_rpm": 93.8
+  },
+  {
+   "start_min": 35,
+   "recorded_s": 300,
+   "avg_power_w": 121.8,
+   "avg_hr_bpm": 149.0,
+   "avg_cadence_rpm": 93.5
+  },
+  {
+   "start_min": 40,
+   "recorded_s": 300,
+   "avg_power_w": 97.3,
+   "avg_hr_bpm": 145.0,
+   "avg_cadence_rpm": 95.1
+  },
+  {
+   "start_min": 45,
+   "recorded_s": 267,
+   "avg_power_w": 81.9,
+   "avg_hr_bpm": 130.8,
+   "avg_cadence_rpm": 91.4
+  },
+  {
+   "start_min": 50,
+   "recorded_s": 300,
+   "avg_power_w": 122.1,
+   "avg_hr_bpm": 149.5,
+   "avg_cadence_rpm": 95.6
+  },
+  {
+   "start_min": 55,
+   "recorded_s": 300,
+   "avg_power_w": 122.0,
+   "avg_hr_bpm": 151.9,
+   "avg_cadence_rpm": 96.5
+  },
+  {
+   "start_min": 60,
+   "recorded_s": 300,
+   "avg_power_w": 121.9,
+   "avg_hr_bpm": 153.0,
+   "avg_cadence_rpm": 93.7
+  },
+  {
+   "start_min": 65,
+   "recorded_s": 300,
+   "avg_power_w": 122.2,
+   "avg_hr_bpm": 153.7,
+   "avg_cadence_rpm": 93.9
+  },
+  {
+   "start_min": 70,
+   "recorded_s": 300,
+   "avg_power_w": 122.1,
+   "avg_hr_bpm": 154.0,
+   "avg_cadence_rpm": 94.0
+  },
+  {
+   "start_min": 75,
+   "recorded_s": 300,
+   "avg_power_w": 102.1,
+   "avg_hr_bpm": 149.7,
+   "avg_cadence_rpm": 87.3
+  },
+  {
+   "start_min": 80,
+   "recorded_s": 239,
+   "avg_power_w": 60.1,
+   "avg_hr_bpm": 125.5,
+   "avg_cadence_rpm": 78.3
+  }
+ ],
+ "device_session": {
+  "sport": "cycling",
+  "sub_sport": "generic",
+  "total_elapsed_time": 5038.0,
+  "total_timer_time": 4964.0,
+  "avg_speed": 9.04,
+  "max_speed": 13.1,
+  "avg_power": 108,
+  "normalized_power": 114,
+  "max_power": 126,
+  "avg_heart_rate": 143,
+  "max_heart_rate": 161,
+  "avg_cadence": 92,
+  "max_cadence": 103,
+  "training_stress_score": 106.0,
+  "intensity_factor": 0.877,
+  "total_ascent": 0
+ }
+}
